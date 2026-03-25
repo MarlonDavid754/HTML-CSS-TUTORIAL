@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contenido editable</title>
+    <link rel="stylesheet" href="css/estilotutorial.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Tutorial HTML5 - Contenido Editable</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="bordes.html">Bordes</a></li>
+            <li><a href="sombras.html">Sombras</a></li>
+            <li><a href="cajas.html">Cajas</a></li>
+            <li><a href="Posicion.html">Posicion</a></li>
+            <li><a href="Transformacion.html">Transformacion</a></li>
+            <li><a href="Formularios.html">Formularios</a></li>
+            <li><a href="iframe.html">iframe</a></li>
+            <li><a href="Transiciones.html">Transiciones</a></li>
+            <li><a href="Columnas.html">Columnas</a></li>
+            <li><a href="Video.html">Video</a></li>
+            <li><a href="Audio.html">Audio</a></li>
+            <li><a href="transparencias.html">Transparencias</a></li>
+            <li><a href="Animacion.html">Animacion</a></li>
+            <li><a href="SVG.html">SVG</a></li>
+            <li><a href="Responsive.html">Responsive</a></li>
+            <li><a href="Contenidoeditable.html">Contenido editable</a></li>
+            <li><a href="Storage.html">Storage</a></li>
+        </ul>
+    </nav>
+
+    <section>
+
+        <h2>¿Qué es contenido editable?</h2>
+
+        <article>
+
+            <p>
+                HTML5 permite hacer que cualquier elemento sea editable directamente desde el navegador
+                utilizando el atributo <b>contenteditable</b>.
+            </p>
+
+            <p>
+                Esto permite que el usuario pueda escribir, borrar o modificar texto sin necesidad de formularios.
+            </p>
+
+        </article>
+
+
+        <h2>Sintaxis básica</h2>
+
+        <article>
+
+            <pre>
+                &lt;div contenteditable="true"&gt;
+                    Texto editable
+                &lt;/div&gt;
+            </pre>
+
+            <p>
+                El atributo <b>contenteditable="true"</b> habilita la edición del contenido.
+            </p>
+
+        </article>
+
+
+        <h2>Ejemplo práctico</h2>
+
+        <article>
+
+            <p>
+                Haz clic dentro del siguiente cuadro y escribe:
+            </p>
+
+            <!-- EJEMPLO REAL -->
+            <div contenteditable="true" class="editable">
+                Puedes editar este texto 😎
+            </div>
+
+            <style>
+                .editable{
+                    padding:15px;
+                    border:2px dashed #c9a227;
+                    border-radius:10px;
+                    background:#f8f9fa;
+                    margin-top:10px;
+                }
+            </style>
+
+        </article>
+
+
+        <h2>Desactivar edición</h2>
+
+        <article>
+
+            <p>
+                También se puede desactivar usando:
+            </p>
+
+            <pre>
+                &lt;div contenteditable="false"&gt;
+                    No editable
+                &lt;/div&gt;
+            </pre>
+
+            <!-- EJEMPLO REAL -->
+            <div contenteditable="false" class="noeditable">
+                Este texto NO se puede editar
+            </div>
+
+            <style>
+                .noeditable{
+                    padding:15px;
+                    border:2px solid #999;
+                    border-radius:10px;
+                    background:#e9ecef;
+                    margin-top:10px;
+                }
+            </style>
+
+        </article>
+
+
+        <h2>Aplicar a otros elementos</h2>
+
+        <article>
+
+            <p>
+                Se puede usar en cualquier elemento HTML:
+            </p>
+
+            <pre>
+                &lt;p contenteditable="true"&gt;Texto editable&lt;/p&gt;
+            </pre>
+
+            <!-- EJEMPLO REAL -->
+            <p contenteditable="true" style="border-bottom:2px solid #c9a227; padding:10px;">
+                Edita este párrafo ✏️
+            </p>
+
+        </article>
+
+    </section>
+
+    <footer>
+        <p>Tutorial básico de HTML5 - Contenido editable</p>
+    </footer>
+
+</body>
+
+</html>

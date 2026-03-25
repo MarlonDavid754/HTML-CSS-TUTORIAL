@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Columnas</title>
+    <link rel="stylesheet" href="css/estilotutorial.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Tutorial CSS - Columnas</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="bordes.html">Bordes</a></li>
+            <li><a href="sombras.html">Sombras</a></li>
+            <li><a href="cajas.html">Cajas</a></li>
+            <li><a href="Posicion.html">Posicion</a></li>
+            <li><a href="Transformacion.html">Transformacion</a></li>
+            <li><a href="Formularios.html">Formularios</a></li>
+            <li><a href="iframe.html">iframe</a></li>
+            <li><a href="Transiciones.html">Transiciones</a></li>
+            <li><a href="Columnas.html">Columnas</a></li>
+            <li><a href="Video.html">Video</a></li>
+            <li><a href="Audio.html">Audio</a></li>
+            <li><a href="transparencias.html">Transparencias</a></li>
+            <li><a href="Animacion.html">Animacion</a></li>
+            <li><a href="SVG.html">SVG</a></li>
+            <li><a href="Responsive.html">Responsive</a></li>
+            <li><a href="Contenidoeditable.html">Contenido editable</a></li>
+            <li><a href="Storage.html">Storage</a></li>
+        </ul>
+    </nav>
+
+    <section>
+
+        <h2>¿Qué son las columnas en CSS?</h2>
+
+        <article>
+
+            <p>
+                Las columnas permiten dividir el contenido en varias partes verticales,
+                similar a un periódico o revista.
+            </p>
+
+            <p>
+                Esto se logra utilizando propiedades como <b>column-count</b> y <b>column-gap</b>.
+            </p>
+
+        </article>
+
+
+        <h2>Crear columnas</h2>
+
+        <article>
+
+            <pre>
+                div{
+                    column-count: 3;
+                }
+            </pre>
+
+            <div class="columnas1">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                Nulla facilisi. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.
+                Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit.
+            </div>
+
+            <style>
+                .columnas1{
+                    column-count: 3;
+                    text-align: justify;
+                }
+            </style>
+
+        </article>
+
+
+        <h2>Espacio entre columnas</h2>
+
+        <article>
+
+            <pre>
+                div{
+                    column-count: 3;
+                    column-gap: 40px;
+                }
+            </pre>
+
+            <div class="columnas2">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
+            </div>
+
+            <style>
+                .columnas2{
+                    column-count: 3;
+                    column-gap: 40px;
+                    text-align: justify;
+                }
+            </style>
+
+        </article>
+
+
+        <h2>Línea entre columnas</h2>
+
+        <article>
+
+            <pre>
+                div{
+                    column-count: 3;
+                    column-rule: 2px solid black;
+                }
+            </pre>
+
+            <div class="columnas3">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur.
+            </div>
+
+            <style>
+                .columnas3{
+                    column-count: 3;
+                    column-gap: 20px;
+                    column-rule: 2px solid #c9a227;
+                    text-align: justify;
+                }
+            </style>
+
+        </article>
+
+
+        <h2>Controlar el ancho</h2>
+
+        <article>
+
+            <pre>
+                div{
+                    column-width: 200px;
+                }
+            </pre>
+
+            <div class="columnas4">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+            </div>
+
+            <style>
+                .columnas4{
+                    column-width: 200px;
+                    text-align: justify;
+                }
+            </style>
+
+        </article>
+
+
+    </section>
+
+    <footer>
+        <p>Tutorial básico de CSS - Columnas</p>
+    </footer>
+
+</body>
+
+</html>

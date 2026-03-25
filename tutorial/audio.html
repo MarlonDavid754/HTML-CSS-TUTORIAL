@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio</title>
+    <link rel="stylesheet" href="css/estilotutorial.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Tutorial HTML5 Audio</h1>
+    </header>
+
+    <nav>
+            <ul>
+                <li><a href="bordes.html">Bordes</a></li>
+                <li><a href="sombras.html">Sombras</a></li>
+                <li><a href="cajas.html">Cajas</a></li>
+                <li><a href="Posicion.html">Posicion</a></li>
+                <li><a href="Transformacion.html">Transformacion</a></li>
+                <li><a href="Formularios.html">Formularios</a></li>
+                <li><a href="iframe.html">iframe</a></li>
+                <li><a href="Transiciones.html">Transiciones</a></li>
+                <li><a href="Columnas.html">Columnas</a></li>
+                <li><a href="Video.html">Video</a></li>
+                <li><a href="Audio.html">Audio</a></li>
+                <li><a href="transparencias.html">Transparencias</a></li>
+                <li><a href="Animacion.html">Animacion</a></li>
+                <li><a href="SVG.html">SVG</a></li>
+                <li><a href="Responsive.html">Responsive</a></li>
+                <li><a href="Contenidoeditable.html">Contenido editable</a></li>
+                <li><a href="Storage.html">Storage</a></li>
+            </ul>
+        </nav>
+
+    <section>
+
+        <!-- INTRO -->
+        <h2>Audio en HTML5</h2>
+
+        <article>
+            <p>
+                HTML5 permite reproducir audio directamente en el navegador sin necesidad de plugins externos.
+                Para ello se utiliza la etiqueta &lt;audio&gt;.
+            </p>
+
+            <p>
+                El audio puede ser controlado mediante atributos y también mediante CSS para mejorar su presentación.
+            </p>
+        </article>
+
+
+        <!-- FORMATOS -->
+        <h2>Formatos de audio</h2>
+
+        <article>
+            <p>
+                No todos los navegadores soportan los mismos formatos, por lo que se recomienda usar varios:
+            </p>
+
+            <p>
+                <b>MP3:</b> el más compatible.<br>
+                <b>OGG:</b> formato libre.<br>
+                <b>WAV:</b> alta calidad pero más pesado.
+            </p>
+
+            <img src="formatos/Mp3.jpeg" width="120">
+        </article>
+
+
+        <!-- ETIQUETA -->
+        <h2>Etiqueta &lt;audio&gt;</h2>
+
+        <article>
+
+            <p>Uso básico:</p>
+
+            <pre>
+                &lt;audio src="audio.mp3"&gt;
+                &lt;/audio&gt;
+            </pre>
+
+        </article>
+
+
+        <!-- ATRIBUTOS -->
+        <h2>Atributos importantes</h2>
+
+        <article>
+
+            <p>
+                <b>controls:</b> muestra controles (play, pausa, volumen)<br>
+                <b>autoplay:</b> reproduce automáticamente<br>
+                <b>loop:</b> repite el audio<br>
+                <b>muted:</b> inicia sin sonido<br>
+                <b>preload:</b> carga previa del audio
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                &lt;audio src="audio.mp3" controls autoplay loop&gt;
+                &lt;/audio&gt;
+            </pre>
+
+        </article>
+
+
+        <!-- MULTIPLE -->
+        <h2>Compatibilidad con múltiples formatos</h2>
+
+        <article>
+
+            <p>
+                Para asegurar compatibilidad con todos los navegadores se utiliza la etiqueta &lt;source&gt;:
+            </p>
+
+            <pre>
+                &lt;audio controls&gt;
+                    &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+                    &lt;source src="audio.ogg" type="audio/ogg"&gt;
+                &lt;/audio&gt;
+            </pre>
+
+        </article>
+
+
+        <!-- EJEMPLO -->
+        <h2>Ejemplo práctico</h2>
+
+        <article>
+
+            <audio controls>
+                <source src="formatos/ytmp3free.cc_piso-21-christian-nodal-pa-olvidarme-de-ella-video-oficial-youtubemp3free.org.mp3" type="audio/mpeg">
+                Tu navegador no soporta audio.
+            </audio>
+
+        </article>
+
+
+        <!-- CSS -->
+        <h2>Estilos con CSS</h2>
+
+        <article>
+
+            <p>
+                El elemento &lt;audio&gt; también puede ser estilizado con CSS para mejorar su apariencia:
+            </p>
+
+            <pre>
+                audio{
+                    width:100%;
+                    margin-top:10px;
+                }
+            </pre>
+
+            <audio controls style="width:100%; margin-top:10px;">
+                <source src="formatos/ytmp3free.cc_piso-21-christian-nodal-pa-olvidarme-de-ella-video-oficial-youtubemp3free.org.mp3" type="audio/mpeg">
+            </audio>
+
+        </article>
+
+
+        <!-- CONSEJOS -->
+        <h2>Buenas prácticas</h2>
+
+        <article>
+
+            <p>
+                - Usar siempre <b>controls</b> para que el usuario tenga control.<br>
+                - Evitar <b>autoplay</b> (puede molestar).<br>
+                - Usar varios formatos para compatibilidad.<br>
+                - Mantener archivos ligeros para mejor rendimiento.
+            </p>
+
+        </article>
+
+    </section>
+
+    <footer>
+        <p>Tutorial completo de Audio en HTML5</p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animacion</title>
+    <link rel="stylesheet" href="css/estilotutorial.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Tutorial CSS Animaciones</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="bordes.html">Bordes</a></li>
+            <li><a href="sombras.html">Sombras</a></li>
+            <li><a href="cajas.html">Cajas</a></li>
+            <li><a href="Posicion.html">Posicion</a></li>
+            <li><a href="Transformacion.html">Transformacion</a></li>
+            <li><a href="Formularios.html">Formularios</a></li>
+            <li><a href="iframe.html">iframe</a></li>
+            <li><a href="Transiciones.html">Transiciones</a></li>
+            <li><a href="Columnas.html">Columnas</a></li>
+            <li><a href="Video.html">Video</a></li>
+            <li><a href="Audio.html">Audio</a></li>
+            <li><a href="transparencias.html">Transparencias</a></li>
+            <li><a href="Animacion.html">Animacion</a></li>
+            <li><a href="SVG.html">SVG</a></li>
+            <li><a href="Responsive.html">Responsive</a></li>
+            <li><a href="Contenidoeditable.html">Contenido editable</a></li>
+            <li><a href="Storage.html">Storage</a></li>
+        </ul>
+    </nav>
+
+    <section>
+
+        <h2>Animaciones en CSS</h2>
+
+        <article>
+
+            <p>
+                Las animaciones en CSS permiten cambiar estilos de un elemento de forma automática
+                sin necesidad de JavaScript.
+            </p>
+
+            <p>
+                Se utilizan con la regla <b>@keyframes</b> y la propiedad <b>animation</b>.
+            </p>
+
+        </article>
+
+
+        <h2>@keyframes</h2>
+
+        <article>
+
+            <p>
+                Define los pasos de la animación.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                @keyframes mover{
+                    from{
+                        transform:translateX(0px);
+                    }
+                    to{
+                        transform:translateX(200px);
+                    }
+                }
+            </pre>
+
+        </article>
+
+
+        <h2>Propiedad animation</h2>
+
+        <article>
+
+            <p>
+                Permite aplicar la animación a un elemento.
+            </p>
+
+            <p>
+                Propiedades principales:
+                <br><b>animation-name</b>
+                <br><b>animation-duration</b>
+                <br><b>animation-iteration-count</b>
+                <br><b>animation-delay</b>
+                <br><b>animation-direction</b>
+            </p>
+
+        </article>
+
+
+        <h2>Ejemplo básico</h2>
+
+        <article>
+
+            <pre>
+                div{
+                    animation:mover 2s infinite;
+                }
+            </pre>
+
+            <div style="
+                width:100px;
+                height:100px;
+                background:blue;
+                position:relative;
+                animation:mover 2s infinite;
+                ">
+            </div>
+
+            <style>
+                @keyframes mover{
+                    from{ left:0px; }
+                    to{ left:200px; }
+                }
+            </style>
+
+        </article>
+
+
+        <h2>Animación con varios pasos</h2>
+
+        <article>
+
+            <p>
+                Se pueden definir múltiples estados usando porcentajes.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                @keyframes colores{
+                    0%{background:red;}
+                    50%{background:blue;}
+                    100%{background:green;}
+                }
+            </pre>
+
+            <div style="
+                width:100px;
+                height:100px;
+                animation:colores 3s infinite;
+                ">
+            </div>
+
+            <style>
+                @keyframes colores{
+                    0%{background:red;}
+                    50%{background:blue;}
+                    100%{background:green;}
+                }
+            </style>
+
+        </article>
+
+
+        <h2>Animation-direction</h2>
+
+        <article>
+
+            <p>
+                Controla cómo se reproduce la animación.
+            </p>
+
+            <p>
+                <b>normal</b><br>
+                <b>reverse</b><br>
+                <b>alternate</b>
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <div style="
+                width:100px;
+                height:100px;
+                background:orange;
+                position:relative;
+                animation:mover2 2s infinite alternate;
+                ">
+            </div>
+
+            <style>
+                @keyframes mover2{
+                    from{ left:0px; }
+                    to{ left:200px; }
+                }
+            </style>
+
+        </article>
+
+
+        <h2>Animation-delay</h2>
+
+        <article>
+
+            <p>
+                Permite retrasar el inicio de la animación.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <div style="
+                width:100px;
+                height:100px;
+                background:black;
+                position:relative;
+                animation:mover3 2s infinite;
+                animation-delay:2s;
+                ">
+            </div>
+
+            <style>
+                @keyframes mover3{
+                    from{ left:0px; }
+                    to{ left:200px; }
+                }
+            </style>
+
+        </article>
+
+
+        <h2>Animación con hover</h2>
+
+        <article>
+
+            <p>
+                También podemos activar animaciones al pasar el mouse.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div:hover{
+                    animation:girar 1s;
+                }
+            </pre>
+
+            <div style="
+                width:100px;
+                height:100px;
+                background:purple;
+                color:white;
+                text-align:center;
+                line-height:100px;
+                "
+                onmouseover="this.style.transform='rotate(360deg)'; this.style.transition='1s';"
+                onmouseout="this.style.transform='rotate(0deg)'">
+                    Hover
+            </div>
+
+        </article>
+
+    </section>
+
+    <footer>
+        <p>Tutorial básico de CSS - Animaciones</p>
+    </footer>
+
+</body>
+
+</html>

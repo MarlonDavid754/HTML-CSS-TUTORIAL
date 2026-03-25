@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transparencias</title>
+    <link rel="stylesheet" href="css/estilotutorial.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Tutorial CSS Transparencias</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="bordes.html">Bordes</a></li>
+        <li><a href="sombras.html">Sombras</a></li>
+        <li><a href="cajas.html">Cajas</a></li>
+        <li><a href="Posicion.html">Posicion</a></li>
+        <li><a href="Transformacion.html">Transformacion</a></li>
+        <li><a href="Formularios.html">Formularios</a></li>
+        <li><a href="iframe.html">iframe</a></li>
+        <li><a href="Transiciones.html">Transiciones</a></li>
+        <li><a href="Columnas.html">Columnas</a></li>
+        <li><a href="Video.html">Video</a></li>
+        <li><a href="Audio.html">Audio</a></li>
+        <li><a href="transparencias.html">Transparencias</a></li>
+        <li><a href="Animacion.html">Animacion</a></li>
+        <li><a href="SVG.html">SVG</a></li>
+        <li><a href="Responsive.html">Responsive</a></li>
+        <li><a href="Contenidoeditable.html">Contenido editable</a></li>
+        <li><a href="Storage.html">Storage</a></li>
+    </ul>
+</nav>
+
+<section>
+
+    <h2>Transparencias en CSS</h2>
+
+    <article>
+
+        <p>
+            En CSS podemos aplicar transparencia a los elementos para crear efectos visuales modernos.
+            Esto se logra principalmente con la propiedad <b>opacity</b> y con colores especiales como <b>rgba()</b>.
+        </p>
+
+        <p>
+            Las transparencias se utilizan para fondos, imágenes, botones y efectos visuales en páginas web.
+        </p>
+
+    </article>
+
+
+    <h2>Propiedad opacity</h2>
+
+    <article>
+
+        <p>
+            La propiedad <b>opacity</b> permite controlar el nivel de transparencia de un elemento.
+            Sus valores van de <b>0</b> (invisible) a <b>1</b> (totalmente visible).
+        </p>
+
+        <h3>Ejemplo</h3>
+
+        <pre>
+div{
+    opacity:0.5;
+}
+        </pre>
+
+        <div style="opacity:0.5; background:blue; color:white; padding:10px;">
+            Ejemplo con opacity 0.5
+        </div>
+
+    </article>
+
+
+    <h2>Problema de opacity</h2>
+
+    <article>
+
+        <p>
+            Cuando usamos <b>opacity</b>, afecta tanto al fondo como al contenido (texto, imágenes, etc.).
+            Es decir, todo el elemento se vuelve transparente.
+        </p>
+
+        <h3>Ejemplo</h3>
+
+        <div style="opacity:0.5; background:red; padding:10px;">
+            Todo el contenido se ve transparente
+        </div>
+
+    </article>
+
+
+    <h2>Uso de rgba()</h2>
+
+    <article>
+
+        <p>
+            Para aplicar transparencia solo al fondo y no al contenido, se utiliza <b>rgba()</b>.
+            Este método permite controlar el color y la transparencia al mismo tiempo.
+        </p>
+
+        <p>
+            rgba(rojo, verde, azul, transparencia)
+        </p>
+
+        <h3>Ejemplo</h3>
+
+        <pre>
+div{
+    background:rgba(0,0,255,0.5);
+}
+        </pre>
+
+        <div style="background:rgba(0,0,255,0.5); padding:10px;">
+            El fondo es transparente pero el texto no
+        </div>
+
+    </article>
+
+
+    <h2>Uso de hsla()</h2>
+
+    <article>
+
+        <p>
+            Otra forma de aplicar transparencia es con <b>hsla()</b>, que usa valores de color
+            basados en tono, saturación y luminosidad.
+        </p>
+
+        <p>
+            hsla(tono, saturación, luz, transparencia)
+        </p>
+
+        <h3>Ejemplo</h3>
+
+        <pre>
+div{
+    background:hsla(120,100%,50%,0.5);
+}
+        </pre>
+
+        <div style="background:hsla(120,100%,50%,0.5); padding:10px;">
+            Ejemplo usando hsla()
+        </div>
+
+    </article>
+
+
+    <h2>Transparencia en imágenes</h2>
+
+    <article>
+
+        <p>
+            También podemos aplicar transparencia a imágenes usando la propiedad <b>opacity</b>.
+        </p>
+
+        <h3>Ejemplo</h3>
+
+        <pre>
+img{
+    opacity:0.7;
+}
+        </pre>
+
+        <img src="imagenes/1.png" style="opacity:0.7; width:200px;">
+
+    </article>
+
+
+    <h2>Efecto hover con transparencia</h2>
+
+    <article>
+
+        <p>
+            Podemos crear efectos interactivos usando <b>:hover</b> para cambiar la transparencia.
+        </p>
+
+        <h3>Ejemplo</h3>
+
+        <pre>
+img{
+    opacity:0.5;
+}
+img:hover{
+    opacity:1;
+}
+        </pre>
+
+        <img src="imagenes/2.png" style="opacity:0.5; width:200px;"
+        onmouseover="this.style.opacity='1'" 
+        onmouseout="this.style.opacity='0.5'">
+
+    </article>
+
+</section>
+
+<footer>
+    <p>Tutorial básico de CSS - Transparencias</p>
+</footer>
+
+</body>
+
+</html>

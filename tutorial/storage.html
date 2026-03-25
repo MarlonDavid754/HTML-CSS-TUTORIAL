@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Storage</title>
+    <link rel="stylesheet" href="css/estilotutorial.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Tutorial HTML5 - Web Storage</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="bordes.html">Bordes</a></li>
+            <li><a href="sombras.html">Sombras</a></li>
+            <li><a href="cajas.html">Cajas</a></li>
+            <li><a href="Posicion.html">Posicion</a></li>
+            <li><a href="Transformacion.html">Transformacion</a></li>
+            <li><a href="Formularios.html">Formularios</a></li>
+            <li><a href="iframe.html">iframe</a></li>
+            <li><a href="Transiciones.html">Transiciones</a></li>
+            <li><a href="Columnas.html">Columnas</a></li>
+            <li><a href="Video.html">Video</a></li>
+            <li><a href="Audio.html">Audio</a></li>
+            <li><a href="transparencias.html">Transparencias</a></li>
+            <li><a href="Animacion.html">Animacion</a></li>
+            <li><a href="SVG.html">SVG</a></li>
+            <li><a href="Responsive.html">Responsive</a></li>
+            <li><a href="Contenidoeditable.html">Contenido editable</a></li>
+            <li><a href="Storage.html">Storage</a></li>
+        </ul>
+    </nav>
+
+    <section>
+
+        <h2>¿Qué es Web Storage?</h2>
+
+        <article>
+
+            <p>
+                Web Storage permite guardar datos en el navegador del usuario.
+            </p>
+
+            <p>
+                Existen dos tipos principales:
+            </p>
+
+            <ul>
+                <li><b>localStorage</b> → guarda datos permanentemente</li>
+                <li><b>sessionStorage</b> → guarda datos solo mientras la página está abierta</li>
+            </ul>
+
+        </article>
+
+
+        <h2>Guardar datos</h2>
+
+        <article>
+
+            <pre>
+                localStorage.setItem("nombre", "Juan");
+            </pre>
+
+            <p>
+                Esto guarda un dato con clave "nombre".
+            </p>
+
+        </article>
+
+
+        <h2>Obtener datos</h2>
+
+        <article>
+
+            <pre>
+                localStorage.getItem("nombre");
+            </pre>
+
+        </article>
+
+
+        <h2>Eliminar datos</h2>
+
+        <article>
+
+            <pre>
+                localStorage.removeItem("nombre");
+            </pre>
+
+        </article>
+
+
+        <h2>Ejemplo práctico</h2>
+
+        <article>
+
+            <p>Escribe tu nombre y guárdalo:</p>
+
+            <input type="text" id="nombre" placeholder="Tu nombre">
+            <br><br>
+
+            <button onclick="guardar()">Guardar</button>
+            <button onclick="mostrar()">Mostrar</button>
+            <button onclick="eliminar()">Eliminar</button>
+
+            <p id="resultado"></p>
+
+            <script>
+                function guardar(){
+                    let nombre = document.getElementById("nombre").value;
+                    localStorage.setItem("nombre", nombre);
+                    alert("Guardado");
+                }
+
+                function mostrar(){
+                    let nombre = localStorage.getItem("nombre");
+                    document.getElementById("resultado").innerHTML = "Nombre: " + nombre;
+                }
+
+                function eliminar(){
+                    localStorage.removeItem("nombre");
+                    document.getElementById("resultado").innerHTML = "";
+                }
+            </script>
+
+        </article>
+
+
+        <h2>Session Storage</h2>
+
+        <article>
+
+            <pre>
+                sessionStorage.setItem("dato", "Hola");
+            </pre>
+
+            <p>
+                Funciona igual que localStorage pero se borra al cerrar la pestaña.
+            </p>
+
+        </article>
+
+    </section>
+
+    <footer>
+        <p>Tutorial básico de HTML5 - Storage</p>
+    </footer>
+
+</body>
+
+</html>

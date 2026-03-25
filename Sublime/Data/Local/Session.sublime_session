@@ -1,0 +1,6595 @@
+{
+	"file_history":
+	[
+	],
+	"folder_history":
+	[
+	],
+	"last_version": 4200,
+	"last_window_id": 1,
+	"log_indexing": false,
+	"next_update_check": 1771341852,
+	"settings":
+	{
+		"new_window_full_screen": false,
+		"new_window_height": 480.0,
+		"new_window_maximized": true,
+		"new_window_position":
+		[
+			0.0,
+			43.0
+		],
+		"new_window_settings":
+		{
+			"auto_complete":
+			{
+				"selected_items":
+				[
+					[
+						"ht",
+						"html\thtml"
+					],
+					[
+						"t",
+						"table"
+					]
+				]
+			},
+			"build_system_choices":
+			[
+			],
+			"build_varint": "",
+			"command_palette":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"console":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"distraction_free":
+			{
+				"menu_visible": true,
+				"show_minimap": false,
+				"show_open_files": false,
+				"show_tabs": false,
+				"side_bar_visible": false,
+				"status_bar_visible": false
+			},
+			"file_history":
+			[
+				"/C/Users/SDB/Documents/HTML/PAGINA11.HTML",
+				"/C/Users/SDB/Documents/HTML/PAGINA10.HTML",
+				"/C/Users/SDB/Documents/HTML/PAGINA9.HTML",
+				"/C/Users/SDB/Documents/HTML/PAGINA3.HTML"
+			],
+			"find":
+			{
+				"height": 46.0
+			},
+			"find_in_files":
+			{
+				"height": 0.0,
+				"where_history":
+				[
+				]
+			},
+			"find_state":
+			{
+				"case_sensitive": false,
+				"find_history":
+				[
+					"Tabla"
+				],
+				"highlight": true,
+				"in_selection": false,
+				"preserve_case": false,
+				"regex": false,
+				"replace_history":
+				[
+				],
+				"reverse": false,
+				"scrollbar_highlights": true,
+				"show_context": true,
+				"use_buffer2": true,
+				"use_gitignore": true,
+				"whole_word": false,
+				"wrap": true
+			},
+			"incremental_find":
+			{
+				"height": 46.0
+			},
+			"input":
+			{
+				"height": 0.0
+			},
+			"menu_visible": true,
+			"output.find_results":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"pinned_build_system": "",
+			"replace":
+			{
+				"height": 88.0
+			},
+			"save_all_on_build": true,
+			"select_file":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"select_project":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"select_symbol":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"show_minimap": true,
+			"show_open_files": false,
+			"show_tabs": true,
+			"side_bar_visible": true,
+			"side_bar_width": 150.0,
+			"status_bar_visible": true,
+			"template_settings":
+			{
+			}
+		},
+		"new_window_width": 640.0
+	},
+	"windows":
+	[
+		{
+			"auto_complete":
+			{
+				"selected_items":
+				[
+					[
+						"ht",
+						"html\thtml"
+					],
+					[
+						"t",
+						"table"
+					]
+				]
+			},
+			"buffers":
+			[
+				{
+					"file": "/C/Users/SDB/Documents/HTML/PAGINA3.HTML",
+					"settings":
+					{
+						"buffer_size": 1070,
+						"encoding": "UTF-8",
+						"line_ending": "Windows"
+					},
+					"undo_stack":
+					[
+						[
+							1,
+							1,
+							"insert",
+							{
+								"characters": "html"
+							},
+							"BAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAQAAAAAAAAACAAAAAAAAAAAAAAACAAAAAAAAAAMAAAAAAAAAAAAAAAMAAAAAAAAABAAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							2,
+							1,
+							"insert_completion",
+							{
+								"completion": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<title>$1</title>\n</head>\n<body>\n$0\n</body>\n</html>",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "html"
+							},
+							"AgAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAaHRtbAAAAAAAAAAArAAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAEAAAAAAAAAAQAAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							6,
+							1,
+							"right_delete",
+							null,
+							"AQAAAAAAAAAAAAAAAAAAAAAAAAAPAAAAPCFET0NUWVBFIGh0bWw+",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAA8AAAAAAAAA////////738"
+						],
+						[
+							10,
+							1,
+							"right_delete",
+							null,
+							"AQAAAA8AAAAAAAAADwAAAAAAAABeAAAACTxtZXRhIGNoYXJzZXQ9InV0Zi04Ij4KCTxtZXRhIG5hbWU9InZpZXdwb3J0IiBjb250ZW50PSJ3aWR0aD1kZXZpY2Utd2lkdGgsIGluaXRpYWwtc2NhbGU9MSI+Cg",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAPAAAAAAAAAG0AAAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							15,
+							1,
+							"right_delete",
+							null,
+							"AQAAAAAAAAAAAAAAAAAAAAAAAAABAAAACg",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							21,
+							1,
+							"insert",
+							{
+								"characters": "Concepto"
+							},
+							"CAAAABYAAAAAAAAAFwAAAAAAAAAAAAAAFwAAAAAAAAAYAAAAAAAAAAAAAAAYAAAAAAAAABkAAAAAAAAAAAAAABkAAAAAAAAAGgAAAAAAAAAAAAAAGgAAAAAAAAAbAAAAAAAAAAAAAAAbAAAAAAAAABwAAAAAAAAAAAAAABwAAAAAAAAAHQAAAAAAAAAAAAAAHQAAAAAAAAAeAAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAWAAAAAAAAABYAAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							22,
+							1,
+							"insert",
+							{
+								"characters": "2"
+							},
+							"AQAAAB4AAAAAAAAAHwAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAeAAAAAAAAAB4AAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							24,
+							1,
+							"right_delete",
+							null,
+							"AQAAAB4AAAAAAAAAHgAAAAAAAAABAAAAMg",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAeAAAAAAAAAB4AAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							25,
+							1,
+							"insert",
+							{
+								"characters": "s"
+							},
+							"AQAAAB4AAAAAAAAAHwAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAeAAAAAAAAAB4AAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							29,
+							1,
+							"insert",
+							{
+								"characters": " bg"
+							},
+							"AwAAADUAAAAAAAAANgAAAAAAAAAAAAAANgAAAAAAAAA3AAAAAAAAAAAAAAA3AAAAAAAAADgAAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAA1AAAAAAAAADUAAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							30,
+							1,
+							"insert_completion",
+							{
+								"completion": "bgcolor=\"$1\"$0",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "bgcolor"
+							},
+							"AgAAADYAAAAAAAAANgAAAAAAAAACAAAAYmc2AAAAAAAAAEAAAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAA4AAAAAAAAADgAAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							31,
+							1,
+							"insert",
+							{
+								"characters": "beige"
+							},
+							"BQAAAD8AAAAAAAAAQAAAAAAAAAAAAAAAQAAAAAAAAABBAAAAAAAAAAAAAABBAAAAAAAAAEIAAAAAAAAAAAAAAEIAAAAAAAAAQwAAAAAAAAAAAAAAQwAAAAAAAABEAAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAA/AAAAAAAAAD8AAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							33,
+							1,
+							"insert",
+							{
+								"characters": " txt"
+							},
+							"BAAAAEUAAAAAAAAARgAAAAAAAAAAAAAARgAAAAAAAABHAAAAAAAAAAAAAABHAAAAAAAAAEgAAAAAAAAAAAAAAEgAAAAAAAAASQAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABFAAAAAAAAAEUAAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							34,
+							1,
+							"insert_completion",
+							{
+								"completion": "text=\"$1\"$0",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "text"
+							},
+							"AgAAAEYAAAAAAAAARgAAAAAAAAADAAAAdHh0RgAAAAAAAABNAAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABJAAAAAAAAAEkAAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							35,
+							1,
+							"insert",
+							{
+								"characters": "green"
+							},
+							"BQAAAEwAAAAAAAAATQAAAAAAAAAAAAAATQAAAAAAAABOAAAAAAAAAAAAAABOAAAAAAAAAE8AAAAAAAAAAAAAAE8AAAAAAAAAUAAAAAAAAAAAAAAAUAAAAAAAAABRAAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABMAAAAAAAAAEwAAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							41,
+							1,
+							"insert",
+							{
+								"characters": "h2"
+							},
+							"AgAAAFQAAAAAAAAAVQAAAAAAAAAAAAAAVQAAAAAAAABWAAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABUAAAAAAAAAFQAAAAAAAAAAAAAAAAogkA"
+						],
+						[
+							43,
+							1,
+							"insert",
+							{
+								"characters": "<>"
+							},
+							"AgAAAFQAAAAAAAAAVQAAAAAAAAACAAAAaDJVAAAAAAAAAFYAAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABWAAAAAAAAAFQAAAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							45,
+							1,
+							"insert",
+							{
+								"characters": "h2"
+							},
+							"AgAAAFUAAAAAAAAAVgAAAAAAAAAAAAAAVgAAAAAAAABXAAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABVAAAAAAAAAFUAAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							47,
+							4,
+							"left_delete",
+							null,
+							"BAAAAFcAAAAAAAAAVwAAAAAAAAABAAAAPlYAAAAAAAAAVgAAAAAAAAABAAAAMlUAAAAAAAAAVQAAAAAAAAABAAAAaFQAAAAAAAAAVAAAAAAAAAABAAAAPA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABYAAAAAAAAAFgAAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							48,
+							1,
+							"insert",
+							{
+								"characters": "h2"
+							},
+							"AgAAAFQAAAAAAAAAVQAAAAAAAAAAAAAAVQAAAAAAAABWAAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABUAAAAAAAAAFQAAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							49,
+							1,
+							"insert_completion",
+							{
+								"completion": "<h2>$0</h2>",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "h2"
+							},
+							"AgAAAFQAAAAAAAAAVAAAAAAAAAACAAAAaDJUAAAAAAAAAF0AAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABWAAAAAAAAAFYAAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							54,
+							1,
+							"insert",
+							{
+								"characters": "\n\n"
+							},
+							"AgAAAF0AAAAAAAAAXgAAAAAAAAAAAAAAXgAAAAAAAABfAAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABdAAAAAAAAAF0AAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							55,
+							1,
+							"paste",
+							null,
+							"AQAAAF8AAAAAAAAA4AEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABfAAAAAAAAAF8AAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							60,
+							1,
+							"cut",
+							null,
+							"AQAAAF8AAAAAAAAAXwAAAAAAAAASAAAARnJvbnRlbmQgeSBiYWNrZW5k",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABxAAAAAAAAAF8AAAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							63,
+							1,
+							"paste",
+							null,
+							"AQAAAFgAAAAAAAAAagAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABYAAAAAAAAAFgAAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							68,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAG8AAAAAAAAAcAAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABvAAAAAAAAAG8AAAAAAAAA////////738"
+						],
+						[
+							69,
+							1,
+							"paste",
+							null,
+							"AQAAAHAAAAAAAAAAiwAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABwAAAAAAAAAHAAAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							72,
+							1,
+							"right_delete",
+							null,
+							"AQAAAHIAAAAAAAAAcgAAAAAAAAABAAAAMg",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAByAAAAAAAAAHIAAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							73,
+							1,
+							"insert",
+							{
+								"characters": "3"
+							},
+							"AQAAAHIAAAAAAAAAcwAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAByAAAAAAAAAHIAAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							77,
+							1,
+							"right_delete",
+							null,
+							"AQAAAH0AAAAAAAAAfQAAAAAAAAAJAAAAeSBiYWNrZW5k",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAB9AAAAAAAAAIYAAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							79,
+							1,
+							"right_delete",
+							null,
+							"AQAAAHwAAAAAAAAAfAAAAAAAAAABAAAAIA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAB8AAAAAAAAAHwAAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							81,
+							1,
+							"right_delete",
+							null,
+							"AQAAAH8AAAAAAAAAfwAAAAAAAAABAAAAMg",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAB/AAAAAAAAAH8AAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							82,
+							1,
+							"insert",
+							{
+								"characters": "3"
+							},
+							"AQAAAH8AAAAAAAAAgAAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAB/AAAAAAAAAH8AAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							89,
+							1,
+							"cut",
+							null,
+							"AQAAAIQAAAAAAAAAhAAAAAAAAAAyAAAAc29uIGxhcyBkb3MgcGFydGVzIHByaW5jaXBhbGVzIGRlbCBkZXNhcnJvbGxvIHdlYjo",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAACEAAAAAAAAALYAAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							92,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAHAAAAAAAAAAcQAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABwAAAAAAAAAHAAAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							94,
+							1,
+							"paste",
+							null,
+							"AQAAAHAAAAAAAAAAogAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABwAAAAAAAAAHAAAAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							98,
+							1,
+							"right_delete",
+							null,
+							"AQAAAKEAAAAAAAAAoQAAAAAAAAABAAAAOg",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAChAAAAAAAAAKEAAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							100,
+							1,
+							"right_delete",
+							null,
+							"AQAAALQAAAAAAAAAtAAAAAAAAAABAAAACg",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAC0AAAAAAAAALQAAAAAAAAAAAAAAADwikA"
+						],
+						[
+							103,
+							1,
+							"insert",
+							{
+								"characters": "\n\n"
+							},
+							"AwAAABcBAAAAAAAAGgEAAAAAAAAAAAAAGgEAAAAAAAAdAQAAAAAAAAAAAAAYAQAAAAAAABgBAAAAAAAAAgAAACAg",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAXAQAAAAAAABcBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							116,
+							1,
+							"paste",
+							null,
+							"AQAAABgBAAAAAAAAKQEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAYAQAAAAAAABgBAAAAAAAAAAAAAACwckA"
+						],
+						[
+							125,
+							1,
+							"paste",
+							null,
+							"AQAAABwBAAAAAAAAIwEAAAAAAAAIAAAARnJvbnRlbmQ",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAkAQAAAAAAABwBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							128,
+							1,
+							"insert",
+							{
+								"characters": "B"
+							},
+							"AQAAABwBAAAAAAAAHQEAAAAAAAABAAAAYg",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAdAQAAAAAAABwBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							132,
+							1,
+							"right_delete",
+							null,
+							"AQAAACsBAAAAAAAAKwEAAAAAAAAXAAAAbWllbnRyYXMgcXVlIGVsIGJhY2tlbmQ",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAArAQAAAAAAAEIBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							135,
+							1,
+							"insert",
+							{
+								"characters": "E"
+							},
+							"AQAAACwBAAAAAAAALQEAAAAAAAABAAAAZQ",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAsAQAAAAAAAC0BAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							139,
+							1,
+							"insert",
+							{
+								"characters": "E"
+							},
+							"AQAAALYAAAAAAAAAtwAAAAAAAAABAAAAZQ",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAC3AAAAAAAAALYAAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							157,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAABcBAAAAAAAAGgEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAXAQAAAAAAABcBAAAAAAAA////////738"
+						],
+						[
+							158,
+							1,
+							"paste",
+							null,
+							"AQAAABoBAAAAAAAAIgEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAaAQAAAAAAABoBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							162,
+							1,
+							"right_delete",
+							null,
+							"AQAAABoBAAAAAAAAGgEAAAAAAAAIAAAARnJvbnRlbmQ",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAaAQAAAAAAACIBAAAAAAAA////////738"
+						],
+						[
+							168,
+							1,
+							"paste",
+							null,
+							"AQAAABoBAAAAAAAAKwEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAaAQAAAAAAABoBAAAAAAAAAAAAAACwckA"
+						],
+						[
+							171,
+							1,
+							"right_delete",
+							null,
+							"AQAAABkBAAAAAAAAGQEAAAAAAAABAAAAIA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAaAQAAAAAAABkBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							173,
+							1,
+							"insert",
+							{
+								"characters": "Tecnologi"
+							},
+							"CQAAAB0BAAAAAAAAHgEAAAAAAAAAAAAAHgEAAAAAAAAfAQAAAAAAAAAAAAAfAQAAAAAAACABAAAAAAAAAAAAACABAAAAAAAAIQEAAAAAAAAAAAAAIQEAAAAAAAAiAQAAAAAAAAAAAAAiAQAAAAAAACMBAAAAAAAAAAAAACMBAAAAAAAAJAEAAAAAAAAAAAAAJAEAAAAAAAAlAQAAAAAAAAAAAAAlAQAAAAAAACYBAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAdAQAAAAAAAB0BAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							174,
+							1,
+							"insert",
+							{
+								"characters": "as"
+							},
+							"AgAAACYBAAAAAAAAJwEAAAAAAAAAAAAAJwEAAAAAAAAoAQAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAmAQAAAAAAACYBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							175,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAACgBAAAAAAAAKQEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAoAQAAAAAAACgBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							177,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAADYBAAAAAAAAOAEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAA2AQAAAAAAADYBAAAAAAAA////////738"
+						],
+						[
+							185,
+							1,
+							"insert",
+							{
+								"characters": "<>"
+							},
+							"AgAAADgBAAAAAAAAOQEAAAAAAAAAAAAAOQEAAAAAAAA6AQAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAA4AQAAAAAAADgBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							187,
+							2,
+							"right_delete",
+							null,
+							"AgAAADgBAAAAAAAAOAEAAAAAAAABAAAAPDgBAAAAAAAAOAEAAAAAAAABAAAAPg",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAA4AQAAAAAAADgBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							188,
+							1,
+							"insert",
+							{
+								"characters": "ul"
+							},
+							"AgAAADgBAAAAAAAAOQEAAAAAAAAAAAAAOQEAAAAAAAA6AQAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAA4AQAAAAAAADgBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							189,
+							1,
+							"insert_completion",
+							{
+								"completion": "<ul>$0</ul>",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "ul"
+							},
+							"AgAAADgBAAAAAAAAOAEAAAAAAAACAAAAdWw4AQAAAAAAAEEBAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAA6AQAAAAAAADoBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							190,
+							1,
+							"auto_indent_tag",
+							null,
+							"AQAAADwBAAAAAAAAQQEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAA8AQAAAAAAADwBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							191,
+							1,
+							"insert",
+							{
+								"characters": "li"
+							},
+							"AgAAAD8BAAAAAAAAQAEAAAAAAAAAAAAAQAEAAAAAAABBAQAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAA/AQAAAAAAAD8BAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							192,
+							1,
+							"insert_completion",
+							{
+								"completion": "<li>$0</li>",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "li"
+							},
+							"AgAAAD8BAAAAAAAAPwEAAAAAAAACAAAAbGk/AQAAAAAAAEgBAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABBAQAAAAAAAEEBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							193,
+							1,
+							"paste",
+							null,
+							"AQAAAEMBAAAAAAAASAEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABDAQAAAAAAAEMBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							198,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAE0BAAAAAAAAUAEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABNAQAAAAAAAE0BAAAAAAAA////////738"
+						],
+						[
+							199,
+							1,
+							"paste",
+							null,
+							"AQAAAFABAAAAAAAAXgEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABQAQAAAAAAAFABAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							202,
+							1,
+							"paste",
+							null,
+							"AQAAAFQBAAAAAAAAWAEAAAAAAAAFAAAASFRNTDU",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABZAQAAAAAAAFQBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							204,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAF0BAAAAAAAAYAEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABdAQAAAAAAAF0BAAAAAAAA////////738"
+						],
+						[
+							205,
+							1,
+							"paste",
+							null,
+							"AQAAAGABAAAAAAAAbgEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABgAQAAAAAAAGABAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							212,
+							1,
+							"insert",
+							{
+								"characters": "li"
+							},
+							"AgAAAGABAAAAAAAAYQEAAAAAAAAAAAAAYQEAAAAAAABiAQAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABgAQAAAAAAAGABAAAAAAAAAAAAAACAUUA"
+						],
+						[
+							213,
+							1,
+							"insert_completion",
+							{
+								"completion": "<li>$0</li>",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "li"
+							},
+							"AgAAAGABAAAAAAAAYAEAAAAAAAACAAAAbGlgAQAAAAAAAGkBAAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABiAQAAAAAAAGIBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							220,
+							1,
+							"cut",
+							null,
+							"AQAAAGkBAAAAAAAAaQEAAAAAAAAOAAAASmF2YVNjcmlwdCBFUzY",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAB3AQAAAAAAAGkBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							222,
+							1,
+							"paste",
+							null,
+							"AQAAAGQBAAAAAAAAcgEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABkAQAAAAAAAGQBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							224,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAHcBAAAAAAAAegEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAB3AQAAAAAAAHcBAAAAAAAA////////738"
+						],
+						[
+							227,
+							1,
+							"cut",
+							null,
+							"AQAAAHgBAAAAAAAAeAEAAAAAAAADAAAAIAkK",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAB4AQAAAAAAAHsBAAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							232,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAH4BAAAAAAAAgAEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAB+AQAAAAAAAH4BAAAAAAAA////////738"
+						],
+						[
+							238,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AgAAADgBAAAAAAAAOgEAAAAAAAAAAAAAgQEAAAAAAACBAQAAAAAAAAEAAAAg",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAA4AQAAAAAAADgBAAAAAAAAAAAAAAAAMkA"
+						],
+						[
+							240,
+							1,
+							"insert",
+							{
+								"characters": "Nivel"
+							},
+							"BQAAADgBAAAAAAAAOQEAAAAAAAAAAAAAOQEAAAAAAAA6AQAAAAAAAAAAAAA6AQAAAAAAADsBAAAAAAAAAAAAADsBAAAAAAAAPAEAAAAAAAAAAAAAPAEAAAAAAAA9AQAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAA4AQAAAAAAADgBAAAAAAAAAAAAAAAAMkA"
+						],
+						[
+							241,
+							1,
+							"insert",
+							{
+								"characters": " 1"
+							},
+							"AgAAAD0BAAAAAAAAPgEAAAAAAAAAAAAAPgEAAAAAAAA/AQAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAA9AQAAAAAAAD0BAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							243,
+							1,
+							"insert",
+							{
+								"characters": "<>"
+							},
+							"AgAAADgBAAAAAAAAOQEAAAAAAAAAAAAAOQEAAAAAAAA6AQAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAA4AQAAAAAAADgBAAAAAAAAAAAAAAAAMkA"
+						],
+						[
+							245,
+							1,
+							"insert",
+							{
+								"characters": "h2"
+							},
+							"AgAAADkBAAAAAAAAOgEAAAAAAAAAAAAAOgEAAAAAAAA7AQAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAA5AQAAAAAAADkBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							250,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAEMBAAAAAAAARAEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABDAQAAAAAAAEMBAAAAAAAA////////738"
+						],
+						[
+							251,
+							1,
+							"paste",
+							null,
+							"AQAAAEQBAAAAAAAASAEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABEAQAAAAAAAEQBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							253,
+							1,
+							"close_tag",
+							{
+								"insert_slash": true
+							},
+							"AQAAAEUBAAAAAAAARgEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABFAQAAAAAAAEUBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							263,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAJEBAAAAAAAAkwEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAACRAQAAAAAAAJEBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							264,
+							1,
+							"paste",
+							null,
+							"AQAAAJMBAAAAAAAApAEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAACTAQAAAAAAAJMBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							267,
+							1,
+							"insert",
+							{
+								"characters": "2"
+							},
+							"AQAAAJ0BAAAAAAAAngEAAAAAAAABAAAAMQ",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAACeAQAAAAAAAJ0BAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							271,
+							1,
+							"paste",
+							null,
+							"AQAAAKUBAAAAAAAAqgEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAClAQAAAAAAAKUBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							279,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAKQBAAAAAAAApgEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAACkAQAAAAAAAKQBAAAAAAAA////////738"
+						],
+						[
+							286,
+							1,
+							"paste",
+							null,
+							"AQAAAKYBAAAAAAAA7AEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAACmAQAAAAAAAKYBAAAAAAAAAAAAAACAWkA"
+						],
+						[
+							293,
+							1,
+							"cut",
+							null,
+							"AQAAAO0BAAAAAAAA7QEAAAAAAAAFAAAAUmVhY3Q",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAADyAQAAAAAAAO0BAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							298,
+							1,
+							"paste",
+							null,
+							"AQAAALEBAAAAAAAAtgEAAAAAAAAFAAAASFRNTDU",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAC2AQAAAAAAALEBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							303,
+							1,
+							"right_delete",
+							null,
+							"AQAAAMIBAAAAAAAAwgEAAAAAAAAEAAAAQ1NTMw",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAADGAQAAAAAAAMIBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							306,
+							1,
+							"right_delete",
+							null,
+							"AQAAAM4BAAAAAAAAzgEAAAAAAAAOAAAASmF2YVNjcmlwdCBFUzY",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAADOAQAAAAAAANwBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							309,
+							1,
+							"paste",
+							null,
+							"AQAAAMIBAAAAAAAAxwEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAADCAQAAAAAAAMIBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							312,
+							1,
+							"paste",
+							null,
+							"AQAAANMBAAAAAAAA2gEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAADTAQAAAAAAANMBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							315,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAN8BAAAAAAAA4gEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAADfAQAAAAAAAN8BAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							316,
+							1,
+							"paste",
+							null,
+							"AQAAAOIBAAAAAAAA6AEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAADiAQAAAAAAAOIBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							322,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAN8BAAAAAAAA4gEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAADfAQAAAAAAAN8BAAAAAAAA////////738"
+						],
+						[
+							323,
+							1,
+							"paste",
+							null,
+							"AQAAAOIBAAAAAAAA8gEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAADiAQAAAAAAAOIBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							326,
+							1,
+							"cut",
+							null,
+							"AQAAAPUBAAAAAAAA9QEAAAAAAAAGAAAAU3ZlbHRl",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAD7AQAAAAAAAPUBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							330,
+							1,
+							"paste",
+							null,
+							"AQAAAOYBAAAAAAAA7AEAAAAAAAAHAAAAQW5ndWxhcg",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAADmAQAAAAAAAO0BAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							334,
+							1,
+							"right_delete",
+							null,
+							"AQAAAPIBAAAAAAAA8gEAAAAAAAADAAAAIAkK",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAADyAQAAAAAAAPUBAAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							337,
+							1,
+							"insert",
+							{
+								"characters": "\n\n"
+							},
+							"AgAAAPkBAAAAAAAA+gEAAAAAAAAAAAAA+gEAAAAAAAD7AQAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAD5AQAAAAAAAPkBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							339,
+							1,
+							"paste",
+							null,
+							"AQAAAPoBAAAAAAAAygIAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAD6AQAAAAAAAPoBAAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							344,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAPgBAAAAAAAA+gEAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAD4AQAAAAAAAPgBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							345,
+							1,
+							"paste",
+							null,
+							"AQAAAPoBAAAAAAAAXwIAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAD6AQAAAAAAAPoBAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							348,
+							1,
+							"insert",
+							{
+								"characters": "3"
+							},
+							"AQAAAAQCAAAAAAAABQIAAAAAAAABAAAAMg",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAEAgAAAAAAAAUCAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							354,
+							1,
+							"paste",
+							null,
+							"AQAAAAYCAAAAAAAAHwIAAAAAAAAAAAAA",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAGAgAAAAAAAAYCAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							364,
+							1,
+							"paste",
+							null,
+							"AQAAADECAAAAAAAAOAIAAAAAAAAFAAAAUmVhY3Q",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAAAxAgAAAAAAADYCAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							379,
+							1,
+							"paste",
+							null,
+							"AQAAAEQCAAAAAAAAUQIAAAAAAAAFAAAAVnVlIDM",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABJAgAAAAAAAEQCAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							387,
+							1,
+							"paste",
+							null,
+							"AQAAAF0CAAAAAAAAaAIAAAAAAAAHAAAAQW5ndWxhcg",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABdAgAAAAAAAGQCAAAAAAAAAAAAAAAA8L8"
+						],
+						[
+							391,
+							1,
+							"cut",
+							null,
+							"AQAAAG4CAAAAAAAAbgIAAAAAAAASAAAAIAk8bGk+U3ZlbHRlPC9saT4K",
+							"AgAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/AAAAAAEAAABuAgAAAAAAAIACAAAAAAAAAAAAAAAAAAA"
+						]
+					]
+				},
+				{
+					"file": "/C/Users/SDB/Documents/HTML/PAGINA9.HTML",
+					"settings":
+					{
+						"buffer_size": 1361,
+						"encoding": "UTF-8",
+						"line_ending": "Windows"
+					},
+					"undo_stack":
+					[
+						[
+							1,
+							1,
+							"insert",
+							{
+								"characters": "html"
+							},
+							"BAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAQAAAAAAAAACAAAAAAAAAAAAAAACAAAAAAAAAAMAAAAAAAAAAAAAAAMAAAAAAAAABAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							2,
+							1,
+							"insert_completion",
+							{
+								"completion": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<title>$1</title>\n</head>\n<body>\n$0\n</body>\n</html>",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "html"
+							},
+							"AgAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAaHRtbAAAAAAAAAAArAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAABAAAAAAAAAAEAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							6,
+							1,
+							"cut",
+							null,
+							"AQAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAPCFET0NUWVBFIGh0bWw+Cg",
+							"AQAAAAAAAAABAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							9,
+							1,
+							"right_delete",
+							null,
+							"AQAAAA4AAAAAAAAADgAAAAAAAABeAAAACTxtZXRhIGNoYXJzZXQ9InV0Zi04Ij4KCTxtZXRhIG5hbWU9InZpZXdwb3J0IiBjb250ZW50PSJ3aWR0aD1kZXZpY2Utd2lkdGgsIGluaXRpYWwtc2NhbGU9MSI+Cg",
+							"AQAAAAAAAAABAAAADgAAAAAAAABsAAAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							12,
+							1,
+							"insert",
+							{
+								"characters": "Tablas"
+							},
+							"BgAAABYAAAAAAAAAFwAAAAAAAAAAAAAAFwAAAAAAAAAYAAAAAAAAAAAAAAAYAAAAAAAAABkAAAAAAAAAAAAAABkAAAAAAAAAGgAAAAAAAAAAAAAAGgAAAAAAAAAbAAAAAAAAAAAAAAAbAAAAAAAAABwAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAFgAAAAAAAAAWAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							13,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAABwAAAAAAAAAHQAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAHAAAAAAAAAAcAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							15,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAABYAAAAAAAAAFwAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAFgAAAAAAAAAWAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							18,
+							1,
+							"insert",
+							{
+								"characters": " bg"
+							},
+							"AwAAADQAAAAAAAAANQAAAAAAAAAAAAAANQAAAAAAAAA2AAAAAAAAAAAAAAA2AAAAAAAAADcAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAANAAAAAAAAAA0AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							19,
+							1,
+							"insert_completion",
+							{
+								"completion": "bgcolor=\"$1\"$0",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "bgcolor"
+							},
+							"AgAAADUAAAAAAAAANQAAAAAAAAACAAAAYmc1AAAAAAAAAD8AAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAANwAAAAAAAAA3AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							20,
+							1,
+							"insert",
+							{
+								"characters": "red"
+							},
+							"AwAAAD4AAAAAAAAAPwAAAAAAAAAAAAAAPwAAAAAAAABAAAAAAAAAAAAAAABAAAAAAAAAAEEAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAPgAAAAAAAAA+AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							23,
+							1,
+							"insert",
+							{
+								"characters": " tex"
+							},
+							"BAAAAEIAAAAAAAAAQwAAAAAAAAAAAAAAQwAAAAAAAABEAAAAAAAAAAAAAABEAAAAAAAAAEUAAAAAAAAAAAAAAEUAAAAAAAAARgAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAQgAAAAAAAABCAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							24,
+							1,
+							"insert_completion",
+							{
+								"completion": "text=\"$1\"$0",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "text"
+							},
+							"AgAAAEMAAAAAAAAAQwAAAAAAAAADAAAAdGV4QwAAAAAAAABKAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAARgAAAAAAAABGAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							33,
+							1,
+							"paste",
+							null,
+							"AQAAAD4AAAAAAAAARAAAAAAAAAADAAAAcmVk",
+							"AQAAAAAAAAABAAAAPgAAAAAAAABBAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							36,
+							1,
+							"insert",
+							{
+								"characters": "#"
+							},
+							"AQAAAD4AAAAAAAAAPwAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAPgAAAAAAAAA+AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							39,
+							1,
+							"insert",
+							{
+								"characters": "#f3"
+							},
+							"AwAAAE0AAAAAAAAATgAAAAAAAAAAAAAATgAAAAAAAABPAAAAAAAAAAAAAABPAAAAAAAAAFAAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAATQAAAAAAAABNAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							40,
+							1,
+							"insert",
+							{
+								"characters": "f4f1"
+							},
+							"BAAAAFAAAAAAAAAAUQAAAAAAAAAAAAAAUQAAAAAAAABSAAAAAAAAAAAAAABSAAAAAAAAAFMAAAAAAAAAAAAAAFMAAAAAAAAAVAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAUAAAAAAAAABQAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							42,
+							1,
+							"insert",
+							{
+								"characters": "h1"
+							},
+							"AgAAAFcAAAAAAAAAWAAAAAAAAAAAAAAAWAAAAAAAAABZAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAVwAAAAAAAABXAAAAAAAAAAAAAAAAWIRA"
+						],
+						[
+							43,
+							1,
+							"insert_completion",
+							{
+								"completion": "<h1>$0</h1>",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "h1"
+							},
+							"AgAAAFcAAAAAAAAAVwAAAAAAAAACAAAAaDFXAAAAAAAAAGAAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAWQAAAAAAAABZAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							44,
+							1,
+							"insert",
+							{
+								"characters": " tablas"
+							},
+							"BwAAAFsAAAAAAAAAXAAAAAAAAAAAAAAAXAAAAAAAAABdAAAAAAAAAAAAAABdAAAAAAAAAF4AAAAAAAAAAAAAAF4AAAAAAAAAXwAAAAAAAAAAAAAAXwAAAAAAAABgAAAAAAAAAAAAAABgAAAAAAAAAGEAAAAAAAAAAAAAAGEAAAAAAAAAYgAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAWwAAAAAAAABbAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							46,
+							1,
+							"right_delete",
+							null,
+							"AQAAAFwAAAAAAAAAXAAAAAAAAAABAAAAdA",
+							"AQAAAAAAAAABAAAAXAAAAAAAAABcAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							47,
+							1,
+							"insert",
+							{
+								"characters": "t"
+							},
+							"AQAAAFwAAAAAAAAAXQAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAXAAAAAAAAABcAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							49,
+							1,
+							"right_delete",
+							null,
+							"AQAAAGEAAAAAAAAAYQAAAAAAAAABAAAAcw",
+							"AQAAAAAAAAABAAAAYQAAAAAAAABhAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							50,
+							1,
+							"insert",
+							{
+								"characters": " para"
+							},
+							"BQAAAGEAAAAAAAAAYgAAAAAAAAAAAAAAYgAAAAAAAABjAAAAAAAAAAAAAABjAAAAAAAAAGQAAAAAAAAAAAAAAGQAAAAAAAAAZQAAAAAAAAAAAAAAZQAAAAAAAABmAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAYQAAAAAAAABhAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							51,
+							1,
+							"insert",
+							{
+								"characters": " el"
+							},
+							"AwAAAGYAAAAAAAAAZwAAAAAAAAAAAAAAZwAAAAAAAABoAAAAAAAAAAAAAABoAAAAAAAAAGkAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAZgAAAAAAAABmAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							52,
+							1,
+							"insert",
+							{
+								"characters": " que"
+							},
+							"BAAAAGkAAAAAAAAAagAAAAAAAAAAAAAAagAAAAAAAABrAAAAAAAAAAAAAABrAAAAAAAAAGwAAAAAAAAAAAAAAGwAAAAAAAAAbQAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAaQAAAAAAAABpAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							53,
+							1,
+							"insert",
+							{
+								"characters": " no"
+							},
+							"AwAAAG0AAAAAAAAAbgAAAAAAAAAAAAAAbgAAAAAAAABvAAAAAAAAAAAAAABvAAAAAAAAAHAAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAbQAAAAAAAABtAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							54,
+							1,
+							"insert",
+							{
+								"characters": " estudie"
+							},
+							"CAAAAHAAAAAAAAAAcQAAAAAAAAAAAAAAcQAAAAAAAAByAAAAAAAAAAAAAAByAAAAAAAAAHMAAAAAAAAAAAAAAHMAAAAAAAAAdAAAAAAAAAAAAAAAdAAAAAAAAAB1AAAAAAAAAAAAAAB1AAAAAAAAAHYAAAAAAAAAAAAAAHYAAAAAAAAAdwAAAAAAAAAAAAAAdwAAAAAAAAB4AAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAcAAAAAAAAABwAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							60,
+							1,
+							"insert",
+							{
+								"characters": "T"
+							},
+							"AQAAAFwAAAAAAAAAXQAAAAAAAAABAAAAdA",
+							"AQAAAAAAAAABAAAAXAAAAAAAAABdAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							63,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAH0AAAAAAAAAfgAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAfQAAAAAAAAB9AAAAAAAAAP///////+9/"
+						],
+						[
+							64,
+							1,
+							"insert",
+							{
+								"characters": "<t"
+							},
+							"AgAAAH4AAAAAAAAAfwAAAAAAAAAAAAAAfwAAAAAAAACAAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAfgAAAAAAAAB+AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							68,
+							1,
+							"insert_completion",
+							{
+								"completion": "table>$0</table>",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "table"
+							},
+							"AgAAAH8AAAAAAAAAfwAAAAAAAAABAAAAdH8AAAAAAAAAjQAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAgAAAAAAAAACAAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							71,
+							1,
+							"auto_indent_tag",
+							null,
+							"AQAAAIUAAAAAAAAAiAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAhQAAAAAAAACFAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							72,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAIcAAAAAAAAAiQAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAhwAAAAAAAACHAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							76,
+							1,
+							"insert",
+							{
+								"characters": " br"
+							},
+							"BAAAAIQAAAAAAAAAhQAAAAAAAAAAAAAAiQAAAAAAAACJAAAAAAAAAAEAAAAJhQAAAAAAAACGAAAAAAAAAAAAAACGAAAAAAAAAIcAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAhAAAAAAAAACEAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							77,
+							1,
+							"insert_completion",
+							{
+								"completion": "border=\"$1\"$0",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "border"
+							},
+							"AgAAAIUAAAAAAAAAhQAAAAAAAAACAAAAYnKFAAAAAAAAAI4AAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAhwAAAAAAAACHAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							78,
+							1,
+							"insert",
+							{
+								"characters": "3"
+							},
+							"AQAAAI0AAAAAAAAAjgAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAjQAAAAAAAACNAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							80,
+							1,
+							"insert",
+							{
+								"characters": " ali"
+							},
+							"BAAAAI8AAAAAAAAAkAAAAAAAAAAAAAAAkAAAAAAAAACRAAAAAAAAAAAAAACRAAAAAAAAAJIAAAAAAAAAAAAAAJIAAAAAAAAAkwAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAjwAAAAAAAACPAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							81,
+							1,
+							"insert_completion",
+							{
+								"completion": "align=\"$1\"$0",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "align"
+							},
+							"AgAAAJAAAAAAAAAAkAAAAAAAAAADAAAAYWxpkAAAAAAAAACYAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAkwAAAAAAAACTAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							82,
+							1,
+							"insert",
+							{
+								"characters": "center"
+							},
+							"BgAAAJcAAAAAAAAAmAAAAAAAAAAAAAAAmAAAAAAAAACZAAAAAAAAAAAAAACZAAAAAAAAAJoAAAAAAAAAAAAAAJoAAAAAAAAAmwAAAAAAAAAAAAAAmwAAAAAAAACcAAAAAAAAAAAAAACcAAAAAAAAAJ0AAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAlwAAAAAAAACXAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							84,
+							1,
+							"insert",
+							{
+								"characters": " br"
+							},
+							"AwAAAJ4AAAAAAAAAnwAAAAAAAAAAAAAAnwAAAAAAAACgAAAAAAAAAAAAAACgAAAAAAAAAKEAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAngAAAAAAAACeAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							85,
+							1,
+							"insert",
+							{
+								"characters": "oder"
+							},
+							"BAAAAKEAAAAAAAAAogAAAAAAAAAAAAAAogAAAAAAAACjAAAAAAAAAAAAAACjAAAAAAAAAKQAAAAAAAAAAAAAAKQAAAAAAAAApQAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAoQAAAAAAAAChAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							86,
+							1,
+							"insert_completion",
+							{
+								"completion": "border=\"$1\"$0",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "border"
+							},
+							"AgAAAJ8AAAAAAAAAnwAAAAAAAAAGAAAAYnJvZGVynwAAAAAAAACoAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAApQAAAAAAAAClAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							88,
+							1,
+							"insert",
+							{
+								"characters": "color"
+							},
+							"BQAAAKUAAAAAAAAApgAAAAAAAAAAAAAApgAAAAAAAACnAAAAAAAAAAAAAACnAAAAAAAAAKgAAAAAAAAAAAAAAKgAAAAAAAAAqQAAAAAAAAAAAAAAqQAAAAAAAACqAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAApQAAAAAAAAClAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							90,
+							1,
+							"insert",
+							{
+								"characters": "bla"
+							},
+							"AwAAAKwAAAAAAAAArQAAAAAAAAAAAAAArQAAAAAAAACuAAAAAAAAAAAAAACuAAAAAAAAAK8AAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAArAAAAAAAAACsAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							94,
+							1,
+							"insert",
+							{
+								"characters": "ck"
+							},
+							"AgAAAK8AAAAAAAAAsAAAAAAAAAAAAAAAsAAAAAAAAACxAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAArwAAAAAAAACvAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							100,
+							1,
+							"insert",
+							{
+								"characters": "#25"
+							},
+							"AwAAAKwAAAAAAAAArQAAAAAAAAAFAAAAYmxhY2utAAAAAAAAAK4AAAAAAAAAAAAAAK4AAAAAAAAArwAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAsQAAAAAAAACsAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							101,
+							1,
+							"insert",
+							{
+								"characters": "2720"
+							},
+							"BAAAAK8AAAAAAAAAsAAAAAAAAAAAAAAAsAAAAAAAAACxAAAAAAAAAAAAAACxAAAAAAAAALIAAAAAAAAAAAAAALIAAAAAAAAAswAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAArwAAAAAAAACvAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							104,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAALUAAAAAAAAAtwAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAtQAAAAAAAAC1AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							105,
+							1,
+							"right_delete",
+							null,
+							"AQAAALcAAAAAAAAAtwAAAAAAAAABAAAACg",
+							"AQAAAAAAAAABAAAAtwAAAAAAAAC3AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							106,
+							1,
+							"insert",
+							{
+								"characters": "th"
+							},
+							"AgAAALcAAAAAAAAAuAAAAAAAAAAAAAAAuAAAAAAAAAC5AAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAtwAAAAAAAAC3AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							107,
+							1,
+							"insert_completion",
+							{
+								"completion": "<th>$0</th>",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "th"
+							},
+							"AgAAALcAAAAAAAAAtwAAAAAAAAACAAAAdGi3AAAAAAAAAMAAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAuQAAAAAAAAC5AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							110,
+							1,
+							"cut",
+							null,
+							"AQAAALcAAAAAAAAAtwAAAAAAAAAKAAAAPHRoPjwvdGg+CQ",
+							"AQAAAAAAAAABAAAAtwAAAAAAAADBAAAAAAAAAP///////+9/"
+						],
+						[
+							111,
+							1,
+							"insert",
+							{
+								"characters": "tr"
+							},
+							"AgAAALcAAAAAAAAAuAAAAAAAAAAAAAAAuAAAAAAAAAC5AAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAtwAAAAAAAAC3AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							112,
+							1,
+							"insert_completion",
+							{
+								"completion": "<tr>$0</tr>",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "tr"
+							},
+							"AgAAALcAAAAAAAAAtwAAAAAAAAACAAAAdHK3AAAAAAAAAMAAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAuQAAAAAAAAC5AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							113,
+							1,
+							"auto_indent_tag",
+							null,
+							"AQAAALsAAAAAAAAAwAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAuwAAAAAAAAC7AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							114,
+							1,
+							"insert",
+							{
+								"characters": "th"
+							},
+							"AgAAAL4AAAAAAAAAvwAAAAAAAAAAAAAAvwAAAAAAAADAAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAvgAAAAAAAAC+AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							115,
+							1,
+							"insert_completion",
+							{
+								"completion": "<th>$0</th>",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "th"
+							},
+							"AgAAAL4AAAAAAAAAvgAAAAAAAAACAAAAdGi+AAAAAAAAAMcAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAwAAAAAAAAADAAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							116,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAMIAAAAAAAAAwwAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAwgAAAAAAAADCAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							117,
+							1,
+							"insert",
+							{
+								"characters": "Ta"
+							},
+							"AgAAAMMAAAAAAAAAxAAAAAAAAAAAAAAAxAAAAAAAAADFAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAwwAAAAAAAADDAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							118,
+							1,
+							"left_delete",
+							null,
+							"AQAAAMQAAAAAAAAAxAAAAAAAAAABAAAAYQ",
+							"AQAAAAAAAAABAAAAxQAAAAAAAADFAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							119,
+							1,
+							"insert",
+							{
+								"characters": "itulo"
+							},
+							"BQAAAMQAAAAAAAAAxQAAAAAAAAAAAAAAxQAAAAAAAADGAAAAAAAAAAAAAADGAAAAAAAAAMcAAAAAAAAAAAAAAMcAAAAAAAAAyAAAAAAAAAAAAAAAyAAAAAAAAADJAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAxAAAAAAAAADEAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							120,
+							1,
+							"insert",
+							{
+								"characters": " de"
+							},
+							"AwAAAMkAAAAAAAAAygAAAAAAAAAAAAAAygAAAAAAAADLAAAAAAAAAAAAAADLAAAAAAAAAMwAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAyQAAAAAAAADJAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							121,
+							1,
+							"insert",
+							{
+								"characters": " la"
+							},
+							"AwAAAMwAAAAAAAAAzQAAAAAAAAAAAAAAzQAAAAAAAADOAAAAAAAAAAAAAADOAAAAAAAAAM8AAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAzAAAAAAAAADMAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							122,
+							1,
+							"insert",
+							{
+								"characters": " tabla"
+							},
+							"BgAAAM8AAAAAAAAA0AAAAAAAAAAAAAAA0AAAAAAAAADRAAAAAAAAAAAAAADRAAAAAAAAANIAAAAAAAAAAAAAANIAAAAAAAAA0wAAAAAAAAAAAAAA0wAAAAAAAADUAAAAAAAAAAAAAADUAAAAAAAAANUAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAzwAAAAAAAADPAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							123,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAANUAAAAAAAAA1gAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA1QAAAAAAAADVAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							125,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAOIAAAAAAAAA5AAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA4gAAAAAAAADiAAAAAAAAAAAAAAAAmIFA"
+						],
+						[
+							126,
+							1,
+							"insert",
+							{
+								"characters": "tr"
+							},
+							"AgAAAOQAAAAAAAAA5QAAAAAAAAAAAAAA5QAAAAAAAADmAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA5AAAAAAAAADkAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							127,
+							1,
+							"insert_completion",
+							{
+								"completion": "<tr>$0</tr>",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "tr"
+							},
+							"AgAAAOQAAAAAAAAA5AAAAAAAAAACAAAAdHLkAAAAAAAAAO0AAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA5gAAAAAAAADmAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							128,
+							1,
+							"auto_indent_tag",
+							null,
+							"AQAAAOgAAAAAAAAA7QAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA6AAAAAAAAADoAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							129,
+							1,
+							"insert",
+							{
+								"characters": "ts"
+							},
+							"AgAAAOsAAAAAAAAA7AAAAAAAAAAAAAAA7AAAAAAAAADtAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA6wAAAAAAAADrAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							130,
+							1,
+							"left_delete",
+							null,
+							"AQAAAOwAAAAAAAAA7AAAAAAAAAABAAAAcw",
+							"AQAAAAAAAAABAAAA7QAAAAAAAADtAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							131,
+							1,
+							"insert",
+							{
+								"characters": "d"
+							},
+							"AQAAAOwAAAAAAAAA7QAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA7AAAAAAAAADsAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							132,
+							1,
+							"insert_completion",
+							{
+								"completion": "<td>$0</td>",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "td"
+							},
+							"AgAAAOsAAAAAAAAA6wAAAAAAAAACAAAAdGTrAAAAAAAAAPQAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA7QAAAAAAAADtAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							133,
+							1,
+							"insert",
+							{
+								"characters": " Cen"
+							},
+							"BAAAAO8AAAAAAAAA8AAAAAAAAAAAAAAA8AAAAAAAAADxAAAAAAAAAAAAAADxAAAAAAAAAPIAAAAAAAAAAAAAAPIAAAAAAAAA8wAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA7wAAAAAAAADvAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							134,
+							1,
+							"insert",
+							{
+								"characters": "lda"
+							},
+							"AwAAAPMAAAAAAAAA9AAAAAAAAAAAAAAA9AAAAAAAAAD1AAAAAAAAAAAAAAD1AAAAAAAAAPYAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA8wAAAAAAAADzAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							135,
+							1,
+							"insert",
+							{
+								"characters": " sin"
+							},
+							"BAAAAPYAAAAAAAAA9wAAAAAAAAAAAAAA9wAAAAAAAAD4AAAAAAAAAAAAAAD4AAAAAAAAAPkAAAAAAAAAAAAAAPkAAAAAAAAA+gAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA9gAAAAAAAAD2AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							136,
+							1,
+							"insert",
+							{
+								"characters": " titulo"
+							},
+							"BwAAAPoAAAAAAAAA+wAAAAAAAAAAAAAA+wAAAAAAAAD8AAAAAAAAAAAAAAD8AAAAAAAAAP0AAAAAAAAAAAAAAP0AAAAAAAAA/gAAAAAAAAAAAAAA/gAAAAAAAAD/AAAAAAAAAAAAAAD/AAAAAAAAAAABAAAAAAAAAAAAAAABAAAAAAAAAQEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA+gAAAAAAAAD6AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							137,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAAEBAAAAAAAAAgEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAQEAAAAAAAABAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							141,
+							1,
+							"right_delete",
+							null,
+							"AQAAAPIAAAAAAAAA8gAAAAAAAAABAAAAbg",
+							"AQAAAAAAAAABAAAA8gAAAAAAAADyAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							145,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAALQAAAAAAAAAtQAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAtAAAAAAAAAC0AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							146,
+							1,
+							"insert",
+							{
+								"characters": "hi"
+							},
+							"AgAAALUAAAAAAAAAtgAAAAAAAAAAAAAAtgAAAAAAAAC3AAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAtQAAAAAAAAC1AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							147,
+							1,
+							"left_delete",
+							null,
+							"AQAAALYAAAAAAAAAtgAAAAAAAAABAAAAaQ",
+							"AQAAAAAAAAABAAAAtwAAAAAAAAC3AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							148,
+							1,
+							"insert",
+							{
+								"characters": "ei"
+							},
+							"AgAAALYAAAAAAAAAtwAAAAAAAAAAAAAAtwAAAAAAAAC4AAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAtgAAAAAAAAC2AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							149,
+							1,
+							"insert",
+							{
+								"characters": "ght="
+							},
+							"BAAAALgAAAAAAAAAuQAAAAAAAAAAAAAAuQAAAAAAAAC6AAAAAAAAAAAAAAC6AAAAAAAAALsAAAAAAAAAAAAAALsAAAAAAAAAvAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAuAAAAAAAAAC4AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							150,
+							1,
+							"insert",
+							{
+								"characters": "500"
+							},
+							"AwAAALwAAAAAAAAAvQAAAAAAAAAAAAAAvQAAAAAAAAC+AAAAAAAAAAAAAAC+AAAAAAAAAL8AAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAvAAAAAAAAAC8AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							155,
+							1,
+							"insert",
+							{
+								"characters": "width"
+							},
+							"BQAAALUAAAAAAAAAtgAAAAAAAAAGAAAAaGVpZ2h0tgAAAAAAAAC3AAAAAAAAAAAAAAC3AAAAAAAAALgAAAAAAAAAAAAAALgAAAAAAAAAuQAAAAAAAAAAAAAAuQAAAAAAAAC6AAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAtQAAAAAAAAC7AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							159,
+							1,
+							"insert",
+							{
+								"characters": "3"
+							},
+							"AQAAALsAAAAAAAAAvAAAAAAAAAABAAAANQ",
+							"AQAAAAAAAAABAAAAvAAAAAAAAAC7AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							161,
+							1,
+							"right_delete",
+							null,
+							"AQAAABgBAAAAAAAAGAEAAAAAAAABAAAACg",
+							"AQAAAAAAAAABAAAAGAEAAAAAAAAYAQAAAAAAAAAAAAAADJFA"
+						],
+						[
+							163,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAACABAAAAAAAAIQEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAIAEAAAAAAAAgAQAAAAAAAP///////+9/"
+						],
+						[
+							185,
+							1,
+							"insert",
+							{
+								"characters": "cells"
+							},
+							"BQAAACEBAAAAAAAAIgEAAAAAAAAAAAAAIgEAAAAAAAAjAQAAAAAAAAAAAAAjAQAAAAAAACQBAAAAAAAAAAAAACQBAAAAAAAAJQEAAAAAAAAAAAAAJQEAAAAAAAAmAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAIQEAAAAAAAAhAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							187,
+							1,
+							"right_delete",
+							null,
+							"AQAAACEBAAAAAAAAIQEAAAAAAAAFAAAAY2VsbHM",
+							"AQAAAAAAAAABAAAAJgEAAAAAAAAhAQAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							193,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAACEBAAAAAAAAIgEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAIQEAAAAAAAAhAQAAAAAAAAAAAAAAwF5A"
+						],
+						[
+							195,
+							1,
+							"insert",
+							{
+								"characters": "\ntr"
+							},
+							"AwAAACEBAAAAAAAAIgEAAAAAAAAAAAAAIgEAAAAAAAAjAQAAAAAAAAAAAAAjAQAAAAAAACQBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAIQEAAAAAAAAhAQAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							196,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAACQBAAAAAAAAJQEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAJAEAAAAAAAAkAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							199,
+							1,
+							"insert",
+							{
+								"characters": "tabla"
+							},
+							"BQAAACIBAAAAAAAAIwEAAAAAAAACAAAAdHIjAQAAAAAAACQBAAAAAAAAAAAAACQBAAAAAAAAJQEAAAAAAAAAAAAAJQEAAAAAAAAmAQAAAAAAAAAAAAAmAQAAAAAAACcBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAJAEAAAAAAAAiAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							201,
+							1,
+							"right_delete",
+							null,
+							"AQAAACYBAAAAAAAAJgEAAAAAAAABAAAAYQ",
+							"AQAAAAAAAAABAAAAJgEAAAAAAAAmAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							202,
+							1,
+							"insert",
+							{
+								"characters": "e"
+							},
+							"AQAAACYBAAAAAAAAJwEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAJgEAAAAAAAAmAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							203,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAACcBAAAAAAAAKAEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAJwEAAAAAAAAnAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							205,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAACcBAAAAAAAAKAEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAJwEAAAAAAAAnAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							208,
+							1,
+							"right_delete",
+							null,
+							"AQAAACIBAAAAAAAAIgEAAAAAAAAFAAAAdGFibGU",
+							"AQAAAAAAAAABAAAAJwEAAAAAAAAiAQAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							213,
+							1,
+							"left_delete",
+							null,
+							"AQAAACQBAAAAAAAAJAEAAAAAAAABAAAAIA",
+							"AQAAAAAAAAABAAAAJQEAAAAAAAAlAQAAAAAAAAAAAAAA4JFA"
+						],
+						[
+							214,
+							1,
+							"paste",
+							null,
+							"AQAAACQBAAAAAAAAZQEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAJAEAAAAAAAAkAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							215,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAGUBAAAAAAAAaQEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAZQEAAAAAAABlAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							216,
+							1,
+							"insert",
+							{
+								"characters": "<"
+							},
+							"AQAAAGkBAAAAAAAAagEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAaQEAAAAAAABpAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							217,
+							1,
+							"close_tag",
+							{
+								"insert_slash": true
+							},
+							"AwAAAGoBAAAAAAAAcQEAAAAAAAAAAAAAZgEAAAAAAABmAQAAAAAAAAMAAAAgIAlmAQAAAAAAAGgBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAagEAAAAAAABqAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							220,
+							1,
+							"insert",
+							{
+								"characters": "\ntr"
+							},
+							"AwAAAGUBAAAAAAAAaQEAAAAAAAAAAAAAaQEAAAAAAABqAQAAAAAAAAAAAABqAQAAAAAAAGsBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAZQEAAAAAAABlAQAAAAAAAP///////+9/"
+						],
+						[
+							221,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAGsBAAAAAAAAbAEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAawEAAAAAAABrAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							223,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAGsBAAAAAAAAbAEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAawEAAAAAAABrAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							226,
+							1,
+							"insert",
+							{
+								"characters": "<tr"
+							},
+							"AwAAAGkBAAAAAAAAagEAAAAAAAACAAAAdHJqAQAAAAAAAGsBAAAAAAAAAAAAAGsBAAAAAAAAbAEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAawEAAAAAAABpAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							228,
+							1,
+							"insert",
+							{
+								"characters": ">"
+							},
+							"AQAAAGwBAAAAAAAAbQEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAbAEAAAAAAABsAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							231,
+							1,
+							"insert",
+							{
+								"characters": " <"
+							},
+							"AgAAAG0BAAAAAAAAbgEAAAAAAAAAAAAAbgEAAAAAAABvAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAbQEAAAAAAABtAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							232,
+							1,
+							"close_tag",
+							{
+								"insert_slash": true
+							},
+							"AQAAAG8BAAAAAAAAcwEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAbwEAAAAAAABvAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							235,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAG4BAAAAAAAAcgEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAbgEAAAAAAABuAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							238,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAG4BAAAAAAAAcwEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAbgEAAAAAAABuAQAAAAAAAP///////+9/"
+						],
+						[
+							239,
+							1,
+							"insert",
+							{
+								"characters": " th"
+							},
+							"AwAAAHMBAAAAAAAAdAEAAAAAAAAAAAAAdAEAAAAAAAB1AQAAAAAAAAAAAAB1AQAAAAAAAHYBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAcwEAAAAAAABzAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							241,
+							1,
+							"insert",
+							{
+								"characters": "<>"
+							},
+							"AgAAAHQBAAAAAAAAdQEAAAAAAAACAAAAdGh1AQAAAAAAAHYBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAdgEAAAAAAAB0AQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							243,
+							1,
+							"insert",
+							{
+								"characters": "th"
+							},
+							"AgAAAHUBAAAAAAAAdgEAAAAAAAAAAAAAdgEAAAAAAAB3AQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAdQEAAAAAAAB1AQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							245,
+							1,
+							"insert",
+							{
+								"characters": " <"
+							},
+							"AgAAAHgBAAAAAAAAeQEAAAAAAAAAAAAAeQEAAAAAAAB6AQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAeAEAAAAAAAB4AQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							246,
+							1,
+							"close_tag",
+							{
+								"insert_slash": true
+							},
+							"AQAAAHoBAAAAAAAAfgEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAegEAAAAAAAB6AQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							249,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAHgBAAAAAAAAeQEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAeAEAAAAAAAB4AQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							250,
+							1,
+							"insert",
+							{
+								"characters": "Usuarios"
+							},
+							"CAAAAHkBAAAAAAAAegEAAAAAAAAAAAAAegEAAAAAAAB7AQAAAAAAAAAAAAB7AQAAAAAAAHwBAAAAAAAAAAAAAHwBAAAAAAAAfQEAAAAAAAAAAAAAfQEAAAAAAAB+AQAAAAAAAAAAAAB+AQAAAAAAAH8BAAAAAAAAAAAAAH8BAAAAAAAAgAEAAAAAAAAAAAAAgAEAAAAAAACBAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAeQEAAAAAAAB5AQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							251,
+							1,
+							"insert",
+							{
+								"characters": " de"
+							},
+							"AwAAAIEBAAAAAAAAggEAAAAAAAAAAAAAggEAAAAAAACDAQAAAAAAAAAAAACDAQAAAAAAAIQBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAgQEAAAAAAACBAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							252,
+							1,
+							"insert",
+							{
+								"characters": " iter"
+							},
+							"BQAAAIQBAAAAAAAAhQEAAAAAAAAAAAAAhQEAAAAAAACGAQAAAAAAAAAAAACGAQAAAAAAAIcBAAAAAAAAAAAAAIcBAAAAAAAAiAEAAAAAAAAAAAAAiAEAAAAAAACJAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAhAEAAAAAAACEAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							260,
+							1,
+							"insert",
+							{
+								"characters": "Internet"
+							},
+							"CAAAAHkBAAAAAAAAegEAAAAAAAAQAAAAVXN1YXJpb3MgZGUgaXRlcnoBAAAAAAAAewEAAAAAAAAAAAAAewEAAAAAAAB8AQAAAAAAAAAAAAB8AQAAAAAAAH0BAAAAAAAAAAAAAH0BAAAAAAAAfgEAAAAAAAAAAAAAfgEAAAAAAAB/AQAAAAAAAAAAAAB/AQAAAAAAAIABAAAAAAAAAAAAAIABAAAAAAAAgQEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAiQEAAAAAAAB5AQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							265,
+							1,
+							"insert",
+							{
+								"characters": "\nv"
+							},
+							"AgAAAIcBAAAAAAAAjQEAAAAAAAAAAAAAjQEAAAAAAACOAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAhwEAAAAAAACHAQAAAAAAAP///////+9/"
+						],
+						[
+							267,
+							1,
+							"right_delete",
+							null,
+							"AQAAAI0BAAAAAAAAjQEAAAAAAAABAAAAdg",
+							"AQAAAAAAAAABAAAAjQEAAAAAAACNAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							268,
+							1,
+							"paste",
+							null,
+							"AQAAAI0BAAAAAAAAoAEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAjQEAAAAAAACNAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							271,
+							1,
+							"insert",
+							{
+								"characters": "IA"
+							},
+							"AgAAAJIBAAAAAAAAkwEAAAAAAAAIAAAASW50ZXJuZXSTAQAAAAAAAJQBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAmgEAAAAAAACSAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							278,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAJoBAAAAAAAAoAEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAmgEAAAAAAACaAQAAAAAAAP///////+9/"
+						],
+						[
+							279,
+							1,
+							"paste",
+							null,
+							"AQAAAKABAAAAAAAArQEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAoAEAAAAAAACgAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							282,
+							1,
+							"insert",
+							{
+								"characters": "biblioteca"
+							},
+							"CgAAAKUBAAAAAAAApgEAAAAAAAACAAAASUGmAQAAAAAAAKcBAAAAAAAAAAAAAKcBAAAAAAAAqAEAAAAAAAAAAAAAqAEAAAAAAACpAQAAAAAAAAAAAACpAQAAAAAAAKoBAAAAAAAAAAAAAKoBAAAAAAAAqwEAAAAAAAAAAAAAqwEAAAAAAACsAQAAAAAAAAAAAACsAQAAAAAAAK0BAAAAAAAAAAAAAK0BAAAAAAAArgEAAAAAAAAAAAAArgEAAAAAAACvAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAApwEAAAAAAAClAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							283,
+							1,
+							"insert",
+							{
+								"characters": "s"
+							},
+							"AQAAAK8BAAAAAAAAsAEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAArwEAAAAAAACvAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							286,
+							1,
+							"insert",
+							{
+								"characters": "B"
+							},
+							"AQAAAKUBAAAAAAAApgEAAAAAAAABAAAAYg",
+							"AQAAAAAAAAABAAAApQEAAAAAAACmAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							289,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAL8BAAAAAAAAwwEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAvwEAAAAAAAC/AQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							296,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AgAAAL8BAAAAAAAAwwEAAAAAAAAAAAAAxAEAAAAAAADEAQAAAAAAAAUAAAAgIAkgIA",
+							"AQAAAAAAAAABAAAAvwEAAAAAAAC/AQAAAAAAAP///////+9/"
+						],
+						[
+							297,
+							1,
+							"paste",
+							null,
+							"AQAAAMMBAAAAAAAAGQIAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAwwEAAAAAAADDAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							301,
+							1,
+							"right_delete",
+							null,
+							"AQAAAM4BAAAAAAAAzgEAAAAAAABCAAAAPHRoPiBJbnRlcm5ldCA8L3RoPgogIAkJIDx0aD4gSUEgPC90aD4KICAJCSA8dGg+IEJpYmxpb3RlY2FzIDwvdGg+",
+							"AQAAAAAAAAABAAAAzgEAAAAAAAAQAgAAAAAAAP///////+9/"
+						],
+						[
+							302,
+							1,
+							"insert",
+							{
+								"characters": "td"
+							},
+							"AgAAAM4BAAAAAAAAzwEAAAAAAAAAAAAAzwEAAAAAAADQAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAzgEAAAAAAADOAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							304,
+							2,
+							"right_delete",
+							null,
+							"AgAAAM4BAAAAAAAAzgEAAAAAAAABAAAAdM4BAAAAAAAAzgEAAAAAAAABAAAAZA",
+							"AQAAAAAAAAABAAAAzgEAAAAAAADOAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							305,
+							1,
+							"insert",
+							{
+								"characters": "<t"
+							},
+							"AgAAAM4BAAAAAAAAzwEAAAAAAAAAAAAAzwEAAAAAAADQAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAzgEAAAAAAADOAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							306,
+							1,
+							"insert",
+							{
+								"characters": "d"
+							},
+							"AQAAANABAAAAAAAA0QEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA0AEAAAAAAADQAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							307,
+							1,
+							"insert_completion",
+							{
+								"completion": "td>$0</td>",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "td"
+							},
+							"AgAAAM8BAAAAAAAAzwEAAAAAAAACAAAAdGTPAQAAAAAAANcBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA0QEAAAAAAADRAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							312,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAANcBAAAAAAAA3QEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA1wEAAAAAAADXAQAAAAAAAP///////+9/"
+						],
+						[
+							313,
+							1,
+							"paste",
+							null,
+							"AQAAAN0BAAAAAAAA5gEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA3QEAAAAAAADdAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							314,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAOYBAAAAAAAA7AEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA5gEAAAAAAADmAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							315,
+							1,
+							"paste",
+							null,
+							"AQAAAOwBAAAAAAAA9QEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA7AEAAAAAAADsAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							330,
+							1,
+							"insert",
+							{
+								"characters": "7"
+							},
+							"AQAAANIBAAAAAAAA0wEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA0gEAAAAAAADSAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							332,
+							1,
+							"right_delete",
+							null,
+							"AQAAANIBAAAAAAAA0gEAAAAAAAABAAAANw",
+							"AQAAAAAAAAABAAAA0wEAAAAAAADSAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							333,
+							1,
+							"paste",
+							null,
+							"AQAAANIBAAAAAAAA1gEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA0gEAAAAAAADSAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							336,
+							1,
+							"insert",
+							{
+								"characters": "20%"
+							},
+							"AwAAAOUBAAAAAAAA5gEAAAAAAAAAAAAA5gEAAAAAAADnAQAAAAAAAAAAAADnAQAAAAAAAOgBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA5QEAAAAAAADlAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							339,
+							1,
+							"insert",
+							{
+								"characters": "12."
+							},
+							"AwAAAPcBAAAAAAAA+AEAAAAAAAAAAAAA+AEAAAAAAAD5AQAAAAAAAAAAAAD5AQAAAAAAAPoBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA9wEAAAAAAAD3AQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							342,
+							1,
+							"insert",
+							{
+								"characters": " Millone"
+							},
+							"CAAAANYBAAAAAAAA1wEAAAAAAAAAAAAA1wEAAAAAAADYAQAAAAAAAAAAAADYAQAAAAAAANkBAAAAAAAAAAAAANkBAAAAAAAA2gEAAAAAAAAAAAAA2gEAAAAAAADbAQAAAAAAAAAAAADbAQAAAAAAANwBAAAAAAAAAAAAANwBAAAAAAAA3QEAAAAAAAAAAAAA3QEAAAAAAADeAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA1gEAAAAAAADWAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							343,
+							1,
+							"insert",
+							{
+								"characters": "s"
+							},
+							"AQAAAN4BAAAAAAAA3wEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA3gEAAAAAAADeAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							347,
+							1,
+							"insert",
+							{
+								"characters": " Millone"
+							},
+							"CAAAAAMCAAAAAAAABAIAAAAAAAAAAAAABAIAAAAAAAAFAgAAAAAAAAAAAAAFAgAAAAAAAAYCAAAAAAAAAAAAAAYCAAAAAAAABwIAAAAAAAAAAAAABwIAAAAAAAAIAgAAAAAAAAAAAAAIAgAAAAAAAAkCAAAAAAAAAAAAAAkCAAAAAAAACgIAAAAAAAAAAAAACgIAAAAAAAALAgAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAwIAAAAAAAADAgAAAAAAAAAAAAAAoHFA"
+						],
+						[
+							348,
+							1,
+							"insert",
+							{
+								"characters": "s"
+							},
+							"AQAAAAsCAAAAAAAADAIAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAACwIAAAAAAAALAgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							351,
+							1,
+							"insert",
+							{
+								"characters": "<>"
+							},
+							"AgAAACEBAAAAAAAAIgEAAAAAAAAAAAAAIgEAAAAAAAAjAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAIQEAAAAAAAAhAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							353,
+							1,
+							"insert",
+							{
+								"characters": "br"
+							},
+							"AgAAACIBAAAAAAAAIwEAAAAAAAAAAAAAIwEAAAAAAAAkAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAIgEAAAAAAAAiAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							355,
+							1,
+							"insert",
+							{
+								"characters": "\ncols"
+							},
+							"BQAAACUBAAAAAAAAJgEAAAAAAAAAAAAAJgEAAAAAAAAnAQAAAAAAAAAAAAAnAQAAAAAAACgBAAAAAAAAAAAAACgBAAAAAAAAKQEAAAAAAAAAAAAAKQEAAAAAAAAqAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAJQEAAAAAAAAlAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							356,
+							1,
+							"insert",
+							{
+								"characters": "pan"
+							},
+							"AwAAACoBAAAAAAAAKwEAAAAAAAAAAAAAKwEAAAAAAAAsAQAAAAAAAAAAAAAsAQAAAAAAAC0BAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAKgEAAAAAAAAqAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							357,
+							1,
+							"insert",
+							{
+								"characters": "\nrow"
+							},
+							"BAAAAC0BAAAAAAAALgEAAAAAAAAAAAAALgEAAAAAAAAvAQAAAAAAAAAAAAAvAQAAAAAAADABAAAAAAAAAAAAADABAAAAAAAAMQEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAALQEAAAAAAAAtAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							358,
+							1,
+							"insert",
+							{
+								"characters": "span"
+							},
+							"BAAAADEBAAAAAAAAMgEAAAAAAAAAAAAAMgEAAAAAAAAzAQAAAAAAAAAAAAAzAQAAAAAAADQBAAAAAAAAAAAAADQBAAAAAAAANQEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAMQEAAAAAAAAxAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							361,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAH0BAAAAAAAAgQEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAfQEAAAAAAAB9AQAAAAAAAAAAAAAAgFFA"
+						],
+						[
+							363,
+							1,
+							"insert",
+							{
+								"characters": "tr"
+							},
+							"AgAAAH0BAAAAAAAAfgEAAAAAAAAAAAAAfgEAAAAAAAB/AQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAfQEAAAAAAAB9AQAAAAAAAAAAAAAAgFFA"
+						],
+						[
+							365,
+							1,
+							"insert",
+							{
+								"characters": "<"
+							},
+							"AQAAAH0BAAAAAAAAfgEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAfQEAAAAAAAB9AQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							367,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAIABAAAAAAAAgQEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAgAEAAAAAAACAAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							369,
+							1,
+							"insert",
+							{
+								"characters": ">"
+							},
+							"AQAAAIABAAAAAAAAgQEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAgAEAAAAAAACAAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							370,
+							1,
+							"insert",
+							{
+								"characters": "\n<"
+							},
+							"AgAAAIEBAAAAAAAAhQEAAAAAAAAAAAAAhQEAAAAAAACGAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAgQEAAAAAAACBAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							371,
+							1,
+							"close_tag",
+							{
+								"insert_slash": true
+							},
+							"AQAAAIYBAAAAAAAAigEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAhgEAAAAAAACGAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							373,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAIEBAAAAAAAAhgEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAgQEAAAAAAACBAQAAAAAAAAAAAAAAwGNA"
+						],
+						[
+							374,
+							1,
+							"insert",
+							{
+								"characters": "<th"
+							},
+							"AwAAAIYBAAAAAAAAhwEAAAAAAAAAAAAAhwEAAAAAAACIAQAAAAAAAAAAAACIAQAAAAAAAIkBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAhgEAAAAAAACGAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							375,
+							1,
+							"insert_completion",
+							{
+								"completion": "th>$0</th>",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "th"
+							},
+							"AgAAAIcBAAAAAAAAhwEAAAAAAAACAAAAdGiHAQAAAAAAAI8BAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAiQEAAAAAAACJAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							378,
+							1,
+							"insert",
+							{
+								"characters": " U"
+							},
+							"AgAAAIoBAAAAAAAAiwEAAAAAAAAAAAAAiwEAAAAAAACMAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAigEAAAAAAACKAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							379,
+							1,
+							"insert",
+							{
+								"characters": "suario"
+							},
+							"BgAAAIwBAAAAAAAAjQEAAAAAAAAAAAAAjQEAAAAAAACOAQAAAAAAAAAAAACOAQAAAAAAAI8BAAAAAAAAAAAAAI8BAAAAAAAAkAEAAAAAAAAAAAAAkAEAAAAAAACRAQAAAAAAAAAAAACRAQAAAAAAAJIBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAjAEAAAAAAACMAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							380,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAJIBAAAAAAAAkwEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAkgEAAAAAAACSAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							382,
+							1,
+							"insert",
+							{
+								"characters": "s"
+							},
+							"AQAAAJIBAAAAAAAAkwEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAkgEAAAAAAACSAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							383,
+							1,
+							"insert",
+							{
+								"characters": " de"
+							},
+							"AwAAAJMBAAAAAAAAlAEAAAAAAAAAAAAAlAEAAAAAAACVAQAAAAAAAAAAAACVAQAAAAAAAJYBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAkwEAAAAAAACTAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							384,
+							1,
+							"insert",
+							{
+								"characters": " Colombi"
+							},
+							"CAAAAJYBAAAAAAAAlwEAAAAAAAAAAAAAlwEAAAAAAACYAQAAAAAAAAAAAACYAQAAAAAAAJkBAAAAAAAAAAAAAJkBAAAAAAAAmgEAAAAAAAAAAAAAmgEAAAAAAACbAQAAAAAAAAAAAACbAQAAAAAAAJwBAAAAAAAAAAAAAJwBAAAAAAAAnQEAAAAAAAAAAAAAnQEAAAAAAACeAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAlgEAAAAAAACWAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							385,
+							1,
+							"insert",
+							{
+								"characters": "a"
+							},
+							"AQAAAJ4BAAAAAAAAnwEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAngEAAAAAAACeAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							387,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAIkBAAAAAAAAigEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAiQEAAAAAAACJAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							388,
+							1,
+							"insert",
+							{
+								"characters": "ros"
+							},
+							"AwAAAIoBAAAAAAAAiwEAAAAAAAAAAAAAiwEAAAAAAACMAQAAAAAAAAAAAACMAQAAAAAAAI0BAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAigEAAAAAAACKAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							389,
+							1,
+							"insert_completion",
+							{
+								"completion": "rowspan=\"$1\"$0",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "rowspan"
+							},
+							"AgAAAIoBAAAAAAAAigEAAAAAAAADAAAAcm9zigEAAAAAAACUAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAjQEAAAAAAACNAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							390,
+							1,
+							"insert",
+							{
+								"characters": "2"
+							},
+							"AQAAAJMBAAAAAAAAlAEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAkwEAAAAAAACTAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							393,
+							1,
+							"insert",
+							{
+								"characters": "col"
+							},
+							"AwAAAIoBAAAAAAAAiwEAAAAAAAADAAAAcm93iwEAAAAAAACMAQAAAAAAAAAAAACMAQAAAAAAAI0BAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAjQEAAAAAAACKAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							397,
+							1,
+							"right_delete",
+							null,
+							"AQAAAJMBAAAAAAAAkwEAAAAAAAABAAAAMg",
+							"AQAAAAAAAAABAAAAkwEAAAAAAACTAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							398,
+							1,
+							"insert",
+							{
+								"characters": "3"
+							},
+							"AQAAAJMBAAAAAAAAlAEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAkwEAAAAAAACTAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							402,
+							1,
+							"insert",
+							{
+								"characters": " =="
+							},
+							"AwAAAC0BAAAAAAAALgEAAAAAAAAAAAAALgEAAAAAAAAvAQAAAAAAAAAAAAAvAQAAAAAAADABAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAALQEAAAAAAAAtAQAAAAAAAAAAAAAAYGpA"
+						],
+						[
+							404,
+							1,
+							"right_delete",
+							null,
+							"AQAAAC8BAAAAAAAALwEAAAAAAAABAAAAPQ",
+							"AQAAAAAAAAABAAAALwEAAAAAAAAvAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							405,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAC8BAAAAAAAAMAEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAALwEAAAAAAAAvAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							408,
+							1,
+							"insert",
+							{
+								"characters": "convierte"
+							},
+							"CQAAADABAAAAAAAAMQEAAAAAAAAAAAAAMQEAAAAAAAAyAQAAAAAAAAAAAAAyAQAAAAAAADMBAAAAAAAAAAAAADMBAAAAAAAANAEAAAAAAAAAAAAANAEAAAAAAAA1AQAAAAAAAAAAAAA1AQAAAAAAADYBAAAAAAAAAAAAADYBAAAAAAAANwEAAAAAAAAAAAAANwEAAAAAAAA4AQAAAAAAAAAAAAA4AQAAAAAAADkBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAMAEAAAAAAAAwAQAAAAAAAP///////+9/"
+						],
+						[
+							409,
+							1,
+							"insert",
+							{
+								"characters": " en"
+							},
+							"AwAAADkBAAAAAAAAOgEAAAAAAAAAAAAAOgEAAAAAAAA7AQAAAAAAAAAAAAA7AQAAAAAAADwBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAOQEAAAAAAAA5AQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							410,
+							1,
+							"insert",
+							{
+								"characters": " #"
+							},
+							"AgAAADwBAAAAAAAAPQEAAAAAAAAAAAAAPQEAAAAAAAA+AQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAPAEAAAAAAAA8AQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							411,
+							1,
+							"insert",
+							{
+								"characters": " colu"
+							},
+							"BQAAAD4BAAAAAAAAPwEAAAAAAAAAAAAAPwEAAAAAAABAAQAAAAAAAAAAAABAAQAAAAAAAEEBAAAAAAAAAAAAAEEBAAAAAAAAQgEAAAAAAAAAAAAAQgEAAAAAAABDAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAPgEAAAAAAAA+AQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							412,
+							1,
+							"insert",
+							{
+								"characters": "mas"
+							},
+							"AwAAAEMBAAAAAAAARAEAAAAAAAAAAAAARAEAAAAAAABFAQAAAAAAAAAAAABFAQAAAAAAAEYBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAQwEAAAAAAABDAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							415,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAEcBAAAAAAAASAEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAARwEAAAAAAABHAQAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							417,
+							1,
+							"insert",
+							{
+								"characters": "<<"
+							},
+							"AgAAAEcBAAAAAAAASAEAAAAAAAAAAAAASAEAAAAAAABJAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAARwEAAAAAAABHAQAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							419,
+							1,
+							"right_delete",
+							null,
+							"AQAAAEgBAAAAAAAASAEAAAAAAAABAAAAPA",
+							"AQAAAAAAAAABAAAASAEAAAAAAABIAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							420,
+							1,
+							"insert",
+							{
+								"characters": ">"
+							},
+							"AQAAAEgBAAAAAAAASQEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAASAEAAAAAAABIAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							422,
+							1,
+							"insert",
+							{
+								"characters": "br"
+							},
+							"AgAAAEgBAAAAAAAASQEAAAAAAAAAAAAASQEAAAAAAABKAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAASAEAAAAAAABIAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							433,
+							1,
+							"insert",
+							{
+								"characters": "n"
+							},
+							"AQAAAEQBAAAAAAAARQEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAARAEAAAAAAABEAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							438,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAFQBAAAAAAAAVQEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAVAEAAAAAAABUAQAAAAAAAAAAAAAAKIJA"
+						],
+						[
+							439,
+							1,
+							"paste",
+							null,
+							"AQAAAFUBAAAAAAAAbgEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAVQEAAAAAAABVAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							442,
+							2,
+							"left_delete",
+							null,
+							"AgAAAGcBAAAAAAAAZwEAAAAAAAAHAAAAb2x1bW5hc2YBAAAAAAAAZgEAAAAAAAABAAAAYw",
+							"AQAAAAAAAAABAAAAZwEAAAAAAABuAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							443,
+							1,
+							"insert",
+							{
+								"characters": "filas"
+							},
+							"BQAAAGYBAAAAAAAAZwEAAAAAAAAAAAAAZwEAAAAAAABoAQAAAAAAAAAAAABoAQAAAAAAAGkBAAAAAAAAAAAAAGkBAAAAAAAAagEAAAAAAAAAAAAAagEAAAAAAABrAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAZgEAAAAAAABmAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							455,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAALICAAAAAAAAtQIAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAsgIAAAAAAACyAgAAAAAAAP///////+9/"
+						],
+						[
+							456,
+							1,
+							"paste",
+							null,
+							"AQAAALUCAAAAAAAAOwMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAtQIAAAAAAAC1AgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							459,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAALICAAAAAAAAtQIAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAsgIAAAAAAACyAgAAAAAAAP///////+9/"
+						],
+						[
+							460,
+							1,
+							"insert",
+							{
+								"characters": "Ejercicios"
+							},
+							"CgAAALUCAAAAAAAAtgIAAAAAAAAAAAAAtgIAAAAAAAC3AgAAAAAAAAAAAAC3AgAAAAAAALgCAAAAAAAAAAAAALgCAAAAAAAAuQIAAAAAAAAAAAAAuQIAAAAAAAC6AgAAAAAAAAAAAAC6AgAAAAAAALsCAAAAAAAAAAAAALsCAAAAAAAAvAIAAAAAAAAAAAAAvAIAAAAAAAC9AgAAAAAAAAAAAAC9AgAAAAAAAL4CAAAAAAAAAAAAAL4CAAAAAAAAvwIAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAtQIAAAAAAAC1AgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							462,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAALICAAAAAAAAtQIAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAsgIAAAAAAACyAgAAAAAAAAAAAAAAYGpA"
+						],
+						[
+							463,
+							1,
+							"insert",
+							{
+								"characters": "<>"
+							},
+							"AgAAALUCAAAAAAAAtgIAAAAAAAAAAAAAtgIAAAAAAAC3AgAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAtQIAAAAAAAC1AgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							465,
+							1,
+							"insert",
+							{
+								"characters": "hr"
+							},
+							"AgAAALYCAAAAAAAAtwIAAAAAAAAAAAAAtwIAAAAAAAC4AgAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAtgIAAAAAAAC2AgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							473,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAMYCAAAAAAAAyQIAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAxgIAAAAAAADGAgAAAAAAAP///////+9/"
+						],
+						[
+							474,
+							1,
+							"paste",
+							null,
+							"AQAAAMkCAAAAAAAAzQIAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAyQIAAAAAAADJAgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							480,
+							1,
+							"insert",
+							{
+								"characters": "tABLAS"
+							},
+							"BgAAAC8DAAAAAAAAMAMAAAAAAAAVAAAAVXN1YXJpb3MgZGUgQ29sb21iaWEgMAMAAAAAAAAxAwAAAAAAAAAAAAAxAwAAAAAAADIDAAAAAAAAAAAAADIDAAAAAAAAMwMAAAAAAAAAAAAAMwMAAAAAAAA0AwAAAAAAAAAAAAA0AwAAAAAAADUDAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAARAMAAAAAAAAvAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							483,
+							1,
+							"insert",
+							{
+								"characters": "t"
+							},
+							"AQAAAC8DAAAAAAAAMAMAAAAAAAABAAAAdA",
+							"AQAAAAAAAAABAAAAMAMAAAAAAAAvAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							486,
+							1,
+							"insert",
+							{
+								"characters": "4"
+							},
+							"AQAAACsDAAAAAAAALAMAAAAAAAABAAAAMw",
+							"AQAAAAAAAAABAAAALAMAAAAAAAArAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							489,
+							1,
+							"insert",
+							{
+								"characters": "<"
+							},
+							"AQAAAEcDAAAAAAAASAMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAARwMAAAAAAABHAwAAAAAAAAAAAAAAMHhA"
+						],
+						[
+							490,
+							1,
+							"close_tag",
+							{
+								"insert_slash": true
+							},
+							"AQAAAEgDAAAAAAAATwMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAASAMAAAAAAABIAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							495,
+							1,
+							"insert",
+							{
+								"characters": "T"
+							},
+							"AQAAAC8DAAAAAAAAMAMAAAAAAAABAAAAdA",
+							"AQAAAAAAAAABAAAALwMAAAAAAAAwAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							499,
+							1,
+							"insert",
+							{
+								"characters": "5"
+							},
+							"AQAAACsDAAAAAAAALAMAAAAAAAABAAAANA",
+							"AQAAAAAAAAABAAAAKwMAAAAAAAAsAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							501,
+							1,
+							"insert",
+							{
+								"characters": "\nTR"
+							},
+							"AwAAAEQDAAAAAAAASAMAAAAAAAAAAAAASAMAAAAAAABJAwAAAAAAAAAAAABJAwAAAAAAAEoDAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAARAMAAAAAAABEAwAAAAAAAAAAAAAAMHhA"
+						],
+						[
+							502,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAEoDAAAAAAAASwMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAASgMAAAAAAABKAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							503,
+							3,
+							"left_delete",
+							null,
+							"AwAAAEoDAAAAAAAASgMAAAAAAAABAAAAIEkDAAAAAAAASQMAAAAAAAABAAAAUkgDAAAAAAAASAMAAAAAAAABAAAAVA",
+							"AQAAAAAAAAABAAAASwMAAAAAAABLAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							504,
+							1,
+							"insert",
+							{
+								"characters": "<tr"
+							},
+							"AwAAAEgDAAAAAAAASQMAAAAAAAAAAAAASQMAAAAAAABKAwAAAAAAAAAAAABKAwAAAAAAAEsDAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAASAMAAAAAAABIAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							505,
+							1,
+							"insert_completion",
+							{
+								"completion": "tr>$0</tr>",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "tr"
+							},
+							"AgAAAEkDAAAAAAAASQMAAAAAAAACAAAAdHJJAwAAAAAAAFEDAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAASwMAAAAAAABLAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							515,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAFEDAAAAAAAAVQMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAUQMAAAAAAABRAwAAAAAAAP///////+9/"
+						],
+						[
+							516,
+							1,
+							"paste",
+							null,
+							"AQAAAFUDAAAAAAAAXgMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAVQMAAAAAAABVAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							517,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAF4DAAAAAAAAYgMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAXgMAAAAAAABeAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							518,
+							1,
+							"paste",
+							null,
+							"AQAAAGIDAAAAAAAAawMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAYgMAAAAAAABiAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							519,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAGsDAAAAAAAAbwMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAawMAAAAAAABrAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							520,
+							1,
+							"paste",
+							null,
+							"AQAAAG8DAAAAAAAAeAMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAbwMAAAAAAABvAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							524,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAFEDAAAAAAAAVQMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAUQMAAAAAAABRAwAAAAAAAAAAAAAAoGxA"
+						],
+						[
+							529,
+							1,
+							"auto_indent_tag",
+							null,
+							"AgAAAEwDAAAAAAAAVQMAAAAAAAAAAAAAWwMAAAAAAABbAwAAAAAAAAMAAAAgIAk",
+							"AQAAAAAAAAABAAAATAMAAAAAAABMAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							530,
+							1,
+							"insert",
+							{
+								"characters": "t"
+							},
+							"AQAAAFEDAAAAAAAAUgMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAUQMAAAAAAABRAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							531,
+							1,
+							"left_delete",
+							null,
+							"AQAAAFEDAAAAAAAAUQMAAAAAAAABAAAAdA",
+							"AQAAAAAAAAABAAAAUgMAAAAAAABSAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							532,
+							1,
+							"insert",
+							{
+								"characters": "<td"
+							},
+							"AwAAAFEDAAAAAAAAUgMAAAAAAAAAAAAAUgMAAAAAAABTAwAAAAAAAAAAAABTAwAAAAAAAFQDAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAUQMAAAAAAABRAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							533,
+							1,
+							"insert_completion",
+							{
+								"completion": "td>$0</td>",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "td"
+							},
+							"AgAAAFIDAAAAAAAAUgMAAAAAAAACAAAAdGRSAwAAAAAAAFoDAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAVAMAAAAAAABUAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							538,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAFoDAAAAAAAAXwMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAWgMAAAAAAABaAwAAAAAAAP///////+9/"
+						],
+						[
+							539,
+							1,
+							"paste",
+							null,
+							"AQAAAF8DAAAAAAAAaAMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAXwMAAAAAAABfAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							540,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAGgDAAAAAAAAbQMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAaAMAAAAAAABoAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							541,
+							1,
+							"paste",
+							null,
+							"AQAAAG0DAAAAAAAAdgMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAbQMAAAAAAABtAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							546,
+							1,
+							"insert",
+							{
+								"characters": "A"
+							},
+							"AQAAAFUDAAAAAAAAVgMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAVQMAAAAAAABVAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							549,
+							1,
+							"insert",
+							{
+								"characters": "B"
+							},
+							"AQAAAGQDAAAAAAAAZQMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAZAMAAAAAAABkAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							552,
+							1,
+							"insert",
+							{
+								"characters": "C"
+							},
+							"AQAAAHMDAAAAAAAAdAMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAcwMAAAAAAABzAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							563,
+							1,
+							"auto_indent_tag",
+							null,
+							"AQAAAIsDAAAAAAAAlAMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAiwMAAAAAAACLAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							564,
+							1,
+							"paste",
+							null,
+							"AQAAAJADAAAAAAAAuAMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAkAMAAAAAAACQAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							570,
+							1,
+							"insert",
+							{
+								"characters": "d"
+							},
+							"AQAAAJQDAAAAAAAAlQMAAAAAAAABAAAAQQ",
+							"AQAAAAAAAAABAAAAlQMAAAAAAACUAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							572,
+							1,
+							"right_delete",
+							null,
+							"AQAAAJQDAAAAAAAAlAMAAAAAAAABAAAAZA",
+							"AQAAAAAAAAABAAAAlAMAAAAAAACUAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							573,
+							1,
+							"insert",
+							{
+								"characters": "D"
+							},
+							"AQAAAJQDAAAAAAAAlQMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAlAMAAAAAAACUAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							576,
+							1,
+							"right_delete",
+							null,
+							"AQAAAKMDAAAAAAAAowMAAAAAAAABAAAAQg",
+							"AQAAAAAAAAABAAAAowMAAAAAAACjAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							577,
+							1,
+							"insert",
+							{
+								"characters": "E"
+							},
+							"AQAAAKMDAAAAAAAApAMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAowMAAAAAAACjAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							580,
+							1,
+							"right_delete",
+							null,
+							"AQAAALIDAAAAAAAAsgMAAAAAAAABAAAAQw",
+							"AQAAAAAAAAABAAAAsgMAAAAAAACyAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							581,
+							1,
+							"insert",
+							{
+								"characters": "F"
+							},
+							"AQAAALIDAAAAAAAAswMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAsgMAAAAAAACyAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							587,
+							1,
+							"insert",
+							{
+								"characters": " RO"
+							},
+							"AwAAAFQDAAAAAAAAVQMAAAAAAAAAAAAAVQMAAAAAAABWAwAAAAAAAAAAAABWAwAAAAAAAFcDAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAVAMAAAAAAABUAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							588,
+							1,
+							"insert",
+							{
+								"characters": "W"
+							},
+							"AQAAAFcDAAAAAAAAWAMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAVwMAAAAAAABXAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							589,
+							1,
+							"insert_completion",
+							{
+								"completion": "rowspan=\"$1\"$0",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "rowspan"
+							},
+							"AgAAAFUDAAAAAAAAVQMAAAAAAAADAAAAUk9XVQMAAAAAAABfAwAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAWAMAAAAAAABYAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							590,
+							1,
+							"insert",
+							{
+								"characters": "3"
+							},
+							"AQAAAF4DAAAAAAAAXwMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAXgMAAAAAAABeAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							593,
+							1,
+							"insert",
+							{
+								"characters": " COL"
+							},
+							"BAAAAG8DAAAAAAAAcAMAAAAAAAAAAAAAcAMAAAAAAABxAwAAAAAAAAAAAABxAwAAAAAAAHIDAAAAAAAAAAAAAHIDAAAAAAAAcwMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAbwMAAAAAAABvAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							594,
+							1,
+							"insert_completion",
+							{
+								"completion": "colspan=\"$1\"$0",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "colspan"
+							},
+							"AgAAAHADAAAAAAAAcAMAAAAAAAADAAAAQ09McAMAAAAAAAB6AwAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAcwMAAAAAAABzAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							595,
+							1,
+							"insert",
+							{
+								"characters": "2"
+							},
+							"AQAAAHkDAAAAAAAAegMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAeQMAAAAAAAB5AwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							598,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAIoDAAAAAAAAiwMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAigMAAAAAAACKAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							599,
+							1,
+							"insert",
+							{
+								"characters": "CO"
+							},
+							"AgAAAIsDAAAAAAAAjAMAAAAAAAAAAAAAjAMAAAAAAACNAwAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAiwMAAAAAAACLAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							600,
+							1,
+							"insert_completion",
+							{
+								"completion": "colspan=\"$1\"$0",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "colspan"
+							},
+							"AgAAAIsDAAAAAAAAiwMAAAAAAAACAAAAQ0+LAwAAAAAAAJUDAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAjQMAAAAAAACNAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							601,
+							1,
+							"insert",
+							{
+								"characters": "2"
+							},
+							"AQAAAJQDAAAAAAAAlQMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAlAMAAAAAAACUAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							605,
+							1,
+							"insert",
+							{
+								"characters": " RO"
+							},
+							"AwAAALcDAAAAAAAAuAMAAAAAAAAAAAAAuAMAAAAAAAC5AwAAAAAAAAAAAAC5AwAAAAAAALoDAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAtwMAAAAAAAC3AwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							606,
+							1,
+							"insert_completion",
+							{
+								"completion": "rowspan=\"$1\"$0",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "rowspan"
+							},
+							"AgAAALgDAAAAAAAAuAMAAAAAAAACAAAAUk+4AwAAAAAAAMIDAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAugMAAAAAAAC6AwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							607,
+							1,
+							"insert",
+							{
+								"characters": "2"
+							},
+							"AQAAAMEDAAAAAAAAwgMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAwQMAAAAAAADBAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							613,
+							1,
+							"insert",
+							{
+								"characters": " ROW"
+							},
+							"BAAAAOEDAAAAAAAA4gMAAAAAAAAAAAAA4gMAAAAAAADjAwAAAAAAAAAAAADjAwAAAAAAAOQDAAAAAAAAAAAAAOQDAAAAAAAA5QMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA4QMAAAAAAADhAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							614,
+							1,
+							"insert_completion",
+							{
+								"completion": "rowspan=\"$1\"$0",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "rowspan"
+							},
+							"AgAAAOIDAAAAAAAA4gMAAAAAAAADAAAAUk9X4gMAAAAAAADsAwAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA5QMAAAAAAADlAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							615,
+							1,
+							"insert",
+							{
+								"characters": "2"
+							},
+							"AQAAAOsDAAAAAAAA7AMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA6wMAAAAAAADrAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							625,
+							1,
+							"insert",
+							{
+								"characters": " <T"
+							},
+							"AwAAAAUEAAAAAAAABgQAAAAAAAAAAAAABgQAAAAAAAAHBAAAAAAAAAAAAAAHBAAAAAAAAAgEAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAABQQAAAAAAAAFBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							626,
+							1,
+							"insert",
+							{
+								"characters": "D>"
+							},
+							"AgAAAAgEAAAAAAAACQQAAAAAAAAAAAAACQQAAAAAAAAKBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAACAQAAAAAAAAIBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							627,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAAoEAAAAAAAACwQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAACgQAAAAAAAAKBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							629,
+							1,
+							"insert",
+							{
+								"characters": "E"
+							},
+							"AQAAAAoEAAAAAAAACwQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAACgQAAAAAAAAKBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							630,
+							1,
+							"insert",
+							{
+								"characters": " /<"
+							},
+							"AwAAAAsEAAAAAAAADAQAAAAAAAAAAAAADAQAAAAAAAANBAAAAAAAAAAAAAANBAAAAAAAAA4EAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAACwQAAAAAAAALBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							631,
+							2,
+							"left_delete",
+							null,
+							"AgAAAA0EAAAAAAAADQQAAAAAAAABAAAAPAwEAAAAAAAADAQAAAAAAAABAAAALw",
+							"AQAAAAAAAAABAAAADgQAAAAAAAAOBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							632,
+							1,
+							"insert",
+							{
+								"characters": "<"
+							},
+							"AQAAAAwEAAAAAAAADQQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAADAQAAAAAAAAMBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							633,
+							1,
+							"close_tag",
+							{
+								"insert_slash": true
+							},
+							"AQAAAA0EAAAAAAAAEQQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAADQQAAAAAAAANBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							636,
+							1,
+							"insert",
+							{
+								"characters": "G"
+							},
+							"AQAAAAoEAAAAAAAACwQAAAAAAAABAAAARQ",
+							"AQAAAAAAAAABAAAACwQAAAAAAAAKBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							644,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAB8EAAAAAAAAIAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAHwQAAAAAAAAfBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							645,
+							1,
+							"paste",
+							null,
+							"AQAAACAEAAAAAAAAPAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAIAQAAAAAAAAgBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							647,
+							1,
+							"right_delete",
+							null,
+							"AQAAACIEAAAAAAAAIgQAAAAAAAABAAAAaA",
+							"AQAAAAAAAAABAAAAIgQAAAAAAAAiBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							648,
+							1,
+							"insert",
+							{
+								"characters": "D"
+							},
+							"AQAAACIEAAAAAAAAIwQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAIgQAAAAAAAAiBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							651,
+							1,
+							"right_delete",
+							null,
+							"AQAAADoEAAAAAAAAOgQAAAAAAAABAAAAaA",
+							"AQAAAAAAAAABAAAAOgQAAAAAAAA6BAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							652,
+							1,
+							"insert",
+							{
+								"characters": "D"
+							},
+							"AQAAADoEAAAAAAAAOwQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAOgQAAAAAAAA6BAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							657,
+							1,
+							"insert",
+							{
+								"characters": "H"
+							},
+							"AQAAADEEAAAAAAAAMgQAAAAAAAAGAAAAVEFCTEFT",
+							"AQAAAAAAAAABAAAAMQQAAAAAAAA3BAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							658,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAADIEAAAAAAAAMwQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAMgQAAAAAAAAyBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							661,
+							1,
+							"insert",
+							{
+								"characters": " VL"
+							},
+							"AwAAAGADAAAAAAAAYQMAAAAAAAAAAAAAYQMAAAAAAABiAwAAAAAAAAAAAABiAwAAAAAAAGMDAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAYAMAAAAAAABgAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							662,
+							1,
+							"insert_completion",
+							{
+								"completion": "valign=\"$1\"$0",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "valign"
+							},
+							"AgAAAGEDAAAAAAAAYQMAAAAAAAACAAAAVkxhAwAAAAAAAGoDAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAYwMAAAAAAABjAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							663,
+							1,
+							"insert",
+							{
+								"characters": "TOP"
+							},
+							"AwAAAGkDAAAAAAAAagMAAAAAAAAAAAAAagMAAAAAAABrAwAAAAAAAAAAAABrAwAAAAAAAGwDAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAaQMAAAAAAABpAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							673,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAPoDAAAAAAAA+wMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA+gMAAAAAAAD6AwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							674,
+							1,
+							"paste",
+							null,
+							"AQAAAPsDAAAAAAAABwQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA+wMAAAAAAAD7AwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							677,
+							1,
+							"insert",
+							{
+								"characters": "BU"
+							},
+							"AgAAAAMEAAAAAAAABAQAAAAAAAADAAAAVE9QBAQAAAAAAAAFBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAABgQAAAAAAAADBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							678,
+							1,
+							"insert",
+							{
+								"characters": "TOM"
+							},
+							"AwAAAAUEAAAAAAAABgQAAAAAAAAAAAAABgQAAAAAAAAHBAAAAAAAAAAAAAAHBAAAAAAAAAgEAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAABQQAAAAAAAAFBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							680,
+							1,
+							"insert",
+							{
+								"characters": "T"
+							},
+							"AQAAAAYEAAAAAAAABwQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAABgQAAAAAAAAGBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							683,
+							1,
+							"right_delete",
+							null,
+							"AQAAAAYEAAAAAAAABgQAAAAAAAABAAAAVA",
+							"AQAAAAAAAAABAAAABgQAAAAAAAAGBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							687,
+							1,
+							"insert",
+							{
+								"characters": "n"
+							},
+							"AQAAAAcEAAAAAAAACAQAAAAAAAABAAAATQ",
+							"AQAAAAAAAAABAAAACAQAAAAAAAAHBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							689,
+							1,
+							"insert",
+							{
+								"characters": "T"
+							},
+							"AQAAAAYEAAAAAAAABwQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAABgQAAAAAAAAGBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							695,
+							1,
+							"insert",
+							{
+								"characters": "O"
+							},
+							"AQAAAAQEAAAAAAAABQQAAAAAAAABAAAAVQ",
+							"AQAAAAAAAAABAAAABAQAAAAAAAAFBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							701,
+							1,
+							"insert",
+							{
+								"characters": "M"
+							},
+							"AQAAAAgEAAAAAAAACQQAAAAAAAABAAAAbg",
+							"AQAAAAAAAAABAAAACAQAAAAAAAAJBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							707,
+							1,
+							"insert",
+							{
+								"characters": " ALI"
+							},
+							"BAAAAEwEAAAAAAAATQQAAAAAAAAAAAAATQQAAAAAAABOBAAAAAAAAAAAAABOBAAAAAAAAE8EAAAAAAAAAAAAAE8EAAAAAAAAUAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAATAQAAAAAAABMBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							708,
+							1,
+							"insert_completion",
+							{
+								"completion": "align",
+								"format": "text",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "align"
+							},
+							"AgAAAE0EAAAAAAAATQQAAAAAAAADAAAAQUxJTQQAAAAAAABSBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAUAQAAAAAAABQBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							709,
+							1,
+							"insert",
+							{
+								"characters": "=CENTER"
+							},
+							"BwAAAFIEAAAAAAAAUwQAAAAAAAAAAAAAUwQAAAAAAABUBAAAAAAAAAAAAABUBAAAAAAAAFUEAAAAAAAAAAAAAFUEAAAAAAAAVgQAAAAAAAAAAAAAVgQAAAAAAABXBAAAAAAAAAAAAABXBAAAAAAAAFgEAAAAAAAAAAAAAFgEAAAAAAAAWQQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAUgQAAAAAAABSBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							712,
+							1,
+							"insert",
+							{
+								"characters": "\n\n"
+							},
+							"AwAAAHIEAAAAAAAAdQQAAAAAAAAAAAAAdQQAAAAAAAB4BAAAAAAAAAAAAABzBAAAAAAAAHMEAAAAAAAAAgAAACAg",
+							"AQAAAAAAAAABAAAAcgQAAAAAAAByBAAAAAAAAAAAAAAAWIRA"
+						],
+						[
+							715,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AgAAAHMEAAAAAAAAdAQAAAAAAAAAAAAAdQQAAAAAAAB1BAAAAAAAAAIAAAAgIA",
+							"AQAAAAAAAAABAAAAcwQAAAAAAABzBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							718,
+							1,
+							"paste",
+							null,
+							"AQAAAHQEAAAAAAAAgQQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAdAQAAAAAAAB0BAAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							726,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAHQEAAAAAAAAdQQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAdAQAAAAAAAB0BAAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							728,
+							1,
+							"paste",
+							null,
+							"AQAAAHQEAAAAAAAA6QQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAdAQAAAAAAAB0BAAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							730,
+							2,
+							"right_delete",
+							null,
+							"AgAAALYEAAAAAAAAtgQAAAAAAAABAAAAILYEAAAAAAAAtgQAAAAAAAABAAAAIA",
+							"AQAAAAAAAAABAAAAtgQAAAAAAAC2BAAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							733,
+							1,
+							"right_delete",
+							null,
+							"AQAAALYEAAAAAAAAtgQAAAAAAAABAAAACQ",
+							"AQAAAAAAAAABAAAAtgQAAAAAAAC3BAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							737,
+							1,
+							"cut",
+							null,
+							"AQAAANwEAAAAAAAA3AQAAAAAAAADAAAAICAJ",
+							"AQAAAAAAAAABAAAA3AQAAAAAAADfBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							741,
+							1,
+							"cut",
+							null,
+							"AQAAAOQEAAAAAAAA5AQAAAAAAAANAAAAYXJxdWl0ZWN0dXJhcw",
+							"AQAAAAAAAAABAAAA5AQAAAAAAADxBAAAAAAAAP///////+9/"
+						],
+						[
+							747,
+							1,
+							"insert",
+							{
+								"characters": "a"
+							},
+							"AQAAANAEAAAAAAAA0QQAAAAAAAAGAAAAVEFCTEFT",
+							"AQAAAAAAAAABAAAA1gQAAAAAAADQBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							748,
+							1,
+							"paste",
+							null,
+							"AQAAANEEAAAAAAAA3gQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA0QQAAAAAAADRBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							751,
+							1,
+							"insert",
+							{
+								"characters": "A"
+							},
+							"AQAAANAEAAAAAAAA0QQAAAAAAAACAAAAYWE",
+							"AQAAAAAAAAABAAAA0gQAAAAAAADQBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							753,
+							1,
+							"insert",
+							{
+								"characters": " E"
+							},
+							"AgAAAN0EAAAAAAAA3gQAAAAAAAAAAAAA3gQAAAAAAADfBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA3QQAAAAAAADdBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							754,
+							1,
+							"insert",
+							{
+								"characters": "N"
+							},
+							"AQAAAN8EAAAAAAAA4AQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA3wQAAAAAAADfBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							755,
+							1,
+							"insert",
+							{
+								"characters": " LA"
+							},
+							"AwAAAOAEAAAAAAAA4QQAAAAAAAAAAAAA4QQAAAAAAADiBAAAAAAAAAAAAADiBAAAAAAAAOMEAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA4AQAAAAAAADgBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							756,
+							1,
+							"insert",
+							{
+								"characters": " WEB"
+							},
+							"BAAAAOMEAAAAAAAA5AQAAAAAAAAAAAAA5AQAAAAAAADlBAAAAAAAAAAAAADlBAAAAAAAAOYEAAAAAAAAAAAAAOYEAAAAAAAA5wQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA4wQAAAAAAADjBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							757,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAOcEAAAAAAAA6AQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA5wQAAAAAAADnBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							760,
+							1,
+							"insert",
+							{
+								"characters": "en"
+							},
+							"AgAAAN4EAAAAAAAA3wQAAAAAAAAJAAAARU4gTEEgV0VC3wQAAAAAAADgBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA5wQAAAAAAADeBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							761,
+							1,
+							"insert",
+							{
+								"characters": " la"
+							},
+							"AwAAAOAEAAAAAAAA4QQAAAAAAAAAAAAA4QQAAAAAAADiBAAAAAAAAAAAAADiBAAAAAAAAOMEAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA4AQAAAAAAADgBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							762,
+							1,
+							"insert",
+							{
+								"characters": " web"
+							},
+							"BAAAAOMEAAAAAAAA5AQAAAAAAAAAAAAA5AQAAAAAAADlBAAAAAAAAAAAAADlBAAAAAAAAOYEAAAAAAAAAAAAAOYEAAAAAAAA5wQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA4wQAAAAAAADjBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							765,
+							1,
+							"insert",
+							{
+								"characters": "3"
+							},
+							"AQAAAMwEAAAAAAAAzQQAAAAAAAABAAAANQ",
+							"AQAAAAAAAAABAAAAzQQAAAAAAADMBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							768,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAPQEAAAAAAAA9QQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA9AQAAAAAAAD0BAAAAAAAAP///////+9/"
+						],
+						[
+							769,
+							1,
+							"insert",
+							{
+								"characters": "tr"
+							},
+							"AgAAAPUEAAAAAAAA9gQAAAAAAAAAAAAA9gQAAAAAAAD3BAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA9QQAAAAAAAD1BAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							770,
+							2,
+							"left_delete",
+							null,
+							"AgAAAPYEAAAAAAAA9gQAAAAAAAABAAAAcvUEAAAAAAAA9QQAAAAAAAABAAAAdA",
+							"AQAAAAAAAAABAAAA9wQAAAAAAAD3BAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							771,
+							1,
+							"insert",
+							{
+								"characters": "<tr"
+							},
+							"AwAAAPUEAAAAAAAA9gQAAAAAAAAAAAAA9gQAAAAAAAD3BAAAAAAAAAAAAAD3BAAAAAAAAPgEAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA9QQAAAAAAAD1BAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							772,
+							1,
+							"insert_completion",
+							{
+								"completion": "tr>$0</tr>",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "tr"
+							},
+							"AgAAAPYEAAAAAAAA9gQAAAAAAAACAAAAdHL2BAAAAAAAAP4EAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA+AQAAAAAAAD4BAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							773,
+							1,
+							"auto_indent_tag",
+							null,
+							"AQAAAPkEAAAAAAAA/AQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA+QQAAAAAAAD5BAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							774,
+							1,
+							"insert",
+							{
+								"characters": "th"
+							},
+							"AgAAAPsEAAAAAAAA/AQAAAAAAAAAAAAA/AQAAAAAAAD9BAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA+wQAAAAAAAD7BAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							776,
+							1,
+							"insert",
+							{
+								"characters": "<th"
+							},
+							"AwAAAPsEAAAAAAAA/AQAAAAAAAACAAAAdGj8BAAAAAAAAP0EAAAAAAAAAAAAAP0EAAAAAAAA/gQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA/QQAAAAAAAD7BAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							777,
+							1,
+							"insert",
+							{
+								"characters": ">"
+							},
+							"AQAAAP4EAAAAAAAA/wQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA/gQAAAAAAAD+BAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							778,
+							1,
+							"insert",
+							{
+								"characters": ">/"
+							},
+							"AgAAAP8EAAAAAAAAAAUAAAAAAAAAAAAAAAUAAAAAAAABBQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA/wQAAAAAAAD/BAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							780,
+							2,
+							"right_delete",
+							null,
+							"AgAAAP8EAAAAAAAA/wQAAAAAAAABAAAAPv8EAAAAAAAA/wQAAAAAAAABAAAALw",
+							"AQAAAAAAAAABAAAA/wQAAAAAAAD/BAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							781,
+							1,
+							"insert",
+							{
+								"characters": " <"
+							},
+							"AgAAAP8EAAAAAAAAAAUAAAAAAAAAAAAAAAUAAAAAAAABBQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA/wQAAAAAAAD/BAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							782,
+							1,
+							"close_tag",
+							{
+								"insert_slash": true
+							},
+							"AQAAAAEFAAAAAAAABQUAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAQUAAAAAAAABBQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							784,
+							1,
+							"insert",
+							{
+								"characters": " Nom"
+							},
+							"BAAAAP8EAAAAAAAAAAUAAAAAAAAAAAAAAAUAAAAAAAABBQAAAAAAAAAAAAABBQAAAAAAAAIFAAAAAAAAAAAAAAIFAAAAAAAAAwUAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA/wQAAAAAAAD/BAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							785,
+							1,
+							"insert",
+							{
+								"characters": "bre"
+							},
+							"AwAAAAMFAAAAAAAABAUAAAAAAAAAAAAABAUAAAAAAAAFBQAAAAAAAAAAAAAFBQAAAAAAAAYFAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAwUAAAAAAAADBQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							790,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAAwFAAAAAAAADgUAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAADAUAAAAAAAAMBQAAAAAAAP///////+9/"
+						],
+						[
+							791,
+							1,
+							"paste",
+							null,
+							"AQAAAA4FAAAAAAAAHwUAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAADgUAAAAAAAAOBQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							792,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAB8FAAAAAAAAIQUAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAHwUAAAAAAAAfBQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							793,
+							1,
+							"paste",
+							null,
+							"AQAAACEFAAAAAAAAMgUAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAIQUAAAAAAAAhBQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							798,
+							1,
+							"insert",
+							{
+								"characters": "Decripcio"
+							},
+							"CQAAABMFAAAAAAAAFAUAAAAAAAAGAAAATm9tYnJlFAUAAAAAAAAVBQAAAAAAAAAAAAAVBQAAAAAAABYFAAAAAAAAAAAAABYFAAAAAAAAFwUAAAAAAAAAAAAAFwUAAAAAAAAYBQAAAAAAAAAAAAAYBQAAAAAAABkFAAAAAAAAAAAAABkFAAAAAAAAGgUAAAAAAAAAAAAAGgUAAAAAAAAbBQAAAAAAAAAAAAAbBQAAAAAAABwFAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAGQUAAAAAAAATBQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							799,
+							1,
+							"insert",
+							{
+								"characters": "n"
+							},
+							"AQAAABwFAAAAAAAAHQUAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAHAUAAAAAAAAcBQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							804,
+							1,
+							"insert",
+							{
+								"characters": "s"
+							},
+							"AQAAABUFAAAAAAAAFgUAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAFQUAAAAAAAAVBQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							808,
+							1,
+							"insert",
+							{
+								"characters": "Imagen"
+							},
+							"BgAAACsFAAAAAAAALAUAAAAAAAAGAAAATm9tYnJlLAUAAAAAAAAtBQAAAAAAAAAAAAAtBQAAAAAAAC4FAAAAAAAAAAAAAC4FAAAAAAAALwUAAAAAAAAAAAAALwUAAAAAAAAwBQAAAAAAAAAAAAAwBQAAAAAAADEFAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAKwUAAAAAAAAxBQAAAAAAAAAAAAAAAPC/"
+						]
+					]
+				},
+				{
+					"file": "/C/Users/SDB/Documents/HTML/PAGINA10.HTML",
+					"settings":
+					{
+						"buffer_size": 794,
+						"encoding": "UTF-8",
+						"line_ending": "Windows"
+					},
+					"undo_stack":
+					[
+						[
+							3,
+							1,
+							"insert",
+							{
+								"characters": "<t"
+							},
+							"AgAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAQAAAAAAAAACAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							4,
+							1,
+							"left_delete",
+							null,
+							"AQAAAAEAAAAAAAAAAQAAAAAAAAABAAAAdA",
+							"AQAAAAAAAAABAAAAAgAAAAAAAAACAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							5,
+							1,
+							"insert",
+							{
+								"characters": "ht"
+							},
+							"AgAAAAEAAAAAAAAAAgAAAAAAAAAAAAAAAgAAAAAAAAADAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAQAAAAAAAAABAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							6,
+							1,
+							"insert_completion",
+							{
+								"completion": "html",
+								"format": "text",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "html"
+							},
+							"AgAAAAEAAAAAAAAAAQAAAAAAAAACAAAAaHQBAAAAAAAAAAUAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAwAAAAAAAAADAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							8,
+							1,
+							"insert",
+							{
+								"characters": "ht"
+							},
+							"AgAAAAAAAAAAAAAAAQAAAAAAAAAFAAAAPGh0bWwBAAAAAAAAAAIAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAABQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							9,
+							2,
+							"left_delete",
+							null,
+							"AgAAAAEAAAAAAAAAAQAAAAAAAAABAAAAdAAAAAAAAAAAAAAAAAAAAAABAAAAaA",
+							"AQAAAAAAAAABAAAAAgAAAAAAAAACAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							10,
+							1,
+							"insert",
+							{
+								"characters": "html"
+							},
+							"BAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAQAAAAAAAAACAAAAAAAAAAAAAAACAAAAAAAAAAMAAAAAAAAAAAAAAAMAAAAAAAAABAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							11,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAAQAAAAAAAAABQAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAABAAAAAAAAAAEAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							14,
+							1,
+							"right_delete",
+							null,
+							"AQAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAaHRtbA",
+							"AQAAAAAAAAABAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							15,
+							1,
+							"insert",
+							{
+								"characters": "<ht"
+							},
+							"AwAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAQAAAAAAAAACAAAAAAAAAAAAAAACAAAAAAAAAAMAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							18,
+							1,
+							"insert_completion",
+							{
+								"completion": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<title>$1</title>\n</head>\n<body>\n$0\n</body>\n</html>",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "html"
+							},
+							"AgAAAAEAAAAAAAAAAQAAAAAAAAACAAAAaHQBAAAAAAAAAK0AAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAwAAAAAAAAADAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							22,
+							1,
+							"cut",
+							null,
+							"AQAAAAAAAAAAAAAAAAAAAAAAAAARAAAAPDwhRE9DVFlQRSBodG1sPgo",
+							"AQAAAAAAAAABAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							25,
+							1,
+							"right_delete",
+							null,
+							"AQAAAA4AAAAAAAAADgAAAAAAAABeAAAACTxtZXRhIGNoYXJzZXQ9InV0Zi04Ij4KCTxtZXRhIG5hbWU9InZpZXdwb3J0IiBjb250ZW50PSJ3aWR0aD1kZXZpY2Utd2lkdGgsIGluaXRpYWwtc2NhbGU9MSI+Cg",
+							"AQAAAAAAAAABAAAADgAAAAAAAABsAAAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							28,
+							1,
+							"insert",
+							{
+								"characters": "Art"
+							},
+							"AwAAABYAAAAAAAAAFwAAAAAAAAAAAAAAFwAAAAAAAAAYAAAAAAAAAAAAAAAYAAAAAAAAABkAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAFgAAAAAAAAAWAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							29,
+							1,
+							"left_delete",
+							null,
+							"AQAAABgAAAAAAAAAGAAAAAAAAAABAAAAdA",
+							"AQAAAAAAAAABAAAAGQAAAAAAAAAZAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							30,
+							1,
+							"insert",
+							{
+								"characters": "quitec"
+							},
+							"BgAAABgAAAAAAAAAGQAAAAAAAAAAAAAAGQAAAAAAAAAaAAAAAAAAAAAAAAAaAAAAAAAAABsAAAAAAAAAAAAAABsAAAAAAAAAHAAAAAAAAAAAAAAAHAAAAAAAAAAdAAAAAAAAAAAAAAAdAAAAAAAAAB4AAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAGAAAAAAAAAAYAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							31,
+							1,
+							"left_delete",
+							null,
+							"AQAAAB0AAAAAAAAAHQAAAAAAAAABAAAAYw",
+							"AQAAAAAAAAABAAAAHgAAAAAAAAAeAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							32,
+							1,
+							"insert",
+							{
+								"characters": "cturas"
+							},
+							"BgAAAB0AAAAAAAAAHgAAAAAAAAAAAAAAHgAAAAAAAAAfAAAAAAAAAAAAAAAfAAAAAAAAACAAAAAAAAAAAAAAACAAAAAAAAAAIQAAAAAAAAAAAAAAIQAAAAAAAAAiAAAAAAAAAAAAAAAiAAAAAAAAACMAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAHQAAAAAAAAAdAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							33,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAACMAAAAAAAAAJAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAIwAAAAAAAAAjAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							36,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAADoAAAAAAAAAOwAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAOgAAAAAAAAA6AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							37,
+							1,
+							"paste",
+							null,
+							"AQAAADsAAAAAAAAAYgAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAOwAAAAAAAAA7AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							42,
+							1,
+							"right_delete",
+							null,
+							"AQAAADsAAAAAAAAAOwAAAAAAAAAGAAAAPGJvZHkg",
+							"AQAAAAAAAAABAAAAOwAAAAAAAABBAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							47,
+							1,
+							"paste",
+							null,
+							"AQAAAEUAAAAAAAAASwAAAAAAAAAGAAAAOUNBMThE",
+							"AQAAAAAAAAABAAAARQAAAAAAAABLAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							50,
+							1,
+							"insert",
+							{
+								"characters": "h1"
+							},
+							"AgAAAF4AAAAAAAAAXwAAAAAAAAAAAAAAXwAAAAAAAABgAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAXgAAAAAAAABeAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							51,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAGAAAAAAAAAAYQAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAYAAAAAAAAABgAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							53,
+							1,
+							"insert",
+							{
+								"characters": "<"
+							},
+							"AQAAAF4AAAAAAAAAXwAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAXgAAAAAAAABeAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							55,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAGEAAAAAAAAAYgAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAYQAAAAAAAABhAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							57,
+							1,
+							"insert",
+							{
+								"characters": ">"
+							},
+							"AQAAAGEAAAAAAAAAYgAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAYQAAAAAAAABhAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							58,
+							1,
+							"insert",
+							{
+								"characters": " <"
+							},
+							"AgAAAGIAAAAAAAAAYwAAAAAAAAAAAAAAYwAAAAAAAABkAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAYgAAAAAAAABiAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							59,
+							1,
+							"close_tag",
+							{
+								"insert_slash": true
+							},
+							"AQAAAGQAAAAAAAAAaAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAZAAAAAAAAABkAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							61,
+							1,
+							"insert",
+							{
+								"characters": "AR"
+							},
+							"AgAAAGMAAAAAAAAAZAAAAAAAAAAAAAAAZAAAAAAAAABlAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAYwAAAAAAAABjAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							62,
+							1,
+							"insert",
+							{
+								"characters": "UITECTU"
+							},
+							"BwAAAGUAAAAAAAAAZgAAAAAAAAAAAAAAZgAAAAAAAABnAAAAAAAAAAAAAABnAAAAAAAAAGgAAAAAAAAAAAAAAGgAAAAAAAAAaQAAAAAAAAAAAAAAaQAAAAAAAABqAAAAAAAAAAAAAABqAAAAAAAAAGsAAAAAAAAAAAAAAGsAAAAAAAAAbAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAZQAAAAAAAABlAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							63,
+							1,
+							"insert",
+							{
+								"characters": "RAS"
+							},
+							"AwAAAGwAAAAAAAAAbQAAAAAAAAAAAAAAbQAAAAAAAABuAAAAAAAAAAAAAABuAAAAAAAAAG8AAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAbAAAAAAAAABsAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							64,
+							1,
+							"insert",
+							{
+								"characters": " WEB"
+							},
+							"BAAAAG8AAAAAAAAAcAAAAAAAAAAAAAAAcAAAAAAAAABxAAAAAAAAAAAAAABxAAAAAAAAAHIAAAAAAAAAAAAAAHIAAAAAAAAAcwAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAbwAAAAAAAABvAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							65,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAHMAAAAAAAAAdAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAcwAAAAAAAABzAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							67,
+							1,
+							"insert",
+							{
+								"characters": "\n\n"
+							},
+							"AgAAAHsAAAAAAAAAfAAAAAAAAAAAAAAAfAAAAAAAAAB9AAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAewAAAAAAAAB7AAAAAAAAAP///////+9/"
+						],
+						[
+							70,
+							1,
+							"insert",
+							{
+								"characters": "Q"
+							},
+							"AQAAAGUAAAAAAAAAZgAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAZQAAAAAAAABlAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							75,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAH0AAAAAAAAAfgAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAfQAAAAAAAAB9AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							76,
+							1,
+							"paste",
+							null,
+							"AQAAAH4AAAAAAAAASAEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAfgAAAAAAAAB+AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							79,
+							1,
+							"insert",
+							{
+								"characters": "<"
+							},
+							"AQAAAEkBAAAAAAAASgEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAASQEAAAAAAABJAQAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							80,
+							1,
+							"close_tag",
+							{
+								"insert_slash": true
+							},
+							"AQAAAEoBAAAAAAAAUQEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAASgEAAAAAAABKAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							87,
+							1,
+							"insert",
+							{
+								"characters": "3"
+							},
+							"AQAAAGAAAAAAAAAAYQAAAAAAAAABAAAAMQ",
+							"AQAAAAAAAAABAAAAYAAAAAAAAABhAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							90,
+							1,
+							"right_delete",
+							null,
+							"AQAAAHgAAAAAAAAAeAAAAAAAAAABAAAAMQ",
+							"AQAAAAAAAAABAAAAeAAAAAAAAAB4AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							91,
+							1,
+							"insert",
+							{
+								"characters": "3"
+							},
+							"AQAAAHgAAAAAAAAAeQAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAeAAAAAAAAAB4AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							110,
+							1,
+							"right_delete",
+							null,
+							"AQAAAFwAAAAAAAAAXAAAAAAAAAABAAAAPg",
+							"AQAAAAAAAAABAAAAXAAAAAAAAABcAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							137,
+							1,
+							"insert",
+							{
+								"characters": "TRT"
+							},
+							"AwAAAEcBAAAAAAAASAEAAAAAAAAAAAAASAEAAAAAAABJAQAAAAAAAAAAAABJAQAAAAAAAEoBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAARwEAAAAAAABHAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							138,
+							3,
+							"left_delete",
+							null,
+							"AwAAAEkBAAAAAAAASQEAAAAAAAABAAAAVEgBAAAAAAAASAEAAAAAAAABAAAAUkcBAAAAAAAARwEAAAAAAAABAAAAVA",
+							"AQAAAAAAAAABAAAASgEAAAAAAABKAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							139,
+							1,
+							"insert",
+							{
+								"characters": "<tr"
+							},
+							"AwAAAEcBAAAAAAAASAEAAAAAAAAAAAAASAEAAAAAAABJAQAAAAAAAAAAAABJAQAAAAAAAEoBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAARwEAAAAAAABHAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							140,
+							1,
+							"insert_completion",
+							{
+								"completion": "tr>$0</tr>",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "tr"
+							},
+							"AgAAAEgBAAAAAAAASAEAAAAAAAACAAAAdHJIAQAAAAAAAFABAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAASgEAAAAAAABKAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							141,
+							1,
+							"auto_indent_tag",
+							null,
+							"AQAAAEsBAAAAAAAATgEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAASwEAAAAAAABLAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							142,
+							1,
+							"insert",
+							{
+								"characters": "th"
+							},
+							"AgAAAE0BAAAAAAAATgEAAAAAAAAAAAAATgEAAAAAAABPAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAATQEAAAAAAABNAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							143,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAE8BAAAAAAAAUAEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAATwEAAAAAAABPAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							146,
+							1,
+							"insert",
+							{
+								"characters": "<th"
+							},
+							"AwAAAE0BAAAAAAAATgEAAAAAAAACAAAAdGhOAQAAAAAAAE8BAAAAAAAAAAAAAE8BAAAAAAAAUAEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAATwEAAAAAAABNAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							147,
+							1,
+							"insert",
+							{
+								"characters": ">>"
+							},
+							"AgAAAFABAAAAAAAAUQEAAAAAAAAAAAAAUQEAAAAAAABSAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAUAEAAAAAAABQAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							148,
+							1,
+							"insert",
+							{
+								"characters": "/"
+							},
+							"AQAAAFIBAAAAAAAAUwEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAUgEAAAAAAABSAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							150,
+							2,
+							"right_delete",
+							null,
+							"AgAAAFEBAAAAAAAAUQEAAAAAAAABAAAAPlEBAAAAAAAAUQEAAAAAAAABAAAALw",
+							"AQAAAAAAAAABAAAAUQEAAAAAAABRAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							151,
+							1,
+							"insert",
+							{
+								"characters": "<"
+							},
+							"AQAAAFEBAAAAAAAAUgEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAUQEAAAAAAABRAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							152,
+							1,
+							"close_tag",
+							{
+								"insert_slash": true
+							},
+							"AQAAAFIBAAAAAAAAVgEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAUgEAAAAAAABSAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							154,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAAFEBAAAAAAAAUgEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAUQEAAAAAAABRAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							157,
+							1,
+							"paste",
+							null,
+							"AQAAAFEBAAAAAAAAvgEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAUQEAAAAAAABRAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							159,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAMUBAAAAAAAAxwEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAxQEAAAAAAADFAQAAAAAAAP///////+9/"
+						],
+						[
+							160,
+							1,
+							"insert",
+							{
+								"characters": "<td>"
+							},
+							"BAAAAMcBAAAAAAAAyAEAAAAAAAAAAAAAyAEAAAAAAADJAQAAAAAAAAAAAADJAQAAAAAAAMoBAAAAAAAAAAAAAMoBAAAAAAAAywEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAxwEAAAAAAADHAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							161,
+							1,
+							"insert",
+							{
+								"characters": ">"
+							},
+							"AQAAAMsBAAAAAAAAzAEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAywEAAAAAAADLAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							162,
+							1,
+							"left_delete",
+							null,
+							"AQAAAMsBAAAAAAAAywEAAAAAAAABAAAAPg",
+							"AQAAAAAAAAABAAAAzAEAAAAAAADMAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							163,
+							1,
+							"insert",
+							{
+								"characters": "<"
+							},
+							"AQAAAMsBAAAAAAAAzAEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAywEAAAAAAADLAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							164,
+							1,
+							"close_tag",
+							{
+								"insert_slash": true
+							},
+							"AQAAAMwBAAAAAAAA0AEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAzAEAAAAAAADMAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							172,
+							1,
+							"paste",
+							null,
+							"AQAAAMsBAAAAAAAAOAIAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAywEAAAAAAADLAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							178,
+							1,
+							"right_delete",
+							null,
+							"AQAAAMsBAAAAAAAAywEAAAAAAAANAAAATW9ub2zDrXRpY2E6IA",
+							"AQAAAAAAAAABAAAA1wEAAAAAAADLAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							183,
+							1,
+							"right_delete",
+							null,
+							"AQAAAF0BAAAAAAAAXQEAAAAAAABmAAAAVG9kbyBlbCBjw7NkaWdvIGVzdMOhIGVuIHVuYSDDum5pY2EgdW5pZGFkLiBFcyBpZGVhbCBwYXJhIGFwbGljYWNpb25lcyBzZW5jaWxsYXMgeSBlcXVpcG9zIHBlcXVlw7Fvcy4g",
+							"AQAAAAAAAAABAAAAXQEAAAAAAAC/AQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							185,
+							1,
+							"insert",
+							{
+								"characters": "\n<"
+							},
+							"AgAAAM8BAAAAAAAA0QEAAAAAAAAAAAAA0QEAAAAAAADSAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAzwEAAAAAAADPAQAAAAAAAAAAAAAAAHZA"
+						],
+						[
+							186,
+							1,
+							"insert",
+							{
+								"characters": "td>"
+							},
+							"AwAAANIBAAAAAAAA0wEAAAAAAAAAAAAA0wEAAAAAAADUAQAAAAAAAAAAAADUAQAAAAAAANUBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA0gEAAAAAAADSAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							187,
+							1,
+							"insert",
+							{
+								"characters": "<"
+							},
+							"AQAAANUBAAAAAAAA1gEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA1QEAAAAAAADVAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							188,
+							1,
+							"close_tag",
+							{
+								"insert_slash": true
+							},
+							"AQAAANYBAAAAAAAA2gEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA1gEAAAAAAADWAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							196,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAANUBAAAAAAAA1gEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA1QEAAAAAAADVAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							198,
+							1,
+							"insert",
+							{
+								"characters": " "
+							},
+							"AQAAANUBAAAAAAAA1gEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA1QEAAAAAAADVAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							199,
+							1,
+							"insert",
+							{
+								"characters": "<im"
+							},
+							"AwAAANYBAAAAAAAA1wEAAAAAAAAAAAAA1wEAAAAAAADYAQAAAAAAAAAAAADYAQAAAAAAANkBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA1gEAAAAAAADWAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							200,
+							1,
+							"insert_completion",
+							{
+								"completion": "img src=\"$1\">",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "img"
+							},
+							"AgAAANcBAAAAAAAA1wEAAAAAAAACAAAAaW3XAQAAAAAAAOIBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA2QEAAAAAAADZAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							201,
+							1,
+							"insert",
+							{
+								"characters": "imagenes"
+							},
+							"CAAAAOABAAAAAAAA4QEAAAAAAAAAAAAA4QEAAAAAAADiAQAAAAAAAAAAAADiAQAAAAAAAOMBAAAAAAAAAAAAAOMBAAAAAAAA5AEAAAAAAAAAAAAA5AEAAAAAAADlAQAAAAAAAAAAAADlAQAAAAAAAOYBAAAAAAAAAAAAAOYBAAAAAAAA5wEAAAAAAAAAAAAA5wEAAAAAAADoAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA4AEAAAAAAADgAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							202,
+							1,
+							"insert",
+							{
+								"characters": "/mono"
+							},
+							"BQAAAOgBAAAAAAAA6QEAAAAAAAAAAAAA6QEAAAAAAADqAQAAAAAAAAAAAADqAQAAAAAAAOsBAAAAAAAAAAAAAOsBAAAAAAAA7AEAAAAAAAAAAAAA7AEAAAAAAADtAQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA6AEAAAAAAADoAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							203,
+							1,
+							"insert",
+							{
+								"characters": ".jpg"
+							},
+							"BAAAAO0BAAAAAAAA7gEAAAAAAAAAAAAA7gEAAAAAAADvAQAAAAAAAAAAAADvAQAAAAAAAPABAAAAAAAAAAAAAPABAAAAAAAA8QEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA7QEAAAAAAADtAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							205,
+							1,
+							"insert",
+							{
+								"characters": " wif"
+							},
+							"BAAAAPIBAAAAAAAA8wEAAAAAAAAAAAAA8wEAAAAAAAD0AQAAAAAAAAAAAAD0AQAAAAAAAPUBAAAAAAAAAAAAAPUBAAAAAAAA9gEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA8gEAAAAAAADyAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							207,
+							1,
+							"right_delete",
+							null,
+							"AQAAAPUBAAAAAAAA9QEAAAAAAAABAAAAZg",
+							"AQAAAAAAAAABAAAA9QEAAAAAAAD1AQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							208,
+							1,
+							"insert",
+							{
+								"characters": "dh"
+							},
+							"AgAAAPUBAAAAAAAA9gEAAAAAAAAAAAAA9gEAAAAAAAD3AQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA9QEAAAAAAAD1AQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							209,
+							1,
+							"insert_completion",
+							{
+								"completion": "width=\"$1\"$0",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "width"
+							},
+							"AgAAAPMBAAAAAAAA8wEAAAAAAAAEAAAAd2lkaPMBAAAAAAAA+wEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA9wEAAAAAAAD3AQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							210,
+							1,
+							"insert",
+							{
+								"characters": "80"
+							},
+							"AgAAAPoBAAAAAAAA+wEAAAAAAAAAAAAA+wEAAAAAAAD8AQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA+gEAAAAAAAD6AQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							212,
+							1,
+							"insert",
+							{
+								"characters": " he"
+							},
+							"AwAAAP0BAAAAAAAA/gEAAAAAAAAAAAAA/gEAAAAAAAD/AQAAAAAAAAAAAAD/AQAAAAAAAAACAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA/QEAAAAAAAD9AQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							213,
+							1,
+							"insert_completion",
+							{
+								"completion": "height=\"$1\"$0",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "height"
+							},
+							"AgAAAP4BAAAAAAAA/gEAAAAAAAACAAAAaGX+AQAAAAAAAAcCAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAAIAAAAAAAAAAgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							214,
+							1,
+							"insert",
+							{
+								"characters": "80"
+							},
+							"AgAAAAYCAAAAAAAABwIAAAAAAAAAAAAABwIAAAAAAAAIAgAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAABgIAAAAAAAAGAgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							223,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAABYCAAAAAAAAFwIAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAFgIAAAAAAAAWAgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							224,
+							1,
+							"paste",
+							null,
+							"AQAAABcCAAAAAAAA5gIAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAFwIAAAAAAAAXAgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							227,
+							1,
+							"paste",
+							null,
+							"AQAAACECAAAAAAAAMAIAAAAAAAALAAAATW9ub2zDrXRpY2E",
+							"AQAAAAAAAAABAAAAKwIAAAAAAAAhAgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							229,
+							2,
+							"right_delete",
+							null,
+							"AgAAAC8CAAAAAAAALwIAAAAAAAABAAAAOi8CAAAAAAAALwIAAAAAAAABAAAAOg",
+							"AQAAAAAAAAABAAAALwIAAAAAAAAvAgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							234,
+							1,
+							"right_delete",
+							null,
+							"AQAAAFsBAAAAAAAAWwEAAAAAAAABAAAAOg",
+							"AQAAAAAAAAABAAAAWwEAAAAAAABbAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							237,
+							1,
+							"paste",
+							null,
+							"AQAAADsCAAAAAAAAswIAAAAAAABkAAAAVG9kbyBlbCBjw7NkaWdvIGVzdMOhIGVuIHVuYSDDum5pY2EgdW5pZGFkLiBFcyBpZGVhbCBwYXJhIGFwbGljYWNpb25lcyBzZW5jaWxsYXMgeSBlcXVpcG9zIHBlcXVlw7Fvcw",
+							"AQAAAAAAAAABAAAAOwIAAAAAAACbAgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							238,
+							1,
+							"right_delete",
+							null,
+							"AQAAALMCAAAAAAAAswIAAAAAAAABAAAALg",
+							"AQAAAAAAAAABAAAAswIAAAAAAACzAgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							249,
+							1,
+							"insert",
+							{
+								"characters": "micros"
+							},
+							"BgAAANICAAAAAAAA0wIAAAAAAAAEAAAAbW9ub9MCAAAAAAAA1AIAAAAAAAAAAAAA1AIAAAAAAADVAgAAAAAAAAAAAADVAgAAAAAAANYCAAAAAAAAAAAAANYCAAAAAAAA1wIAAAAAAAAAAAAA1wIAAAAAAADYAgAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA0gIAAAAAAADWAgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							253,
+							1,
+							"insert",
+							{
+								"characters": "pn"
+							},
+							"AgAAANkCAAAAAAAA2gIAAAAAAAACAAAAanDaAgAAAAAAANsCAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA2QIAAAAAAADbAgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							257,
+							1,
+							"insert",
+							{
+								"characters": "9"
+							},
+							"AQAAALoAAAAAAAAAuwAAAAAAAAABAAAAMw",
+							"AQAAAAAAAAABAAAAuwAAAAAAAAC6AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							270,
+							1,
+							"paste",
+							null,
+							"AQAAAEUAAAAAAAAASwAAAAAAAAAGAAAAQjBFMzE5",
+							"AQAAAAAAAAABAAAARQAAAAAAAABLAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							273,
+							2,
+							"left_delete",
+							null,
+							"AgAAAFQAAAAAAAAAVAAAAAAAAAAGAAAAZjNmNGYxUwAAAAAAAABTAAAAAAAAAAEAAAAj",
+							"AQAAAAAAAAABAAAAVAAAAAAAAABaAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							274,
+							1,
+							"insert",
+							{
+								"characters": "silver"
+							},
+							"BgAAAFMAAAAAAAAAVAAAAAAAAAAAAAAAVAAAAAAAAABVAAAAAAAAAAAAAABVAAAAAAAAAFYAAAAAAAAAAAAAAFYAAAAAAAAAVwAAAAAAAAAAAAAAVwAAAAAAAABYAAAAAAAAAAAAAABYAAAAAAAAAFkAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAUwAAAAAAAABTAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							282,
+							1,
+							"paste",
+							null,
+							"AQAAAEUAAAAAAAAATAAAAAAAAAAGAAAAOUQ5RTY0",
+							"AQAAAAAAAAABAAAARQAAAAAAAABLAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							285,
+							1,
+							"right_delete",
+							null,
+							"AQAAAEsAAAAAAAAASwAAAAAAAAABAAAACg",
+							"AQAAAAAAAAABAAAASwAAAAAAAABLAAAAAAAAAP///////+9/"
+						]
+					]
+				},
+				{
+					"file": "/C/Users/SDB/Documents/HTML/PAGINA11.HTML",
+					"settings":
+					{
+						"buffer_size": 3035,
+						"encoding": "UTF-8",
+						"line_ending": "Windows"
+					},
+					"undo_stack":
+					[
+						[
+							1,
+							1,
+							"insert",
+							{
+								"characters": "<ht"
+							},
+							"AwAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAQAAAAAAAAACAAAAAAAAAAAAAAACAAAAAAAAAAMAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							2,
+							1,
+							"insert_completion",
+							{
+								"completion": "!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<title>$1</title>\n</head>\n<body>\n$0\n</body>\n</html>",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "html"
+							},
+							"AgAAAAEAAAAAAAAAAQAAAAAAAAACAAAAaHQBAAAAAAAAAKwAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAwAAAAAAAAADAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							7,
+							1,
+							"right_delete",
+							null,
+							"AQAAAB8AAAAAAAAAHwAAAAAAAABcAAAAPG1ldGEgY2hhcnNldD0idXRmLTgiPgoJPG1ldGEgbmFtZT0idmlld3BvcnQiIGNvbnRlbnQ9IndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xIj4",
+							"AQAAAAAAAAABAAAAHwAAAAAAAAB7AAAAAAAAAP///////+9/"
+						],
+						[
+							10,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAADAAAAAAAAAAMgAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAMAAAAAAAAAAwAAAAAAAAAP///////+9/"
+						],
+						[
+							11,
+							1,
+							"paste",
+							null,
+							"AQAAADIAAAAAAAAACQEAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAMgAAAAAAAAAyAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							13,
+							1,
+							"right_delete",
+							null,
+							"AQAAADEAAAAAAAAAMQAAAAAAAAABAAAACQ",
+							"AQAAAAAAAAABAAAAMQAAAAAAAAAxAAAAAAAAAAAAAAAAAAAA"
+						],
+						[
+							17,
+							1,
+							"insert",
+							{
+								"characters": "Arquite"
+							},
+							"BwAAACgAAAAAAAAAKQAAAAAAAAAAAAAAKQAAAAAAAAAqAAAAAAAAAAAAAAAqAAAAAAAAACsAAAAAAAAAAAAAACsAAAAAAAAALAAAAAAAAAAAAAAALAAAAAAAAAAtAAAAAAAAAAAAAAAtAAAAAAAAAC4AAAAAAAAAAAAAAC4AAAAAAAAALwAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAKAAAAAAAAAAoAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							18,
+							1,
+							"insert",
+							{
+								"characters": "ctura"
+							},
+							"BQAAAC8AAAAAAAAAMAAAAAAAAAAAAAAAMAAAAAAAAAAxAAAAAAAAAAAAAAAxAAAAAAAAADIAAAAAAAAAAAAAADIAAAAAAAAAMwAAAAAAAAAAAAAAMwAAAAAAAAA0AAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAALwAAAAAAAAAvAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							20,
+							1,
+							"insert",
+							{
+								"characters": "\n\n"
+							},
+							"AwAAACMBAAAAAAAAJQEAAAAAAAAAAAAAJQEAAAAAAAAnAQAAAAAAAAAAAAAkAQAAAAAAACQBAAAAAAAAAQAAAAk",
+							"AQAAAAAAAAABAAAAIwEAAAAAAAAjAQAAAAAAAAAAAAAAUHlA"
+						],
+						[
+							21,
+							1,
+							"paste",
+							null,
+							"AQAAACYBAAAAAAAAiAwAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAJgEAAAAAAAAmAQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							28,
+							1,
+							"paste",
+							null,
+							"AQAAADwCAAAAAAAARgIAAAAAAAARAAAAQWNjb3JkaW9uIEl0ZW0gIzE",
+							"AQAAAAAAAAABAAAAPAIAAAAAAABNAgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							34,
+							1,
+							"paste",
+							null,
+							"AQAAAC0DAAAAAAAAjgMAAAAAAACzAQAASXQgaXMgc2hvd24gYnkgZGVmYXVsdCwgdW50aWwgdGhlIGNvbGxhcHNlIHBsdWdpbiBhZGRzIHRoZSBhcHByb3ByaWF0ZSBjbGFzc2VzIHRoYXQgd2UgdXNlIHRvIHN0eWxlIGVhY2ggZWxlbWVudC4gVGhlc2UgY2xhc3NlcyBjb250cm9sIHRoZSBvdmVyYWxsIGFwcGVhcmFuY2UsIGFzIHdlbGwgYXMgdGhlIHNob3dpbmcgYW5kIGhpZGluZyB2aWEgQ1NTIHRyYW5zaXRpb25zLiBZb3UgY2FuIG1vZGlmeSBhbnkgb2YgdGhpcyB3aXRoIGN1c3RvbSBDU1Mgb3Igb3ZlcnJpZGluZyBvdXIgZGVmYXVsdCB2YXJpYWJsZXMuIEl04oCZcyBhbHNvIHdvcnRoIG5vdGluZyB0aGF0IGp1c3QgYWJvdXQgYW55IEhUTUwgY2FuIGdvIHdpdGhpbiB0aGUgPGNvZGU+LmFjY29yZGlvbi1ib2R5PC9jb2RlPiwgdGhvdWdoIHRoZSB0cmFuc2l0aW9uIGRvZXMgbGltaXQgb3ZlcmZsb3cu",
+							"AQAAAAAAAAABAAAALQMAAAAAAADeBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							38,
+							1,
+							"insert",
+							{
+								"characters": "Web"
+							},
+							"AwAAAPsCAAAAAAAA/AIAAAAAAAApAAAAVGhpcyBpcyB0aGUgZmlyc3QgaXRlbeKAmXMgYWNjb3JkaW9uIGJvZHn8AgAAAAAAAP0CAAAAAAAAAAAAAP0CAAAAAAAA/gIAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA+wIAAAAAAAAiAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							39,
+							1,
+							"insert",
+							{
+								"characters": " mono"
+							},
+							"BQAAAP4CAAAAAAAA/wIAAAAAAAAAAAAA/wIAAAAAAAAAAwAAAAAAAAAAAAAAAwAAAAAAAAEDAAAAAAAAAAAAAAEDAAAAAAAAAgMAAAAAAAAAAAAAAgMAAAAAAAADAwAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA/gIAAAAAAAD+AgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							40,
+							1,
+							"insert",
+							{
+								"characters": "litica"
+							},
+							"BgAAAAMDAAAAAAAABAMAAAAAAAAAAAAABAMAAAAAAAAFAwAAAAAAAAAAAAAFAwAAAAAAAAYDAAAAAAAAAAAAAAYDAAAAAAAABwMAAAAAAAAAAAAABwMAAAAAAAAIAwAAAAAAAAAAAAAIAwAAAAAAAAkDAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAwMAAAAAAAADAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							41,
+							1,
+							"right_delete",
+							null,
+							"AQAAAAkDAAAAAAAACQMAAAAAAAABAAAALg",
+							"AQAAAAAAAAABAAAACQMAAAAAAAAJAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							58,
+							1,
+							"insert",
+							{
+								"characters": "Microser"
+							},
+							"CAAAAIkEAAAAAAAAigQAAAAAAAARAAAAQWNjb3JkaW9uIEl0ZW0gIzKKBAAAAAAAAIsEAAAAAAAAAAAAAIsEAAAAAAAAjAQAAAAAAAAAAAAAjAQAAAAAAACNBAAAAAAAAAAAAACNBAAAAAAAAI4EAAAAAAAAAAAAAI4EAAAAAAAAjwQAAAAAAAAAAAAAjwQAAAAAAACQBAAAAAAAAAAAAACQBAAAAAAAAJEEAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAmgQAAAAAAACJBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							59,
+							1,
+							"insert",
+							{
+								"characters": "vicio"
+							},
+							"BQAAAJEEAAAAAAAAkgQAAAAAAAAAAAAAkgQAAAAAAACTBAAAAAAAAAAAAACTBAAAAAAAAJQEAAAAAAAAAAAAAJQEAAAAAAAAlQQAAAAAAAAAAAAAlQQAAAAAAACWBAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAkQQAAAAAAACRBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							60,
+							1,
+							"insert",
+							{
+								"characters": "s"
+							},
+							"AQAAAJYEAAAAAAAAlwQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAlgQAAAAAAACWBAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							69,
+							1,
+							"paste",
+							null,
+							"AQAAABULAAAAAAAA+wsAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAFQsAAAAAAAAVCwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							73,
+							1,
+							"paste",
+							null,
+							"AQAAAEAAAAAAAAAAEwEAAAAAAADTAAAAIDxsaW5rIGhyZWY9Imh0dHBzOi8vY2RuLmpzZGVsaXZyLm5ldC9ucG0vYm9vdHN0cmFwQDUuMy44L2Rpc3QvY3NzL2Jvb3RzdHJhcC5taW4uY3NzIiByZWw9InN0eWxlc2hlZXQiIGludGVncml0eT0ic2hhMzg0LXNSSWw0a3hJTEZ2WTQ3SjE2Y3I5WndCMDd2UDRKOCtMSDdxS1FudXFrdUlBdk5XTHplTjh0RTVZQnVqWnFKTEIiIGNyb3Nzb3JpZ2luPSJhbm9ueW1vdXMiPg",
+							"AQAAAAAAAAABAAAAEwEAAAAAAABAAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							76,
+							1,
+							"paste",
+							null,
+							"AQAAAAAAAAAAAAAAgAkAAAAAAAAYDAAAPCFET0NUWVBFIGh0bWw+CjxodG1sPgo8aGVhZD4KCQoJPHRpdGxlPkFycXVpdGVjdHVyYTwvdGl0bGU+CiAgIDxsaW5rIGhyZWY9Imh0dHBzOi8vY2RuLmpzZGVsaXZyLm5ldC9ucG0vYm9vdHN0cmFwQDUuMy44L2Rpc3QvY3NzL2Jvb3RzdHJhcC5taW4uY3NzIiByZWw9InN0eWxlc2hlZXQiIGludGVncml0eT0ic2hhMzg0LXNSSWw0a3hJTEZ2WTQ3SjE2Y3I5WndCMDd2UDRKOCtMSDdxS1FudXFrdUlBdk5XTHplTjh0RTVZQnVqWnFKTEIiIGNyb3Nzb3JpZ2luPSJhbm9ueW1vdXMiPgoKCjwvaGVhZD4KPGJvZHk+CgoJPGRpdiBjbGFzcz0iYWNjb3JkaW9uIiBpZD0iYWNjb3JkaW9uRXhhbXBsZSI+CiAgPGRpdiBjbGFzcz0iYWNjb3JkaW9uLWl0ZW0iPgogICAgPGgyIGNsYXNzPSJhY2NvcmRpb24taGVhZGVyIj4KICAgICAgPGJ1dHRvbiBjbGFzcz0iYWNjb3JkaW9uLWJ1dHRvbiIgdHlwZT0iYnV0dG9uIiBkYXRhLWJzLXRvZ2dsZT0iY29sbGFwc2UiIGRhdGEtYnMtdGFyZ2V0PSIjY29sbGFwc2VPbmUiIGFyaWEtZXhwYW5kZWQ9InRydWUiIGFyaWEtY29udHJvbHM9ImNvbGxhcHNlT25lIj4KICAgICAgICBNb25vbMOtdGljYQogICAgICA8L2J1dHRvbj4KICAgIDwvaDI+CiAgICA8ZGl2IGlkPSJjb2xsYXBzZU9uZSIgY2xhc3M9ImFjY29yZGlvbi1jb2xsYXBzZSBjb2xsYXBzZSBzaG93IiBkYXRhLWJzLXBhcmVudD0iI2FjY29yZGlvbkV4YW1wbGUiPgogICAgICA8ZGl2IGNsYXNzPSJhY2NvcmRpb24tYm9keSI+CiAgICAgICAgPHN0cm9uZz5XZWIgbW9ub2xpdGljYTwvc3Ryb25nPiBUb2RvIGVsIGPDs2RpZ28gZXN0w6EgZW4gdW5hIMO6bmljYSB1bmlkYWQuIEVzIGlkZWFsIHBhcmEgYXBsaWNhY2lvbmVzIHNlbmNpbGxhcyB5IGVxdWlwb3MgcGVxdWXDsW9zLgogICAgICA8L2Rpdj4KICAgIDwvZGl2PgogIDwvZGl2PgogIDxkaXYgY2xhc3M9ImFjY29yZGlvbi1pdGVtIj4KICAgIDxoMiBjbGFzcz0iYWNjb3JkaW9uLWhlYWRlciI+CiAgICAgIDxidXR0b24gY2xhc3M9ImFjY29yZGlvbi1idXR0b24gY29sbGFwc2VkIiB0eXBlPSJidXR0b24iIGRhdGEtYnMtdG9nZ2xlPSJjb2xsYXBzZSIgZGF0YS1icy10YXJnZXQ9IiNjb2xsYXBzZVR3byIgYXJpYS1leHBhbmRlZD0iZmFsc2UiIGFyaWEtY29udHJvbHM9ImNvbGxhcHNlVHdvIj4KICAgICAgICBNaWNyb3NlcnZpY2lvcwogICAgICA8L2J1dHRvbj4KICAgIDwvaDI+CiAgICA8ZGl2IGlkPSJjb2xsYXBzZVR3byIgY2xhc3M9ImFjY29yZGlvbi1jb2xsYXBzZSBjb2xsYXBzZSIgZGF0YS1icy1wYXJlbnQ9IiNhY2NvcmRpb25FeGFtcGxlIj4KICAgICAgPGRpdiBjbGFzcz0iYWNjb3JkaW9uLWJvZHkiPgogICAgICAgIDxzdHJvbmc+VGhpcyBpcyB0aGUgc2Vjb25kIGl0ZW3igJlzIGFjY29yZGlvbiBib2R5Ljwvc3Ryb25nPiBJdCBpcyBoaWRkZW4gYnkgZGVmYXVsdCwgdW50aWwgdGhlIGNvbGxhcHNlIHBsdWdpbiBhZGRzIHRoZSBhcHByb3ByaWF0ZSBjbGFzc2VzIHRoYXQgd2UgdXNlIHRvIHN0eWxlIGVhY2ggZWxlbWVudC4gVGhlc2UgY2xhc3NlcyBjb250cm9sIHRoZSBvdmVyYWxsIGFwcGVhcmFuY2UsIGFzIHdlbGwgYXMgdGhlIHNob3dpbmcgYW5kIGhpZGluZyB2aWEgQ1NTIHRyYW5zaXRpb25zLiBZb3UgY2FuIG1vZGlmeSBhbnkgb2YgdGhpcyB3aXRoIGN1c3RvbSBDU1Mgb3Igb3ZlcnJpZGluZyBvdXIgZGVmYXVsdCB2YXJpYWJsZXMuIEl04oCZcyBhbHNvIHdvcnRoIG5vdGluZyB0aGF0IGp1c3QgYWJvdXQgYW55IEhUTUwgY2FuIGdvIHdpdGhpbiB0aGUgPGNvZGU+LmFjY29yZGlvbi1ib2R5PC9jb2RlPiwgdGhvdWdoIHRoZSB0cmFuc2l0aW9uIGRvZXMgbGltaXQgb3ZlcmZsb3cuCiAgICAgIDwvZGl2PgogICAgPC9kaXY+CiAgPC9kaXY+CiAgPGRpdiBjbGFzcz0iYWNjb3JkaW9uLWl0ZW0iPgogICAgPGgyIGNsYXNzPSJhY2NvcmRpb24taGVhZGVyIj4KICAgICAgPGJ1dHRvbiBjbGFzcz0iYWNjb3JkaW9uLWJ1dHRvbiBjb2xsYXBzZWQiIHR5cGU9ImJ1dHRvbiIgZGF0YS1icy10b2dnbGU9ImNvbGxhcHNlIiBkYXRhLWJzLXRhcmdldD0iI2NvbGxhcHNlVGhyZWUiIGFyaWEtZXhwYW5kZWQ9ImZhbHNlIiBhcmlhLWNvbnRyb2xzPSJjb2xsYXBzZVRocmVlIj4KICAgICAgICBBY2NvcmRpb24gSXRlbSAjMwogICAgICA8L2J1dHRvbj4KICAgIDwvaDI+CiAgICA8ZGl2IGlkPSJjb2xsYXBzZVRocmVlIiBjbGFzcz0iYWNjb3JkaW9uLWNvbGxhcHNlIGNvbGxhcHNlIiBkYXRhLWJzLXBhcmVudD0iI2FjY29yZGlvbkV4YW1wbGUiPgogICAgICA8ZGl2IGNsYXNzPSJhY2NvcmRpb24tYm9keSI+CiAgICAgICAgPHN0cm9uZz5UaGlzIGlzIHRoZSB0aGlyZCBpdGVt4oCZcyBhY2NvcmRpb24gYm9keS48L3N0cm9uZz4gSXQgaXMgaGlkZGVuIGJ5IGRlZmF1bHQsIHVudGlsIHRoZSBjb2xsYXBzZSBwbHVnaW4gYWRkcyB0aGUgYXBwcm9wcmlhdGUgY2xhc3NlcyB0aGF0IHdlIHVzZSB0byBzdHlsZSBlYWNoIGVsZW1lbnQuIFRoZXNlIGNsYXNzZXMgY29udHJvbCB0aGUgb3ZlcmFsbCBhcHBlYXJhbmNlLCBhcyB3ZWxsIGFzIHRoZSBzaG93aW5nIGFuZCBoaWRpbmcgdmlhIENTUyB0cmFuc2l0aW9ucy4gWW91IGNhbiBtb2RpZnkgYW55IG9mIHRoaXMgd2l0aCBjdXN0b20gQ1NTIG9yIG92ZXJyaWRpbmcgb3VyIGRlZmF1bHQgdmFyaWFibGVzLiBJdOKAmXMgYWxzbyB3b3J0aCBub3RpbmcgdGhhdCBqdXN0IGFib3V0IGFueSBIVE1MIGNhbiBnbyB3aXRoaW4gdGhlIDxjb2RlPi5hY2NvcmRpb24tYm9keTwvY29kZT4sIHRob3VnaCB0aGUgdHJhbnNpdGlvbiBkb2VzIGxpbWl0IG92ZXJmbG93LgogICAgICA8L2Rpdj4KICAgIDwvZGl2PgogIDwvZGl2Pgo8L2Rpdj4KPCEtLSBBZ3JlZ2EgZXN0ZSBzY3JpcHQgLS0+CjxzY3JpcHQgc3JjPSJodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvbnBtL2Jvb3RzdHJhcEA1LjMuOC9kaXN0L2pzL2Jvb3RzdHJhcC5idW5kbGUubWluLmpzIiBpbnRlZ3JpdHk9InNoYTM4NC0zTG1oZjdkWXlOYXJRQTVia05kU0pqNnU0VWorVXFJMFdwN0MrN0Ixc0d2UmdEcDVJMVA1RjVnNUM1IiBjcm9zc29yaWdpbj0iYW5vbnltb3VzIj48L3NjcmlwdD4KPC9ib2R5Pgo8L2h0bWw+",
+							"AQAAAAAAAAABAAAACwwAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							79,
+							1,
+							"insert",
+							{
+								"characters": "\n\n"
+							},
+							"AgAAAG8JAAAAAAAAcAkAAAAAAAAAAAAAcAkAAAAAAABxCQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAbwkAAAAAAABvCQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							80,
+							1,
+							"paste",
+							null,
+							"AQAAAHEJAAAAAAAAYwsAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAcQkAAAAAAABxCQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							82,
+							1,
+							"right_delete",
+							null,
+							"AQAAAAAAAAAAAAAAAAAAAAAAAACACwAAPCFET0NUWVBFIGh0bWw+CjxodG1sPgo8aGVhZD4KCQoJPHRpdGxlPkFycXVpdGVjdHVyYTwvdGl0bGU+CiAgICA8bGluayBocmVmPSJodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvbnBtL2Jvb3RzdHJhcEA1LjMuOC9kaXN0L2Nzcy9ib290c3RyYXAubWluLmNzcyIgcmVsPSJzdHlsZXNoZWV0IiBpbnRlZ3JpdHk9InNoYTM4NC1zUklsNGt4SUxGdlk0N0oxNmNyOVp3QjA3dlA0SjgrTEg3cUtRbnVxa3VJQXZOV0x6ZU44dEU1WUJ1alpxSkxCIiBjcm9zc29yaWdpbj0iYW5vbnltb3VzIj4KCjwvaGVhZD4KPGJvZHk+CgoJPGRpdiBjbGFzcz0iYWNjb3JkaW9uIiBpZD0iYWNjb3JkaW9uRXhhbXBsZSI+CiAgPGRpdiBjbGFzcz0iYWNjb3JkaW9uLWl0ZW0iPgogICAgPGgyIGNsYXNzPSJhY2NvcmRpb24taGVhZGVyIj4KICAgICAgPGJ1dHRvbiBjbGFzcz0iYWNjb3JkaW9uLWJ1dHRvbiIgdHlwZT0iYnV0dG9uIiBkYXRhLWJzLXRvZ2dsZT0iY29sbGFwc2UiIGRhdGEtYnMtdGFyZ2V0PSIjY29sbGFwc2VPbmUiIGFyaWEtZXhwYW5kZWQ9InRydWUiIGFyaWEtY29udHJvbHM9ImNvbGxhcHNlT25lIj4KICAgICAgICBNb25vbMOtdGljYQogICAgICA8L2J1dHRvbj4KICAgIDwvaDI+CiAgICA8ZGl2IGlkPSJjb2xsYXBzZU9uZSIgY2xhc3M9ImFjY29yZGlvbi1jb2xsYXBzZSBjb2xsYXBzZSBzaG93IiBkYXRhLWJzLXBhcmVudD0iI2FjY29yZGlvbkV4YW1wbGUiPgogICAgICA8ZGl2IGNsYXNzPSJhY2NvcmRpb24tYm9keSI+CiAgICAgICAgPHN0cm9uZz5XZWIgbW9ub2xpdGljYTwvc3Ryb25nPiBUb2RvIGVsIGPDs2RpZ28gZXN0w6EgZW4gdW5hIMO6bmljYSB1bmlkYWQuIEVzIGlkZWFsIHBhcmEgYXBsaWNhY2lvbmVzIHNlbmNpbGxhcyB5IGVxdWlwb3MgcGVxdWXDsW9zLgogICAgICA8L2Rpdj4KICAgIDwvZGl2PgogIDwvZGl2PgogIDxkaXYgY2xhc3M9ImFjY29yZGlvbi1pdGVtIj4KICAgIDxoMiBjbGFzcz0iYWNjb3JkaW9uLWhlYWRlciI+CiAgICAgIDxidXR0b24gY2xhc3M9ImFjY29yZGlvbi1idXR0b24gY29sbGFwc2VkIiB0eXBlPSJidXR0b24iIGRhdGEtYnMtdG9nZ2xlPSJjb2xsYXBzZSIgZGF0YS1icy10YXJnZXQ9IiNjb2xsYXBzZVR3byIgYXJpYS1leHBhbmRlZD0iZmFsc2UiIGFyaWEtY29udHJvbHM9ImNvbGxhcHNlVHdvIj4KICAgICAgICBNaWNyb3NlcnZpY2lvcwogICAgICA8L2J1dHRvbj4KICAgIDwvaDI+CiAgICA8ZGl2IGlkPSJjb2xsYXBzZVR3byIgY2xhc3M9ImFjY29yZGlvbi1jb2xsYXBzZSBjb2xsYXBzZSIgZGF0YS1icy1wYXJlbnQ9IiNhY2NvcmRpb25FeGFtcGxlIj4KICAgICAgPGRpdiBjbGFzcz0iYWNjb3JkaW9uLWJvZHkiPgogICAgICAgIDxzdHJvbmc+QXJxdWl0ZWN0dXJhIGRlIG1pY3Jvc2VydmljaW9zPC9zdHJvbmc+IExhIGFwbGljYWNpw7NuIHNlIGRpdmlkZSBlbiBzZXJ2aWNpb3MgcGVxdWXDsW9zIGUgaW5kZXBlbmRpZW50ZXMgcXVlIHNlIGNvbXVuaWNhbiBlbnRyZSBzw60uIElkZWFsIHBhcmEgYXBsaWNhY2lvbmVzIGNvbXBsZWphcyB5IGVxdWlwb3MgZ3JhbmRlcy4KICAgICAgPC9kaXY+CiAgICA8L2Rpdj4KICA8L2Rpdj4KICA8ZGl2IGNsYXNzPSJhY2NvcmRpb24taXRlbSI+CiAgICA8aDIgY2xhc3M9ImFjY29yZGlvbi1oZWFkZXIiPgogICAgICA8YnV0dG9uIGNsYXNzPSJhY2NvcmRpb24tYnV0dG9uIGNvbGxhcHNlZCIgdHlwZT0iYnV0dG9uIiBkYXRhLWJzLXRvZ2dsZT0iY29sbGFwc2UiIGRhdGEtYnMtdGFyZ2V0PSIjY29sbGFwc2VUaHJlZSIgYXJpYS1leHBhbmRlZD0iZmFsc2UiIGFyaWEtY29udHJvbHM9ImNvbGxhcHNlVGhyZWUiPgogICAgICAgIFNlcnZlcmxlc3MKICAgICAgPC9idXR0b24+CiAgICA8L2gyPgogICAgPGRpdiBpZD0iY29sbGFwc2VUaHJlZSIgY2xhc3M9ImFjY29yZGlvbi1jb2xsYXBzZSBjb2xsYXBzZSIgZGF0YS1icy1wYXJlbnQ9IiNhY2NvcmRpb25FeGFtcGxlIj4KICAgICAgPGRpdiBjbGFzcz0iYWNjb3JkaW9uLWJvZHkiPgogICAgICAgIDxzdHJvbmc+QXJxdWl0ZWN0dXJhIHNlcnZlcmxlc3M8L3N0cm9uZz4gRWwgY8OzZGlnbyBzZSBlamVjdXRhIGVuIGZ1bmNpb25lcyBnZXN0aW9uYWRhcyBwb3IgZWwgcHJvdmVlZG9yIGNsb3VkLiBTb2xvIHBhZ2FzIHBvciBlbCB0aWVtcG8gZGUgZWplY3VjacOzbi4KICAgICAgPC9kaXY+CiAgICA8L2Rpdj4KICA8L2Rpdj4KPC9kaXY+Cgo8IS0tIEFncmVnYSBlc3RlIHNjcmlwdCAtLT4KPHNjcmlwdCBzcmM9Imh0dHBzOi8vY2RuLmpzZGVsaXZyLm5ldC9ucG0vYm9vdHN0cmFwQDUuMy44L2Rpc3QvanMvYm9vdHN0cmFwLmJ1bmRsZS5taW4uanMiIGludGVncml0eT0ic2hhMzg0LTNMbWhmN2RZeU5hclFBNWJrTmRTSmo2dTRVaitVcUkwV3A3Qys3QjFzR3ZSZ0RwNUkxUDVGNWc1QzUiIGNyb3Nzb3JpZ2luPSJhbm9ueW1vdXMiPjwvc2NyaXB0PgoKPCEtLSBTY3JpcHQgYWRpY2lvbmFsIHBhcmEgYXNlZ3VyYXIgcXVlIGVsIGFjb3JkZcOzbiBmdW5jaW9uZSAtLT4KPHNjcmlwdD4KZG9jdW1lbnQuYWRkRXZlbnRMaXN0ZW5lcignRE9NQ29udGVudExvYWRlZCcsIGZ1bmN0aW9uKCkgewogICAgLy8gRm9yemFyIGxhIGluaWNpYWxpemFjacOzbiBkZSBCb290c3RyYXAKICAgIGlmICh0eXBlb2YgYm9vdHN0cmFwICE9PSAndW5kZWZpbmVkJykgewogICAgICAgIHZhciBhY2NvcmRpb25zID0gZG9jdW1lbnQucXVlcnlTZWxlY3RvckFsbCgnLmFjY29yZGlvbicpOwogICAgICAgIGFjY29yZGlvbnMuZm9yRWFjaChmdW5jdGlvbihhY2NvcmRpb24pIHsKICAgICAgICAgICAgbmV3IGJvb3RzdHJhcC5Db2xsYXBzZShhY2NvcmRpb24ucXVlcnlTZWxlY3RvcignLmNvbGxhcHNlLnNob3cnKSwgewogICAgICAgICAgICAgICAgcGFyZW50OiBhY2NvcmRpb24KICAgICAgICAgICAgfSk7CiAgICAgICAgfSk7CiAgICB9Cn0pOwo8L3NjcmlwdD4KCjwvYm9keT4KPC9odG1sPg",
+							"AQAAAAAAAAABAAAAAAAAAAAAAAB0CwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							83,
+							1,
+							"paste",
+							null,
+							"AQAAAAAAAAAAAAAAawsAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							88,
+							1,
+							"paste",
+							null,
+							"AQAAAEIAAAAAAAAAqAAAAAAAAADSAAAAPGxpbmsgaHJlZj0iaHR0cHM6Ly9jZG4uanNkZWxpdnIubmV0L25wbS9ib290c3RyYXBANS4zLjgvZGlzdC9jc3MvYm9vdHN0cmFwLm1pbi5jc3MiIHJlbD0ic3R5bGVzaGVldCIgaW50ZWdyaXR5PSJzaGEzODQtc1JJbDRreElMRnZZNDdKMTZjcjlad0IwN3ZQNEo4K0xIN3FLUW51cWt1SUF2TldMemVOOHRFNVlCdWpacUpMQiIgY3Jvc3NvcmlnaW49ImFub255bW91cyI+",
+							"AQAAAAAAAAABAAAAFAEAAAAAAABCAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							91,
+							1,
+							"paste",
+							null,
+							"AQAAACoIAAAAAAAAjwgAAAAAAADQAAAAPHNjcmlwdCBzcmM9Imh0dHBzOi8vY2RuLmpzZGVsaXZyLm5ldC9ucG0vYm9vdHN0cmFwQDUuMy44L2Rpc3QvanMvYm9vdHN0cmFwLmJ1bmRsZS5taW4uanMiIGludGVncml0eT0ic2hhMzg0LUM2UnpzeW5NOWtXRHJNTmVUODdiaDk1T0dOeVpQaGNUTlhqMU5XN1J1QkNzeU4vbzBqbHBjVjhReXE0NmNEZkwiIGNyb3Nzb3JpZ2luPSJhbm9ueW1vdXMiPjwvc2NyaXB0Pg",
+							"AQAAAAAAAAABAAAA+ggAAAAAAAAqCAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							105,
+							1,
+							"right_delete",
+							null,
+							"AQAAAJAIAAAAAAAAkAgAAAAAAADrAQAACjwhLS0gU2NyaXB0IGFkaWNpb25hbCBwYXJhIGFzZWd1cmFyIHF1ZSBlbCBhY29yZGXDs24gZnVuY2lvbmUgLS0+CjxzY3JpcHQ+CmRvY3VtZW50LmFkZEV2ZW50TGlzdGVuZXIoJ0RPTUNvbnRlbnRMb2FkZWQnLCBmdW5jdGlvbigpIHsKICAgIC8vIEZvcnphciBsYSBpbmljaWFsaXphY2nDs24gZGUgQm9vdHN0cmFwCiAgICBpZiAodHlwZW9mIGJvb3RzdHJhcCAhPT0gJ3VuZGVmaW5lZCcpIHsKICAgICAgICB2YXIgYWNjb3JkaW9ucyA9IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3JBbGwoJy5hY2NvcmRpb24nKTsKICAgICAgICBhY2NvcmRpb25zLmZvckVhY2goZnVuY3Rpb24oYWNjb3JkaW9uKSB7CiAgICAgICAgICAgIG5ldyBib290c3RyYXAuQ29sbGFwc2UoYWNjb3JkaW9uLnF1ZXJ5U2VsZWN0b3IoJy5jb2xsYXBzZS5zaG93JyksIHsKICAgICAgICAgICAgICAgIHBhcmVudDogYWNjb3JkaW9uCiAgICAgICAgICAgIH0pOwogICAgICAgIH0pOwogICAgfQp9KTs",
+							"AQAAAAAAAAABAAAAeQoAAAAAAACQCAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							150,
+							1,
+							"insert",
+							{
+								"characters": "<h2"
+							},
+							"AwAAALgAAAAAAAAAuQAAAAAAAAAAAAAAuQAAAAAAAAC6AAAAAAAAAAAAAAC6AAAAAAAAALsAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAuAAAAAAAAAC4AAAAAAAAAAAAAAAAgFFA"
+						],
+						[
+							151,
+							1,
+							"insert_completion",
+							{
+								"completion": "h2>$0</h2>",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "h2"
+							},
+							"AgAAALkAAAAAAAAAuQAAAAAAAAACAAAAaDK5AAAAAAAAAMEAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAuwAAAAAAAAC7AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							152,
+							1,
+							"insert",
+							{
+								"characters": " Ar"
+							},
+							"AwAAALwAAAAAAAAAvQAAAAAAAAAAAAAAvQAAAAAAAAC+AAAAAAAAAAAAAAC+AAAAAAAAAL8AAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAvAAAAAAAAAC8AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							153,
+							1,
+							"insert",
+							{
+								"characters": "quitectur"
+							},
+							"CQAAAL8AAAAAAAAAwAAAAAAAAAAAAAAAwAAAAAAAAADBAAAAAAAAAAAAAADBAAAAAAAAAMIAAAAAAAAAAAAAAMIAAAAAAAAAwwAAAAAAAAAAAAAAwwAAAAAAAADEAAAAAAAAAAAAAADEAAAAAAAAAMUAAAAAAAAAAAAAAMUAAAAAAAAAxgAAAAAAAAAAAAAAxgAAAAAAAADHAAAAAAAAAAAAAADHAAAAAAAAAMgAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAvwAAAAAAAAC/AAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							154,
+							1,
+							"insert",
+							{
+								"characters": "a"
+							},
+							"AQAAAMgAAAAAAAAAyQAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAyAAAAAAAAADIAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							155,
+							1,
+							"insert",
+							{
+								"characters": " We"
+							},
+							"AwAAAMkAAAAAAAAAygAAAAAAAAAAAAAAygAAAAAAAADLAAAAAAAAAAAAAADLAAAAAAAAAMwAAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAyQAAAAAAAADJAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							156,
+							1,
+							"insert",
+							{
+								"characters": "b"
+							},
+							"AQAAAMwAAAAAAAAAzQAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAzAAAAAAAAADMAAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							163,
+							1,
+							"insert",
+							{
+								"characters": "\nim"
+							},
+							"AwAAACEDAAAAAAAAKgMAAAAAAAAAAAAAKgMAAAAAAAArAwAAAAAAAAAAAAArAwAAAAAAACwDAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAIQMAAAAAAAAhAwAAAAAAAP///////+9/"
+						],
+						[
+							164,
+							2,
+							"left_delete",
+							null,
+							"AgAAACsDAAAAAAAAKwMAAAAAAAABAAAAbSoDAAAAAAAAKgMAAAAAAAABAAAAaQ",
+							"AQAAAAAAAAABAAAALAMAAAAAAAAsAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							165,
+							1,
+							"insert",
+							{
+								"characters": "<im"
+							},
+							"AwAAACoDAAAAAAAAKwMAAAAAAAAAAAAAKwMAAAAAAAAsAwAAAAAAAAAAAAAsAwAAAAAAAC0DAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAKgMAAAAAAAAqAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							166,
+							1,
+							"insert_completion",
+							{
+								"completion": "img src=\"$1\">",
+								"format": "snippet",
+								"keep_prefix": false,
+								"must_insert": false,
+								"trigger": "img"
+							},
+							"AgAAACsDAAAAAAAAKwMAAAAAAAACAAAAaW0rAwAAAAAAADYDAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAALQMAAAAAAAAtAwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							169,
+							1,
+							"insert",
+							{
+								"characters": "imagene"
+							},
+							"BwAAADQDAAAAAAAANQMAAAAAAAAAAAAANQMAAAAAAAA2AwAAAAAAAAAAAAA2AwAAAAAAADcDAAAAAAAAAAAAADcDAAAAAAAAOAMAAAAAAAAAAAAAOAMAAAAAAAA5AwAAAAAAAAAAAAA5AwAAAAAAADoDAAAAAAAAAAAAADoDAAAAAAAAOwMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAANAMAAAAAAAA0AwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							170,
+							1,
+							"insert",
+							{
+								"characters": "s"
+							},
+							"AQAAADsDAAAAAAAAPAMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAOwMAAAAAAAA7AwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							173,
+							1,
+							"insert",
+							{
+								"characters": "/"
+							},
+							"AQAAADwDAAAAAAAAPQMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAPAMAAAAAAAA8AwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							174,
+							1,
+							"paste",
+							null,
+							"AQAAAD0DAAAAAAAARQMAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAPQMAAAAAAAA9AwAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							183,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAJ4FAAAAAAAApwUAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAngUAAAAAAACeBQAAAAAAAP///////+9/"
+						],
+						[
+							184,
+							1,
+							"paste",
+							null,
+							"AQAAAKcFAAAAAAAAxAUAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAApwUAAAAAAACnBQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							187,
+							1,
+							"insert",
+							{
+								"characters": "icros"
+							},
+							"BQAAALsFAAAAAAAAvAUAAAAAAAADAAAAb25vvAUAAAAAAAC9BQAAAAAAAAAAAAC9BQAAAAAAAL4FAAAAAAAAAAAAAL4FAAAAAAAAvwUAAAAAAAAAAAAAvwUAAAAAAADABQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAuwUAAAAAAAC+BQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							189,
+							1,
+							"right_delete",
+							null,
+							"AQAAAMIFAAAAAAAAwgUAAAAAAAABAAAAcA",
+							"AQAAAAAAAAABAAAAwgUAAAAAAADCBQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							191,
+							1,
+							"right_delete",
+							null,
+							"AQAAAMEFAAAAAAAAwQUAAAAAAAABAAAAag",
+							"AQAAAAAAAAABAAAAwQUAAAAAAADBBQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							192,
+							1,
+							"insert",
+							{
+								"characters": "pn"
+							},
+							"AgAAAMEFAAAAAAAAwgUAAAAAAAAAAAAAwgUAAAAAAADDBQAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAwQUAAAAAAADBBQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							212,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAAEwIAAAAAAAATwgAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAATAgAAAAAAABMCAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							217,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AgAAAE8IAAAAAAAAUggAAAAAAAAAAAAATQgAAAAAAABNCAAAAAAAAAIAAAAgIA",
+							"AQAAAAAAAAABAAAATwgAAAAAAABPCAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							218,
+							1,
+							"paste",
+							null,
+							"AQAAAFAIAAAAAAAAsgoAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAUAgAAAAAAABQCAAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							230,
+							1,
+							"paste",
+							null,
+							"AQAAAAEKAAAAAAAAHAoAAAAAAAAXAAAAQXJxdWl0ZWN0dXJhIHNlcnZlcmxlc3M",
+							"AQAAAAAAAAABAAAAAQoAAAAAAAAYCgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							232,
+							1,
+							"right_delete",
+							null,
+							"AQAAABsKAAAAAAAAGwoAAAAAAAABAAAAOg",
+							"AQAAAAAAAAABAAAAGwoAAAAAAAAbCgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							237,
+							1,
+							"right_delete",
+							null,
+							"AQAAAEcKAAAAAAAARwoAAAAAAABKAAAAZ2VzdGlvbmFkYXMgcG9yIGVsIHByb3ZlZWRvciBjbG91ZC4gU29sbyBwYWdhcyBwb3IgZWwgdGllbXBvIGRlIGVqZWN1Y2nDs24",
+							"AQAAAAAAAAABAAAARwoAAAAAAACQCgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							241,
+							1,
+							"paste",
+							null,
+							"AQAAACUKAAAAAAAA+AoAAAAAAAAjAAAARWwgY8OzZGlnbyBzZSBlamVjdXRhIGVuIGZ1bmNpb25lcyA",
+							"AQAAAAAAAAABAAAARwoAAAAAAAAlCgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							248,
+							1,
+							"cut",
+							null,
+							"AQAAACUKAAAAAAAAJQoAAAAAAAAaAAAAQXJxdWl0ZWN0dXJhIGRlIFRyZXMgQ2FwYXM",
+							"AQAAAAAAAAABAAAAPwoAAAAAAAAlCgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							249,
+							1,
+							"right_delete",
+							null,
+							"AQAAACUKAAAAAAAAJQoAAAAAAAABAAAAOg",
+							"AQAAAAAAAAABAAAAJQoAAAAAAAAlCgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							254,
+							1,
+							"paste",
+							null,
+							"AQAAAEUJAAAAAAAAXwkAAAAAAAAKAAAAU2VydmVybGVzcw",
+							"AQAAAAAAAAABAAAARQkAAAAAAABPCQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							269,
+							1,
+							"insert",
+							{
+								"characters": "win4"
+							},
+							"BAAAAPkIAAAAAAAA+ggAAAAAAAANAAAAY29sbGFwc2VUaHJlZfoIAAAAAAAA+wgAAAAAAAAAAAAA+wgAAAAAAAD8CAAAAAAAAAAAAAD8CAAAAAAAAP0IAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA+QgAAAAAAAAGCQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							274,
+							1,
+							"insert",
+							{
+								"characters": "win4"
+							},
+							"BAAAACQJAAAAAAAAJQkAAAAAAAANAAAAY29sbGFwc2VUaHJlZSUJAAAAAAAAJgkAAAAAAAAAAAAAJgkAAAAAAAAnCQAAAAAAAAAAAAAnCQAAAAAAACgJAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAJAkAAAAAAAAxCQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							279,
+							1,
+							"insert",
+							{
+								"characters": "win4"
+							},
+							"BAAAAHUJAAAAAAAAdgkAAAAAAAANAAAAY29sbGFwc2VUaHJlZXYJAAAAAAAAdwkAAAAAAAAAAAAAdwkAAAAAAAB4CQAAAAAAAAAAAAB4CQAAAAAAAHkJAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAAdQkAAAAAAACCCQAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							285,
+							1,
+							"insert",
+							{
+								"characters": "\n"
+							},
+							"AQAAANMKAAAAAAAA1AoAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA0woAAAAAAADTCgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							286,
+							1,
+							"paste",
+							null,
+							"AQAAANQKAAAAAAAA8woAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA1AoAAAAAAADUCgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							289,
+							1,
+							"insert",
+							{
+								"characters": "aws"
+							},
+							"AwAAAOcKAAAAAAAA6AoAAAAAAAAGAAAAbWljcm9z6AoAAAAAAADpCgAAAAAAAAAAAADpCgAAAAAAAOoKAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA7QoAAAAAAADnCgAAAAAAAAAAAAAAAPC/"
+						],
+						[
+							293,
+							1,
+							"insert",
+							{
+								"characters": "jp"
+							},
+							"AgAAAOsKAAAAAAAA7AoAAAAAAAACAAAAcG7sCgAAAAAAAO0KAAAAAAAAAAAAAA",
+							"AQAAAAAAAAABAAAA6woAAAAAAADtCgAAAAAAAAAAAAAAAPC/"
+						]
+					]
+				}
+			],
+			"build_system": "",
+			"build_system_choices":
+			[
+			],
+			"build_varint": "",
+			"command_palette":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"console":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"distraction_free":
+			{
+				"menu_visible": true,
+				"show_minimap": false,
+				"show_open_files": false,
+				"show_tabs": false,
+				"side_bar_visible": false,
+				"status_bar_visible": false
+			},
+			"file_history":
+			[
+			],
+			"find":
+			{
+				"height": 46.0
+			},
+			"find_in_files":
+			{
+				"height": 0.0,
+				"where_history":
+				[
+				]
+			},
+			"find_state":
+			{
+				"case_sensitive": false,
+				"find_history":
+				[
+					"Tabla"
+				],
+				"highlight": true,
+				"in_selection": false,
+				"preserve_case": false,
+				"regex": false,
+				"replace_history":
+				[
+				],
+				"reverse": false,
+				"scrollbar_highlights": true,
+				"show_context": true,
+				"use_buffer2": true,
+				"use_gitignore": true,
+				"whole_word": false,
+				"wrap": true
+			},
+			"groups":
+			[
+				{
+					"sheets":
+					[
+						{
+							"buffer": 0,
+							"file": "/C/Users/SDB/Documents/HTML/PAGINA3.HTML",
+							"semi_transient": false,
+							"settings":
+							{
+								"buffer_size": 1070,
+								"regions":
+								{
+								},
+								"selection":
+								[
+									[
+										352,
+										352
+									]
+								],
+								"settings":
+								{
+									"syntax": "Packages/HTML/HTML.sublime-syntax",
+									"tab_size": 2,
+									"translate_tabs_to_spaces": true
+								},
+								"translation.x": 0.0,
+								"translation.y": 1110.0,
+								"zoom_level": 1.0
+							},
+							"stack_index": 3,
+							"stack_multiselect": false,
+							"type": "text"
+						},
+						{
+							"buffer": 1,
+							"file": "/C/Users/SDB/Documents/HTML/PAGINA9.HTML",
+							"semi_transient": false,
+							"settings":
+							{
+								"buffer_size": 1361,
+								"regions":
+								{
+								},
+								"selection":
+								[
+									[
+										1140,
+										1342
+									]
+								],
+								"settings":
+								{
+									"syntax": "Packages/HTML/HTML.sublime-syntax"
+								},
+								"translation.x": 0.0,
+								"translation.y": 1887.0,
+								"zoom_level": 1.0
+							},
+							"stack_index": 2,
+							"stack_multiselect": false,
+							"type": "text"
+						},
+						{
+							"buffer": 2,
+							"file": "/C/Users/SDB/Documents/HTML/PAGINA10.HTML",
+							"semi_transient": false,
+							"settings":
+							{
+								"buffer_size": 794,
+								"regions":
+								{
+								},
+								"selection":
+								[
+									[
+										75,
+										75
+									]
+								],
+								"settings":
+								{
+									"syntax": "Packages/HTML/HTML.sublime-syntax"
+								},
+								"translation.x": 0.0,
+								"translation.y": 0.0,
+								"zoom_level": 1.0
+							},
+							"stack_index": 1,
+							"stack_multiselect": false,
+							"type": "text"
+						},
+						{
+							"buffer": 3,
+							"file": "/C/Users/SDB/Documents/HTML/PAGINA11.HTML",
+							"selected": true,
+							"semi_transient": false,
+							"settings":
+							{
+								"buffer_size": 3035,
+								"regions":
+								{
+								},
+								"selection":
+								[
+									[
+										2844,
+										2844
+									]
+								],
+								"settings":
+								{
+									"syntax": "Packages/HTML/HTML.sublime-syntax",
+									"tab_size": 2,
+									"translate_tabs_to_spaces": true
+								},
+								"translation.x": 0.0,
+								"translation.y": 2442.0,
+								"zoom_level": 1.0
+							},
+							"stack_index": 0,
+							"stack_multiselect": false,
+							"type": "text"
+						}
+					]
+				}
+			],
+			"incremental_find":
+			{
+				"height": 46.0
+			},
+			"input":
+			{
+				"height": 0.0
+			},
+			"layout":
+			{
+				"cells":
+				[
+					[
+						0,
+						0,
+						1,
+						1
+					]
+				],
+				"cols":
+				[
+					0.0,
+					1.0
+				],
+				"rows":
+				[
+					0.0,
+					1.0
+				]
+			},
+			"menu_visible": true,
+			"output.find_results":
+			{
+				"height": 0.0,
+				"history":
+				[
+				]
+			},
+			"pinned_build_system": "",
+			"position": "0,2,3,-32000,-32000,-1,-1,591,52,52,708,513128fd4998a444b56c7a2695a3f9db",
+			"project": "",
+			"replace":
+			{
+				"height": 88.0
+			},
+			"save_all_on_build": true,
+			"select_file":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"select_project":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"select_symbol":
+			{
+				"height": 0.0,
+				"last_filter": "",
+				"selected_items":
+				[
+				],
+				"width": 0.0
+			},
+			"selected_group": 0,
+			"settings":
+			{
+			},
+			"show_minimap": true,
+			"show_open_files": false,
+			"show_tabs": true,
+			"side_bar_visible": true,
+			"side_bar_width": 150.0,
+			"status_bar_visible": true,
+			"template_settings":
+			{
+			},
+			"window_id": 1,
+			"workspace_name": ""
+		}
+	],
+	"workspaces":
+	{
+		"recent_workspaces":
+		[
+		]
+	}
+}

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transformacion</title>
+    <link rel="stylesheet" href="css/estilotutorial.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Tutorial CSS Transformaciones</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="bordes.html">Bordes</a></li>
+            <li><a href="sombras.html">Sombras</a></li>
+            <li><a href="cajas.html">Cajas</a></li>
+            <li><a href="Posicion.html">Posicion</a></li>
+            <li><a href="Transformacion.html">Transformacion</a></li>
+            <li><a href="Formularios.html">Formularios</a></li>
+            <li><a href="iframe.html">iframe</a></li>
+            <li><a href="Transiciones.html">Transiciones</a></li>
+            <li><a href="Columnas.html">Columnas</a></li>
+            <li><a href="Video.html">Video</a></li>
+            <li><a href="Audio.html">Audio</a></li>
+            <li><a href="transparencias.html">Transparencias</a></li>
+            <li><a href="Animacion.html">Animacion</a></li>
+            <li><a href="SVG.html">SVG</a></li>
+            <li><a href="Responsive.html">Responsive</a></li>
+            <li><a href="Contenidoeditable.html">Contenido editable</a></li>
+            <li><a href="Storage.html">Storage</a></li>
+        </ul>
+    </nav>
+
+    <section>
+
+        <h2>Transformaciones en CSS</h2>
+
+        <article>
+
+            <p>
+                Las transformaciones en CSS permiten modificar la forma, posición o tamaño de los elementos.
+            </p>
+
+            <p>
+                Se aplican con la propiedad <b>transform</b>.
+            </p>
+
+            <p>
+                Tipos principales:
+                <br><b>translate</b> → mover
+                <br><b>rotate</b> → rotar
+                <br><b>scale</b> → escalar
+                <br><b>skew</b> → inclinar
+            </p>
+
+        </article>
+
+
+        <h2>Translate (mover)</h2>
+
+        <article>
+
+            <p>
+                Permite mover un elemento en el eje X y Y.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div{
+                    transform:translate(50px,20px);
+                }
+            </pre>
+
+            <div style="transform:translate(50px,20px); background:lightblue; padding:10px;">
+                Elemento movido
+            </div>
+
+        </article>
+
+
+        <h2>Rotate (rotar)</h2>
+
+        <article>
+
+            <p>
+                Permite girar un elemento en grados (deg).
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div{
+                    transform:rotate(-5deg);
+                }
+            </pre>
+
+            <div style="transform:rotate(-5deg); background:lightgreen; padding:10px;">
+                Elemento rotado
+            </div>
+
+        </article>
+
+
+        <h2>Scale (escalar)</h2>
+
+        <article>
+
+            <p>
+                Permite aumentar o reducir el tamaño del elemento.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div{
+                    transform:scale(1.5);
+                }
+            </pre>
+
+            <div style="transform:scale(1.5); background:lightcoral; padding:10px;">
+                Elemento escalado
+            </div>
+
+        </article>
+
+
+        <h2>Skew (inclinar)</h2>
+
+        <article>
+
+            <p>
+                Permite inclinar un elemento en los ejes X o Y.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div{
+                    transform:skew(20deg);
+                }
+            </pre>
+
+            <div style="transform:skew(20deg); background:orange; padding:10px;">
+                Elemento inclinado
+            </div>
+
+        </article>
+
+
+        <h2>Múltiples transformaciones</h2>
+
+        <article>
+
+            <p>
+                Se pueden aplicar varias transformaciones al mismo tiempo.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div{
+                    transform:rotate(2deg) scale(1.2);
+                }
+            </pre>
+
+            <div style="transform:rotate(2deg) scale(1.2); background:purple; color:white; padding:10px;">
+                Varias transformaciones
+            </div>
+
+        </article>
+
+
+        <h2>Transformaciones con hover</h2>
+
+        <article>
+
+            <p>
+                Las transformaciones se usan mucho con <b>:hover</b> para crear efectos interactivos.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div:hover{
+                    transform:scale(1.2);
+                }
+            </pre>
+
+            <div style="background:#3498db; color:white; padding:10px; width:150px; text-align:center;"
+            onmouseover="this.style.transform='scale(1.2)'" 
+            onmouseout="this.style.transform='scale(1)'">
+                Pasa el mouse
+            </div>
+
+        </article>
+
+
+        <h2>Transform-origin</h2>
+
+        <article>
+
+            <p>
+                Permite cambiar el punto desde donde se realiza la transformación.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div{
+                    transform-origin:left;
+                    transform:rotate(10deg);
+                }
+            </pre>
+
+            <div style="transform-origin:left; transform:rotate(10deg); background:black; color:white; padding:10px;">
+                Rotación desde la izquierda
+            </div>
+
+        </article>
+
+    </section>
+
+    <footer>
+        <p>Tutorial básico de CSS - Transformaciones</p>
+    </footer>
+
+</body>
+
+</html>

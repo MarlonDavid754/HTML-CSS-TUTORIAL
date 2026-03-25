@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVG</title>
+    <link rel="stylesheet" href="css/estilotutorial.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Tutorial HTML5 - SVG</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="bordes.html">Bordes</a></li>
+            <li><a href="sombras.html">Sombras</a></li>
+            <li><a href="cajas.html">Cajas</a></li>
+            <li><a href="Posicion.html">Posicion</a></li>
+            <li><a href="Transformacion.html">Transformacion</a></li>
+            <li><a href="Formularios.html">Formularios</a></li>
+            <li><a href="iframe.html">iframe</a></li>
+            <li><a href="Transiciones.html">Transiciones</a></li>
+            <li><a href="Columnas.html">Columnas</a></li>
+            <li><a href="Video.html">Video</a></li>
+            <li><a href="Audio.html">Audio</a></li>
+            <li><a href="transparencias.html">Transparencias</a></li>
+            <li><a href="Animacion.html">Animacion</a></li>
+            <li><a href="SVG.html">SVG</a></li>
+            <li><a href="Responsive.html">Responsive</a></li>
+            <li><a href="Contenidoeditable.html">Contenido editable</a></li>
+            <li><a href="Storage.html">Storage</a></li>
+        </ul>
+    </nav>
+
+    <section>
+
+        <h2>¿Qué es SVG?</h2>
+
+        <article>
+
+            <p>
+                SVG (Scalable Vector Graphics) es un formato de gráficos vectoriales basado en XML.
+            </p>
+
+            <p>
+                A diferencia de las imágenes normales (JPG o PNG), los SVG no pierden calidad al hacer zoom,
+                ya que están hechos con fórmulas matemáticas.
+            </p>
+
+        </article>
+
+
+        <h2>Ventajas de SVG</h2>
+
+        <article>
+
+            <p>
+                ✔ No pierde calidad <br>
+                ✔ Peso ligero <br>
+                ✔ Se puede animar con CSS <br>
+                ✔ Se puede modificar con JavaScript <br>
+                ✔ Ideal para iconos y gráficos
+            </p>
+
+        </article>
+
+
+        <h2>Etiqueta SVG</h2>
+
+        <article>
+
+            <p>
+                Para usar SVG en HTML utilizamos la etiqueta <b>&lt;svg&gt;</b>.
+            </p>
+
+            <h3>Ejemplo básico</h3>
+
+            <pre>
+                &lt;svg width="200" height="200"&gt;
+                &lt;/svg&gt;
+            </pre>
+
+        </article>
+
+
+        <h2>Figuras básicas</h2>
+
+        <article>
+
+            <h3>Rectángulo</h3>
+
+            <pre>
+                &lt;rect width="100" height="50" fill="blue"&gt;&lt;/rect&gt;
+            </pre>
+
+            <svg width="200" height="100">
+                <rect width="100" height="50" fill="blue"></rect>
+            </svg>
+
+            <h3>Círculo</h3>
+
+            <pre>
+                &lt;circle cx="50" cy="50" r="40" fill="red"&gt;&lt;/circle&gt;
+            </pre>
+
+            <svg width="120" height="120">
+                <circle cx="60" cy="60" r="40" fill="red"></circle>
+            </svg>
+
+            <h3>Línea</h3>
+
+            <pre>
+                &lt;line x1="0" y1="0" x2="200" y2="100" stroke="black"&gt;&lt;/line&gt;
+            </pre>
+
+            <svg width="200" height="100">
+                <line x1="0" y1="0" x2="200" y2="100" stroke="black"></line>
+            </svg>
+
+        </article>
+
+
+        <h2>Colores y bordes</h2>
+
+        <article>
+
+            <p>
+                Podemos aplicar estilos con:
+                <br><b>fill</b> → color de relleno
+                <br><b>stroke</b> → color del borde
+                <br><b>stroke-width</b> → grosor del borde
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <svg width="200" height="100">
+                <rect x="20" y="20" width="100" height="60"
+                fill="yellow" stroke="black" stroke-width="3"></rect>
+            </svg>
+
+        </article>
+
+
+        <h2>Texto en SVG</h2>
+
+        <article>
+
+            <p>
+                También podemos escribir texto dentro de SVG.
+            </p>
+
+            <pre>
+                &lt;text x="10" y="50"&gt;Hola SVG&lt;/text&gt;
+            </pre>
+
+            <svg width="200" height="100">
+                <text x="10" y="50" fill="black">Hola SVG</text>
+            </svg>
+
+        </article>
+
+
+        <h2>Animaciones en SVG</h2>
+
+        <article>
+
+            <p>
+                SVG también se puede animar usando CSS.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <svg width="200" height="100">
+                <circle cx="50" cy="50" r="20" fill="green" class="animado"></circle>
+            </svg>
+
+            <style>
+                .animado{
+                    animation:moverSVG 2s infinite alternate;
+                }
+
+                @keyframes moverSVG{
+                    from{ transform:translateX(0px); }
+                    to{ transform:translateX(100px); }
+                }
+            </style>
+
+        </article>
+
+
+    </section>
+
+    <footer>
+        <p>Tutorial básico de SVG</p>
+    </footer>
+
+</body>
+
+</html>

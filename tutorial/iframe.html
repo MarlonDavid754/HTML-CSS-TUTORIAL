@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iframe</title>
+    <link rel="stylesheet" href="css/estilotutorial.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Tutorial HTML5 - Iframe</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="bordes.html">Bordes</a></li>
+            <li><a href="sombras.html">Sombras</a></li>
+            <li><a href="cajas.html">Cajas</a></li>
+            <li><a href="Posicion.html">Posicion</a></li>
+            <li><a href="Transformacion.html">Transformacion</a></li>
+            <li><a href="Formularios.html">Formularios</a></li>
+            <li><a href="iframe.html">iframe</a></li>
+            <li><a href="Transiciones.html">Transiciones</a></li>
+            <li><a href="Columnas.html">Columnas</a></li>
+            <li><a href="Video.html">Video</a></li>
+            <li><a href="Audio.html">Audio</a></li>
+            <li><a href="transparencias.html">Transparencias</a></li>
+            <li><a href="Animacion.html">Animacion</a></li>
+            <li><a href="SVG.html">SVG</a></li>
+            <li><a href="Responsive.html">Responsive</a></li>
+            <li><a href="Contenidoeditable.html">Contenido editable</a></li>
+            <li><a href="Storage.html">Storage</a></li>
+        </ul>
+    </nav>
+
+    <section>
+
+        <h2>¿Qué es un iframe?</h2>
+
+        <article>
+
+            <p>
+                Un <b>iframe</b> permite mostrar otra página web dentro de tu propia página.
+                Es como una ventana incrustada que carga contenido externo.
+            </p>
+
+            <p>
+                Se utiliza para insertar videos, mapas, páginas externas o contenido interactivo.
+            </p>
+
+        </article>
+
+
+        <h2>Sintaxis básica</h2>
+
+        <article>
+
+            <pre>
+                &lt;iframe src="pagina.html"&gt;&lt;/iframe&gt;
+            </pre>
+
+            <p>
+                El atributo <b>src</b> indica la página que se va a cargar dentro del iframe.
+            </p>
+
+        </article>
+
+
+        <h2>Atributos importantes</h2>
+
+        <article>
+
+            <ul>
+                <li><b>width</b> → ancho del iframe</li>
+                <li><b>height</b> → alto del iframe</li>
+                <li><b>src</b> → dirección del contenido</li>
+                <li><b>title</b> → descripción del iframe</li>
+            </ul>
+
+        </article>
+
+
+        <h2>Ejemplo básico</h2>
+
+        <article>
+
+            <pre>
+                &lt;iframe src="https://example.com" width="500" height="300"&gt;&lt;/iframe&gt;
+            </pre>
+
+            <!-- EJEMPLO REAL -->
+            <iframe src="https://www.wikipedia.org" width="100%" height="300"></iframe>     
+
+        </article>
+
+
+        <h2>Insertar un video de YouTube</h2>
+
+        <article>
+
+            <p>
+                También puedes insertar videos usando iframe.
+            </p>
+
+            <pre>
+                &lt;iframe width="560" height="315"
+                src="https://www.youtube.com/embed/VIDEO_ID"&gt;
+                &lt;/iframe&gt;
+            </pre>
+
+            <!-- EJEMPLO REAL -->
+            <iframe width="100%" height="315"
+            src="https://www.youtube.com/embed/tgbNymZ7vqY">
+            </iframe>
+
+        </article>
+
+
+        <h2>Iframe responsive</h2>
+
+        <article>
+
+            <p>
+                Para que el iframe se adapte a cualquier pantalla:
+            </p>
+
+            <pre>
+                iframe{
+                    width:100%;
+                }
+            </pre>
+
+            <!-- EJEMPLO REAL -->
+            <iframe src="https://www.openstreetmap.org/export/embed.html" height="250"></iframe>            
+            <style>
+                iframe{
+                    width:100%;
+                    border-radius:10px;
+                    border:none;
+                }
+            </style>
+
+        </article>
+
+    </section>
+
+    <footer>
+        <p>Tutorial básico de HTML5 - iframe</p>
+    </footer>
+
+</body>
+
+</html>

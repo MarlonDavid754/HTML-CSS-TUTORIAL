@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posicion</title>
+    <link rel="stylesheet" href="css/estilotutorial.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Tutorial CSS Posición</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="bordes.html">Bordes</a></li>
+            <li><a href="sombras.html">Sombras</a></li>
+            <li><a href="cajas.html">Cajas</a></li>
+            <li><a href="Posicion.html">Posicion</a></li>
+            <li><a href="Transformacion.html">Transformacion</a></li>
+            <li><a href="Formularios.html">Formularios</a></li>
+            <li><a href="iframe.html">iframe</a></li>
+            <li><a href="Transiciones.html">Transiciones</a></li>
+            <li><a href="Columnas.html">Columnas</a></li>
+            <li><a href="Video.html">Video</a></li>
+            <li><a href="Audio.html">Audio</a></li>
+            <li><a href="transparencias.html">Transparencias</a></li>
+            <li><a href="Animacion.html">Animacion</a></li>
+            <li><a href="SVG.html">SVG</a></li>
+            <li><a href="Responsive.html">Responsive</a></li>
+            <li><a href="Contenidoeditable.html">Contenido editable</a></li>
+            <li><a href="Storage.html">Storage</a></li>
+        </ul>
+    </nav>
+
+    <section>
+
+        <h2>Propiedad position</h2>
+
+        <article>
+
+            <p>
+                La propiedad <b>position</b> permite controlar la ubicación de los elementos en una página web.
+            </p>
+
+            <p>
+                Existen varios tipos:
+                <br><b>static</b>
+                <br><b>relative</b>
+                <br><b>absolute</b>
+                <br><b>fixed</b>
+                <br><b>sticky</b>
+            </p>
+
+        </article>
+
+
+        <h2>Position static</h2>
+
+        <article>
+
+            <p>
+                Es el valor por defecto. Los elementos se colocan de forma normal en la página.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div{
+                    position:static;
+                }
+            </pre>
+
+            <div style="position:static; background:lightgray; padding:10px;">
+                Posición normal (static)
+            </div>
+
+        </article>
+
+
+        <h2>Position relative</h2>
+
+        <article>
+
+            <p>
+                Permite mover un elemento respecto a su posición original usando:
+                <b>top, left, right, bottom</b>.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div{
+                    position:relative;
+                    left:30px;
+                    top:10px;
+                }
+            </pre>
+
+            <div style="position:relative; left:30px; top:10px; background:lightblue; padding:10px;">
+                Movido con relative
+            </div>
+
+        </article>
+
+
+        <h2>Position absolute</h2>
+
+        <article>
+
+            <p>
+                El elemento se posiciona respecto a su contenedor más cercano con position relative.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div{
+                    position:absolute;
+                    top:20px;
+                    left:20px;
+                }
+            </pre>
+
+            <div style="position:relative; height:120px; border:1px solid black;">
+                <div style="position:absolute; top:20px; left:20px; background:red; color:white; padding:5px;">
+                    Caja absoluta
+                </div>
+            </div>
+
+        </article>
+
+
+        <h2>Position fixed</h2>
+
+        <article>
+
+            <p>
+                El elemento se fija en una posición de la pantalla y no se mueve al hacer scroll.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div{
+                    position:fixed;
+                    bottom:10px;
+                    right:10px;
+                }
+            </pre>
+
+            <div style="position:fixed; bottom:10px; right:10px; background:black; color:white; padding:10px;">
+                Fijo
+            </div>
+
+        </article>
+
+
+        <h2>Position sticky</h2>
+
+        <article>
+
+            <p>
+                Se comporta como relative hasta que se hace scroll, luego se queda fijo.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div{
+                    position:sticky;
+                    top:0;
+                }
+            </pre>
+
+            <div style="position:sticky; top:0; background:orange; padding:10px;">
+                Sticky (se queda arriba)
+            </div>
+
+            <p>Haz scroll para ver el efecto.</p>
+
+        </article>
+
+
+        <h2>Z-index</h2>
+
+        <article>
+
+            <p>
+                La propiedad <b>z-index</b> controla qué elemento está encima de otro.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div{
+                    z-index:1;
+                }
+            </pre>
+
+            <div style="position:relative; height:120px;">
+                <div style="position:absolute; top:20px; left:20px; background:red; padding:10px; z-index:1;">
+                    Caja 1
+                </div>
+                <div style="position:absolute; top:40px; left:40px; background:blue; color:white; padding:10px; z-index:2;">
+                    Caja 2 (encima)
+                </div>
+            </div>
+
+        </article>
+
+    </section>
+
+    <footer>
+        <p>Tutorial básico de CSS - Posición</p>
+    </footer>
+
+</body>
+
+</html>

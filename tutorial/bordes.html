@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bordes y Sombras</title>
+    <link rel="stylesheet" href="css/estilotutorial.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Tutorial CSS Bordes y Redondeo</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="bordes.html">Bordes</a></li>
+            <li><a href="sombras.html">Sombras</a></li>
+            <li><a href="cajas.html">Cajas</a></li>
+            <li><a href="Posicion.html">Posicion</a></li>
+            <li><a href="Transformacion.html">Transformacion</a></li>
+            <li><a href="Formularios.html">Formularios</a></li>
+            <li><a href="iframe.html">iframe</a></li>
+            <li><a href="Transiciones.html">Transiciones</a></li>
+            <li><a href="Columnas.html">Columnas</a></li>
+            <li><a href="Video.html">Video</a></li>
+            <li><a href="Audio.html">Audio</a></li>
+            <li><a href="transparencias.html">Transparencias</a></li>
+            <li><a href="Animacion.html">Animacion</a></li>
+            <li><a href="SVG.html">SVG</a></li>
+            <li><a href="Responsive.html">Responsive</a></li>
+            <li><a href="Contenidoeditable.html">Contenido editable</a></li>
+            <li><a href="Storage.html">Storage</a></li>
+        </ul>
+    </nav>
+
+    <section>
+
+        <h2>Líneas separadoras horizontales</h2>
+
+        <article>
+
+            <p>
+                Existen dos formas para crear una línea separadora horizontal y una única forma para crear una línea
+                separadora vertical. Para crear una línea horizontal la forma fácil y rápida es utilizar la etiqueta
+                &lt;hr&gt;, que no se cierra y que crea una línea horizontal simple.
+            </p>
+
+            <p>
+                Esta etiqueta se utiliza para separar contenido dentro de una página web o dividir secciones
+                visualmente.
+            </p>
+
+            <p>
+                En lo referente a los tipos de bordes existen las siguientes posibilidades:
+                <br><b>none:</b> sin línea.
+                <br><b>solid:</b> línea continua.
+                <br><b>dotted:</b> línea punteada.
+                <br><b>dashed:</b> línea discontinua.
+                <br><b>double:</b> doble línea.
+                <br><b>groove:</b> borde con efecto hundido.
+                <br><b>ridge:</b> borde con efecto elevado.
+                <br><b>inset:</b> borde en bajorelieve.
+                <br><b>outset:</b> borde con relieve.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <p>Código utilizado:</p>
+
+                <pre>
+                    hr{
+                        border: 4px solid blue;
+                    }
+                </pre>
+
+                            <hr>
+
+                        </article>
+
+
+                        <h2>Líneas separadoras verticales</h2>
+
+                        <article>
+
+                            <div>
+                                Para crear líneas verticales tenemos que definir uno de los 4 bordes que tiene una caja (&lt;div&gt;),
+                                utilizando propiedades como border-left, border-right, border-top o border-bottom.
+                            </div>
+
+                            <p>
+                                Las líneas verticales se utilizan para separar bloques de contenido, menús laterales o columnas dentro
+                                de una página web.
+                            </p>
+
+                            <h3>Ejemplo</h3>
+
+                            <p>Código utilizado:</p>
+
+                <pre>
+                    div{
+                        border-left: 5px solid red;
+                        padding: 10px;
+                    }
+                </pre>
+
+                <div style="border-left:5px solid red; padding:10px;">
+                    Ejemplo de línea vertical creada con border-left.
+                </div>
+
+        </article>
+
+
+        <h2>Bordes simples</h2>
+
+        <article>
+
+            <p>
+                Los bordes simples se crean utilizando la propiedad <b>border</b>. Esta propiedad permite definir el
+                grosor, el estilo y el color del borde en una sola línea.
+            </p>
+
+            <p>
+                Ejemplo básico:
+            </p>
+
+            <pre>
+                div{
+                    border: 3px solid black;
+                }
+            </pre>
+
+            <div style="border:3px solid black; padding:10px;">
+                Ejemplo de borde simple con CSS
+            </div>
+
+            <p>
+                También es posible definir cada borde por separado utilizando:
+                <br>border-top
+                <br>border-right
+                <br>border-bottom
+                <br>border-left
+            </p>
+
+        </article>
+
+
+        <h2>Bordes redondeados</h2>
+
+        <article>
+
+            <p>
+                Con la propiedad <b>border-radius</b> podemos crear esquinas redondeadas en los elementos HTML. Esta
+                propiedad permite mejorar la apariencia visual de las cajas y crear diseños más modernos.
+            </p>
+
+            <p>
+                Ejemplos de uso:
+                <br><b>border-radius:10px;</b>
+                <br><b>border-radius:20px;</b>
+                <br><b>border-radius:50%;</b> (para crear círculos).
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div{
+                    border:2px solid blue;
+                    border-radius:15px;
+                }
+            </pre>
+
+            <div style="border:2px solid blue; border-radius:15px; padding:10px;">
+                Ejemplo de borde redondeado
+            </div>
+
+        </article>
+
+    </section>
+
+    <footer>
+        <p>Tutorial básico de CSS - Bordes</p>
+    </footer>
+
+</body>
+
+</html>

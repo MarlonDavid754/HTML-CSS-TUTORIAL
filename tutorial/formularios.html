@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+    <link rel="stylesheet" href="css/estilotutorial.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Tutorial HTML5 - Formularios</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="bordes.html">Bordes</a></li>
+            <li><a href="sombras.html">Sombras</a></li>
+            <li><a href="cajas.html">Cajas</a></li>
+            <li><a href="Posicion.html">Posicion</a></li>
+            <li><a href="Transformacion.html">Transformacion</a></li>
+            <li><a href="Formularios.html">Formularios</a></li>
+            <li><a href="iframe.html">iframe</a></li>
+            <li><a href="Transiciones.html">Transiciones</a></li>
+            <li><a href="Columnas.html">Columnas</a></li>
+            <li><a href="Video.html">Video</a></li>
+            <li><a href="Audio.html">Audio</a></li>
+            <li><a href="transparencias.html">Transparencias</a></li>
+            <li><a href="Animacion.html">Animacion</a></li>
+            <li><a href="SVG.html">SVG</a></li>
+            <li><a href="Responsive.html">Responsive</a></li>
+            <li><a href="Contenidoeditable.html">Contenido editable</a></li>
+            <li><a href="Storage.html">Storage</a></li>
+        </ul>
+    </nav>
+
+    <section>
+
+        <h2>¿Qué es un formulario?</h2>
+
+        <article>
+
+            <p>
+                Un formulario en HTML permite recopilar datos del usuario,
+                como nombres, correos, contraseñas, etc.
+            </p>
+
+            <p>
+                Se utiliza la etiqueta <b>&lt;form&gt;</b> para agrupar todos los campos.
+            </p>
+
+        </article>
+
+
+        <h2>Estructura básica</h2>
+
+        <article>
+
+            <pre>
+                &lt;form&gt;
+                    &lt;input type="text"&gt;
+                &lt;/form&gt;
+            </pre>
+
+        </article>
+
+
+        <h2>Tipos de input</h2>
+
+        <article>
+
+            <p>Algunos tipos importantes:</p>
+
+            <ul>
+                <li><b>text</b> → texto</li>
+                <li><b>password</b> → contraseña</li>
+                <li><b>email</b> → correo</li>
+                <li><b>number</b> → números</li>
+                <li><b>date</b> → fechas</li>
+                <li><b>checkbox</b> → selección múltiple</li>
+                <li><b>radio</b> → selección única</li>
+                <li><b>submit</b> → enviar</li>
+            </ul>
+
+        </article>
+
+
+        <h2>Ejemplo básico</h2>
+
+        <article>
+
+            <form>
+
+                <label>Nombre:</label><br>
+                <input type="text"><br><br>
+
+                <label>Correo:</label><br>
+                <input type="email"><br><br>
+
+                <label>Contraseña:</label><br>
+                <input type="password"><br><br>
+
+                <input type="submit" value="Enviar">
+
+            </form>
+
+        </article>
+
+
+        <h2>Checkbox y Radio</h2>
+
+        <article>
+
+            <p>Checkbox (varias opciones):</p>
+
+            <input type="checkbox"> HTML<br>
+            <input type="checkbox"> CSS<br>
+            <input type="checkbox"> JavaScript<br><br>
+
+            <p>Radio (una sola opción):</p>
+
+            <input type="radio" name="genero"> Masculino<br>
+            <input type="radio" name="genero"> Femenino<br>
+
+        </article>
+
+
+        <h2>Textarea</h2>
+
+        <article>
+
+            <p>Permite escribir texto largo:</p>
+
+            <textarea rows="4" cols="30"></textarea>
+
+        </article>
+
+
+        <h2>Select (listas desplegables)</h2>
+
+        <article>
+
+            <select>
+                <option>Colombia</option>
+                <option>Mexico</option>
+                <option>España</option>
+            </select>
+
+        </article>
+
+
+        <h2>Atributos importantes</h2>
+
+        <article>
+
+            <ul>
+                <li><b>placeholder</b> → texto guía</li>
+                <li><b>required</b> → obligatorio</li>
+                <li><b>readonly</b> → solo lectura</li>
+                <li><b>disabled</b> → desactivado</li>
+            </ul>
+
+            <h3>Ejemplo</h3>
+
+            <input type="text" placeholder="Escribe tu nombre" required>
+
+        </article>
+
+
+        <h2>Ejemplo completo</h2>
+
+        <article>
+
+            <form>
+
+                <label>Nombre:</label><br>
+                <input type="text" placeholder="Tu nombre" required><br><br>
+
+                <label>Email:</label><br>
+                <input type="email" placeholder="correo@email.com"><br><br>
+
+                <label>Edad:</label><br>
+                <input type="number"><br><br>
+
+                <label>Mensaje:</label><br>
+                <textarea rows="4"></textarea><br><br>
+
+                <label>País:</label><br>
+                <select>
+                    <option>Colombia</option>
+                    <option>Argentina</option>
+                    <option>Chile</option>
+                </select><br><br>
+
+                <input type="submit" value="Enviar">
+
+            </form>
+
+        </article>
+
+    </section>
+
+    <footer>
+        <p>Tutorial básico de Formularios</p>
+    </footer>
+
+</body>
+
+</html>

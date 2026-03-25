@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sombras</title>
+    <link rel="stylesheet" href="css/estilotutorial.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Tutorial CSS Sombras</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="bordes.html">Bordes</a></li>
+            <li><a href="sombras.html">Sombras</a></li>
+            <li><a href="cajas.html">Cajas</a></li>
+            <li><a href="Posicion.html">Posicion</a></li>
+            <li><a href="Transformacion.html">Transformacion</a></li>
+            <li><a href="Formularios.html">Formularios</a></li>
+            <li><a href="iframe.html">iframe</a></li>
+            <li><a href="Transiciones.html">Transiciones</a></li>
+            <li><a href="Columnas.html">Columnas</a></li>
+            <li><a href="Video.html">Video</a></li>
+            <li><a href="Audio.html">Audio</a></li>
+            <li><a href="transparencias.html">Transparencias</a></li>
+            <li><a href="Animacion.html">Animacion</a></li>
+            <li><a href="SVG.html">SVG</a></li>
+            <li><a href="Responsive.html">Responsive</a></li>
+            <li><a href="Contenidoeditable.html">Contenido editable</a></li>
+            <li><a href="Storage.html">Storage</a></li>
+        </ul>
+    </nav>
+
+    <section>
+
+        <h2>Sombras de &lt;div&gt; (cajas)</h2>
+
+        <article>
+
+            <p>
+                Con CSS3 podemos crear de una manera sencilla sombras para zonas del HTML como
+                &lt;div&gt;, &lt;article&gt;, &lt;footer&gt;, &lt;header&gt; o cualquier otro elemento.
+                Para aplicar sombras a cajas se utiliza la propiedad <b>box-shadow</b>.
+            </p>
+
+            <p>
+                La sintaxis básica de <b>box-shadow</b> es:
+                <br><br>
+                desplazamiento-horizontal desplazamiento-vertical desenfoque color
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                #sombra{
+                    box-shadow: 5px 5px 10px gray;
+                }
+            </pre>
+
+            <div id="sombra">
+                Este div tiene una sombra creada con la propiedad box-shadow.
+            </div>
+
+        </article>
+
+
+
+        <h2>Creación de "halos" o "resplandores"</h2>
+
+        <article>
+
+            <p>
+                También es posible crear efectos de resplandor o halo utilizando sombras con mayor
+                desenfoque. Este efecto se usa mucho para destacar botones, imágenes o cajas de
+                contenido importantes dentro de una página web.
+            </p>
+
+            <p>
+                Para lograr este efecto se aumenta el valor del desenfoque dentro de la propiedad
+                <b>box-shadow</b>.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div{
+                    box-shadow: 0px 0px 20px blue;
+                }
+            </pre>
+
+            <div style="box-shadow:0px 0px 20px blue; padding:10px;">
+                Ejemplo de efecto de resplandor utilizando box-shadow.
+            </div>
+
+        </article>
+
+
+
+        <h2>Sombras en textos</h2>
+
+        <article>
+
+            <p>
+                CSS también permite aplicar sombras a los textos utilizando la propiedad
+                <b>text-shadow</b>. Esta propiedad funciona de forma muy similar a box-shadow
+                pero se aplica directamente sobre el texto.
+            </p>
+
+            <p>
+                La sintaxis básica es:
+                <br><br>
+                desplazamiento-horizontal desplazamiento-vertical desenfoque color
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                h3{
+                    text-shadow: 2px 2px 5px gray;
+                }
+            </pre>
+
+            <h3 style="text-shadow:2px 2px 5px gray;">
+                Ejemplo de texto con sombra
+            </h3>
+
+        </article>
+
+
+
+        <h2>Múltiples sombras en el mismo elemento</h2>
+
+        <article>
+
+            <p>
+                CSS permite aplicar varias sombras a un mismo elemento separándolas con comas.
+                Esto permite crear efectos visuales más complejos y decorativos.
+            </p>
+
+            <p>
+                Cada sombra se define de manera independiente dentro de la propiedad
+                <b>box-shadow</b>.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div{
+                    box-shadow:
+                    3px 3px 5px gray,
+                    -3px -3px 5px lightgray;
+                }
+            </pre>
+
+            <div style="box-shadow:3px 3px 5px gray, -3px -3px 5px lightgray; padding:10px;">
+                Ejemplo de múltiples sombras en un mismo elemento.
+            </div>
+
+        </article>
+
+    </section>
+
+    <footer>
+        <p>Tutorial básico de CSS - Sombras</p>
+    </footer>
+
+</body>
+
+</html>

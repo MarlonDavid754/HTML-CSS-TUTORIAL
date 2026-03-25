@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transiciones</title>
+    <link rel="stylesheet" href="css/estilotutorial.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Tutorial CSS - Transiciones</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="bordes.html">Bordes</a></li>
+            <li><a href="sombras.html">Sombras</a></li>
+            <li><a href="cajas.html">Cajas</a></li>
+            <li><a href="Posicion.html">Posicion</a></li>
+            <li><a href="Transformacion.html">Transformacion</a></li>
+            <li><a href="Formularios.html">Formularios</a></li>
+            <li><a href="iframe.html">iframe</a></li>
+            <li><a href="Transiciones.html">Transiciones</a></li>
+            <li><a href="Columnas.html">Columnas</a></li>
+            <li><a href="Video.html">Video</a></li>
+            <li><a href="Audio.html">Audio</a></li>
+            <li><a href="transparencias.html">Transparencias</a></li>
+            <li><a href="Animacion.html">Animacion</a></li>
+            <li><a href="SVG.html">SVG</a></li>
+            <li><a href="Responsive.html">Responsive</a></li>
+            <li><a href="Contenidoeditable.html">Contenido editable</a></li>
+            <li><a href="Storage.html">Storage</a></li>
+        </ul>
+    </nav>
+
+    <section>
+
+        <h2>¿Qué son las transiciones?</h2>
+
+        <article>
+
+            <p>
+                Las transiciones permiten cambiar suavemente los valores de una propiedad CSS
+                en un determinado tiempo.
+            </p>
+
+            <p>
+                Se usan mucho para efectos visuales cuando el usuario pasa el mouse (hover).
+            </p>
+
+        </article>
+
+
+        <h2>Sintaxis básica</h2>
+
+        <article>
+
+            <pre>
+                div{
+                    transition: propiedad duracion;
+                }
+            </pre>
+
+            <p>
+                Ejemplo:
+            </p>
+
+            <pre>
+                div{
+                    transition: background 1s;
+                }
+            </pre>
+
+        </article>
+
+
+        <h2>Ejemplo básico</h2>
+
+        <article>
+
+            <p>Pasa el mouse sobre la caja 👇</p>
+
+            <div class="caja1">
+                Hover aquí
+            </div>
+
+            <style>
+                .caja1{
+                    background:#2f3e46;
+                    color:white;
+                    padding:20px;
+                    text-align:center;
+                    border-radius:10px;
+                    transition: background 1s;
+                }
+
+                .caja1:hover{
+                    background:#c9a227;
+                    color:#1f2933;
+                }
+            </style>
+
+        </article>
+
+
+        <h2>Transición con múltiples propiedades</h2>
+
+        <article>
+
+            <pre>
+                div{
+                    transition: all 0.5s;
+                }
+            </pre>
+
+            <div class="caja2">
+                Hover aquí
+            </div>
+
+            <style>
+                .caja2{
+                    background:#1f2933;
+                    color:white;
+                    padding:20px;
+                    text-align:center;
+                    border-radius:10px;
+                    transition: all 0.5s;
+                }
+
+                .caja2:hover{
+                    background:#c9a227;
+                    transform: scale(1.1);
+                }
+            </style>
+
+        </article>
+
+
+        <h2>Propiedad transform</h2>
+
+        <article>
+
+            <p>
+                Se puede combinar con transformaciones como rotar o escalar.
+            </p>
+
+            <pre>
+                div:hover{
+                    transform: rotate(10deg);
+                }
+            </pre>
+
+            <div class="caja3">
+                Hover aquí
+            </div>
+
+            <style>
+                .caja3{
+                    background:#2f3e46;
+                    color:white;
+                    padding:20px;
+                    text-align:center;
+                    border-radius:10px;
+                    transition: all 0.5s;
+                }
+
+                .caja3:hover{
+                    transform: rotate(10deg);
+                    background:#c9a227;
+                }
+            </style>
+
+        </article>
+
+
+        <h2>Tipos de transición (timing)</h2>
+
+        <article>
+
+            <pre>
+                transition: all 1s ease;
+                transition: all 1s linear;
+                transition: all 1s ease-in;
+                transition: all 1s ease-out;
+            </pre>
+
+            <div class="caja4">
+                Hover aquí
+            </div>
+
+            <style>
+                .caja4{
+                    background:#1f2933;
+                    color:white;
+                    padding:20px;
+                    text-align:center;
+                    border-radius:10px;
+                    transition: all 1s ease-in-out;
+                }
+
+                .caja4:hover{
+                    transform: translateX(50px);
+                    background:#c9a227;
+                }
+            </style>
+
+        </article>
+
+    </section>
+
+    <footer>
+        <p>Tutorial básico de CSS - Transiciones</p>
+    </footer>
+
+</body>
+
+</html>

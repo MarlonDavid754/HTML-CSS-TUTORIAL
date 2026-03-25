@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cajas</title>
+    <link rel="stylesheet" href="css/estilotutorial.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Tutorial CSS Cajas</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="bordes.html">Bordes</a></li>
+            <li><a href="sombras.html">Sombras</a></li>
+            <li><a href="cajas.html">Cajas</a></li>
+            <li><a href="Posicion.html">Posicion</a></li>
+            <li><a href="Transformacion.html">Transformacion</a></li>
+            <li><a href="Formularios.html">Formularios</a></li>
+            <li><a href="iframe.html">iframe</a></li>
+            <li><a href="Transiciones.html">Transiciones</a></li>
+            <li><a href="Columnas.html">Columnas</a></li>
+            <li><a href="Video.html">Video</a></li>
+            <li><a href="Audio.html">Audio</a></li>
+            <li><a href="transparencias.html">Transparencias</a></li>
+            <li><a href="Animacion.html">Animacion</a></li>
+            <li><a href="SVG.html">SVG</a></li>
+            <li><a href="Responsive.html">Responsive</a></li>
+            <li><a href="Contenidoeditable.html">Contenido editable</a></li>
+            <li><a href="Storage.html">Storage</a></li>
+        </ul>
+    </nav>
+
+    <section>
+
+        <h2>Modelo de caja (Box Model)</h2>
+
+        <article>
+
+            <p>
+                En CSS, todos los elementos HTML se representan como cajas rectangulares.
+                Este modelo se conoce como <b>Box Model</b>.
+            </p>
+
+            <p>
+                Está compuesto por:
+                <br><b>content:</b> contenido del elemento
+                <br><b>padding:</b> espacio interno
+                <br><b>border:</b> borde
+                <br><b>margin:</b> espacio externo
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div{
+                    margin:20px;
+                    padding:15px;
+                    border:3px solid black;
+                }
+            </pre>
+
+            <div style="margin:20px; padding:15px; border:3px solid black;">
+                Ejemplo del modelo de caja
+            </div>
+
+        </article>
+
+
+        <h2>Propiedad width y height</h2>
+
+        <article>
+
+            <p>
+                Las propiedades <b>width</b> y <b>height</b> permiten definir el tamaño de una caja.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div{
+                    width:200px;
+                    height:100px;
+                }
+            </pre>
+
+            <div style="width:200px; height:100px; background:lightblue;">
+                Caja con tamaño fijo
+            </div>
+
+        </article>
+
+
+        <h2>Propiedad padding</h2>
+
+        <article>
+
+            <p>
+                <b>padding</b> controla el espacio interno entre el contenido y el borde.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div{
+                    padding:20px;
+                }
+            </pre>
+
+            <div style="padding:20px; background:lightgreen;">
+                Ejemplo de padding
+            </div>
+
+        </article>
+
+
+        <h2>Propiedad margin</h2>
+
+        <article>
+
+            <p>
+                <b>margin</b> define el espacio exterior entre elementos.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div{
+                    margin:30px;
+                }
+            </pre>
+
+            <div style="margin:30px; background:lightcoral; padding:10px;">
+                Ejemplo de margin
+            </div>
+
+        </article>
+
+
+        <h2>Propiedad display</h2>
+
+        <article>
+
+            <p>
+                La propiedad <b>display</b> define cómo se comporta una caja.
+            </p>
+
+            <p>
+                <b>block:</b> ocupa todo el ancho<br>
+                <b>inline:</b> solo ocupa lo necesario<br>
+                <b>inline-block:</b> mezcla ambos
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                span{
+                    display:block;
+                }
+            </pre>
+
+            <span style="display:block; background:lightblue;">Elemento en block</span>
+            <span style="display:inline; background:lightgreen;">Inline</span>
+            <span style="display:inline-block; background:lightcoral;">Inline-block</span>
+
+        </article>
+
+
+        <h2>Propiedad overflow</h2>
+
+        <article>
+
+            <p>
+                La propiedad <b>overflow</b> controla qué pasa cuando el contenido se sale de la caja.
+            </p>
+
+            <p>
+                <b>hidden:</b> oculta el contenido<br>
+                <b>scroll:</b> agrega scroll<br>
+                <b>auto:</b> scroll automático
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div{
+                    width:150px;
+                    height:80px;
+                    overflow:scroll;
+                }
+            </pre>
+
+            <div style="width:150px; height:80px; overflow:scroll; border:1px solid black;">
+                Este es un texto muy largo que se sale de la caja y genera scroll automático dentro del elemento.
+            </div>
+
+        </article>
+
+
+        <h2>box-sizing</h2>
+
+        <article>
+
+            <p>
+                La propiedad <b>box-sizing</b> controla cómo se calculan las dimensiones de la caja.
+            </p>
+
+            <p>
+                <b>content-box:</b> tamaño sin padding ni border<br>
+                <b>border-box:</b> incluye padding y border
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                div{
+                    box-sizing:border-box;
+                }
+            </pre>
+
+            <div style="box-sizing:border-box; width:200px; padding:20px; border:5px solid black;">
+                Caja con border-box
+            </div>
+
+        </article>
+
+    </section>
+
+    <footer>
+        <p>Tutorial básico de CSS - Cajas</p>
+    </footer>
+
+</body>
+
+</html>

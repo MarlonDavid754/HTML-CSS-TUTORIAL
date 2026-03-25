@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive</title>
+    <link rel="stylesheet" href="css/estilotutorial.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Tutorial CSS Responsive</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="bordes.html">Bordes</a></li>
+            <li><a href="sombras.html">Sombras</a></li>
+            <li><a href="cajas.html">Cajas</a></li>
+            <li><a href="Posicion.html">Posicion</a></li>
+            <li><a href="Transformacion.html">Transformacion</a></li>
+            <li><a href="Formularios.html">Formularios</a></li>
+            <li><a href="iframe.html">iframe</a></li>
+            <li><a href="Transiciones.html">Transiciones</a></li>
+            <li><a href="Columnas.html">Columnas</a></li>
+            <li><a href="Video.html">Video</a></li>
+            <li><a href="Audio.html">Audio</a></li>
+            <li><a href="transparencias.html">Transparencias</a></li>
+            <li><a href="Animacion.html">Animacion</a></li>
+            <li><a href="SVG.html">SVG</a></li>
+            <li><a href="Responsive.html">Responsive</a></li>
+            <li><a href="Contenidoeditable.html">Contenido editable</a></li>
+            <li><a href="Storage.html">Storage</a></li>
+        </ul>
+    </nav>
+
+    <section>
+
+        <h2>¿Qué es Responsive?</h2>
+
+        <article>
+
+            <p>
+                El diseño responsive permite que una página web se adapte a diferentes tamaños de pantalla,
+                como celulares, tablets y computadores.
+            </p>
+
+            <p>
+                Es fundamental hoy en día, ya que la mayoría de usuarios navega desde el móvil.
+            </p>
+
+        </article>
+
+
+        <h2>Meta viewport</h2>
+
+        <article>
+
+            <p>
+                Es obligatorio para que el diseño funcione correctamente en dispositivos móviles.
+            </p>
+
+            <pre>
+                &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+            </pre>
+
+        </article>
+
+
+        <h2>Unidades flexibles</h2>
+
+        <article>
+
+            <p>
+                Para hacer diseños adaptables se utilizan unidades relativas:
+            </p>
+
+            <p>
+                <b>%</b> → porcentaje<br>
+                <b>vw</b> → ancho de pantalla<br>
+                <b>vh</b> → alto de pantalla<br>
+                <b>em / rem</b> → tamaño relativo
+            </p>
+
+        </article>
+
+
+        <h2>Imágenes responsive</h2>
+
+        <article>
+
+            <p>
+                Para que una imagen se adapte al tamaño del contenedor:
+            </p>
+
+            <pre>
+                img{
+                    max-width:100%;
+                    height:auto;
+                }
+            </pre>
+
+            <!-- EJEMPLO REAL -->
+            <img src="imagenes/1.png" alt="Ejemplo">
+
+            <!-- CSS REAL -->
+            <style>
+                img{
+                    max-width:100%;
+                    height:auto;
+                    border-radius:10px;
+                }
+            </style>
+
+        </article>
+
+
+        <h2>Media Queries</h2>
+
+        <article>
+
+            <p>
+                Permiten aplicar estilos dependiendo del tamaño de pantalla.
+            </p>
+
+            <h3>Ejemplo</h3>
+
+            <pre>
+                @media (max-width:768px){
+                    .caja{
+                        background:red;
+                    }
+                }
+            </pre>
+            
+        </article>
+
+
+        <h2>Ejemplo práctico</h2>
+
+        <article>
+
+            <p>
+                Vamos a cambiar el diseño según el tamaño de pantalla:
+            </p>
+
+            <div class="caja-responsive">
+                Caja responsive
+            </div>
+
+            <style>
+                .caja-responsive{
+                    background:orange;
+                    color:white;
+                    padding:20px;
+                    text-align:center;
+                }
+
+                @media (max-width:768px){
+                    .caja-responsive{
+                        background:blue;
+                    }
+                }
+
+                @media (max-width:480px){
+                    .caja-responsive{
+                        background:red;
+                    }
+                }
+            </style>
+
+        </article>
+
+
+        <h2>Flexbox (muy importante)</h2>
+
+        <article>
+
+            <p>
+                Flexbox permite crear diseños flexibles fácilmente.
+            </p>
+
+            <pre>
+                .container{
+                    display:flex;
+                }
+            </pre>
+
+            <div class="contenedor-flex">
+                <div>1</div>
+                <div>2</div>
+                <div>3</div>
+            </div>
+
+            <style>
+                .contenedor-flex{
+                    display:flex;
+                    gap:10px;
+                }
+
+                .contenedor-flex div{
+                    background:#2f3e46;
+                    color:white;
+                    padding:20px;
+                    flex:1;
+                    text-align:center;
+                }
+
+                @media (max-width:600px){
+                    .contenedor-flex{
+                        flex-direction:column;
+                    }
+                }
+            </style>
+
+        </article>
+
+
+    </section>
+
+    <footer>
+        <p>Tutorial básico de CSS - Responsive</p>
+    </footer>
+
+</body>
+
+</html>
